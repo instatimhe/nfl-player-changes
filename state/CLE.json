@@ -1,5 +1,5 @@
 {
-"2471":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Michael Burton","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-11-15T08:50:17.858Z","position":"FB","status":"Inactive","team":"CLE"},
+"2471":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Michael Burton","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-11-15T08:50:17.858Z","position":"FB","status":"Inactive","team":"CLE"},
 "4017":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Deshaun Watson","news_updated":"2026-11-28T14:20:32.308Z","position":"QB","status":"Active","team":"CLE"},
 "6783":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Jerry Jeudy","news_updated":"2026-11-16T01:55:32.444Z","position":"WR","status":"Active","team":"CLE"},
 "7048":{"active":true,"full_name":"Benny LeMay","news_updated":"2022-01-06T17:40:17.822Z","position":"RB","status":"Active","team":"CLE"},
@@ -11,7 +11,7 @@
 "11439":{"active":true,"full_name":"Jaleel McLaughlin","news_updated":"2026-11-29T00:40:36.014Z","position":"RB","status":"Active","team":"CLE"},
 "11617":{"active":true,"depth_chart_order":6,"depth_chart_position":"SWR","full_name":"Malachi Corley","news_updated":"2026-11-18T02:20:48.308Z","position":"WR","status":"Active","team":"CLE"},
 "12469":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Dylan Sampson","news_updated":"2026-11-16T04:45:33.567Z","position":"RB","status":"Active","team":"CLE"},
-"12472":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Raheim Sanders","news_updated":"2026-11-28T20:50:35.888Z","position":"RB","status":"Active","team":"CLE"},
+"12472":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Raheim Sanders","news_updated":"2026-11-28T20:50:35.888Z","position":"RB","status":"Active","team":"CLE"},
 "12486":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Dillon Gabriel","news_updated":"2026-11-15T16:40:28.883Z","position":"QB","status":"Active","team":"CLE"},
 "12503":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Isaiah Bond","news_updated":"2026-11-02T16:00:46.075Z","position":"WR","status":"Active","team":"CLE"},
 "12506":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Harold Fannin Jr.","news_updated":"2026-11-28T14:35:32.393Z","position":"TE","status":"Active","team":"CLE"},

@@ -29,6 +29,6 @@
 "13404":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Garrett Nussmeier","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-27T00:10:19.970Z","position":"QB","status":"Active","team":"KC"},
 "13413":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Cyrus Allen","news_updated":"2026-11-27T22:45:27.579Z","position":"WR","status":"Active","team":"KC"},
 "13419":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Jaydn Ott","news_updated":"2026-11-24T02:00:21.366Z","position":"RB","status":"Active","team":"KC"},
-"13744":{"news_updated":"2026-11-29T01:30:35.978Z","position":"WR","team":"KC"},
+"13744":{"active":true,"full_name":"Cameron Ross","news_updated":"2026-11-29T01:30:35.978Z","position":"WR","status":"Active","team":"KC"},
 "13905":{"active":true,"full_name":"Omari Evans","news_updated":"2026-09-02T02:05:25.183Z","position":"WR","status":"Active","team":"KC"}
 }
