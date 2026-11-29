@@ -84,3 +84,5 @@
 {"detected_between":["2026-11-28T22:05:36Z","2026-11-29T07:05:39Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13477","source":"players_nfl","team":"CIN"}
 {"detected_between":["2026-11-28T22:05:36Z","2026-11-29T07:05:39Z"],"field":"depth_chart_order","kind":"change","new":8,"old":11,"player_id":"13491","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-11-28T22:05:36Z","2026-11-29T07:05:39Z"],"kind":"fill","player_id":"13744","record":{"active":true,"full_name":"Cameron Ross","status":"Active"},"source":"players_nfl","team":"KC"}
+{"detected_between":["2026-11-29T07:05:38Z","2026-11-29T07:35:36Z"],"field":"news_updated","kind":"change","new":"2026-11-29T07:20:37.709Z","old":"2026-11-28T20:05:34.104Z","player_id":"12530","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-11-29T07:05:38Z","2026-11-29T07:35:36Z"],"field":"news_updated","kind":"change","new":"2026-11-29T07:05:37.739Z","old":"2026-11-23T16:10:17.913Z","player_id":"13414","source":"projections_feed","team":"SF"}
