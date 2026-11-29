@@ -36,3 +36,4 @@
 {"detected_between":["2026-11-29T02:35:35Z","2026-11-29T03:35:36Z"],"field":"news_updated","kind":"change","new":"2026-11-29T03:25:36.517Z","old":"2026-11-23T20:50:18.284Z","player_id":"13317","source":"projections_feed","team":"TB"}
 {"detected_between":["2026-11-29T03:35:35Z","2026-11-29T04:05:39Z"],"field":"news_updated","kind":"change","new":"2026-11-29T03:35:36.526Z","old":"2026-11-27T07:25:23.698Z","player_id":"8111","source":"projections_feed","team":"TB"}
 {"detected_between":["2026-11-29T03:35:35Z","2026-11-29T04:05:39Z"],"field":"news_updated","kind":"change","new":"2026-11-29T03:50:36.604Z","old":"2026-11-24T02:30:22.154Z","player_id":"13305","source":"projections_feed","team":"LV"}
+{"detected_between":["2026-11-29T04:05:39Z","2026-11-29T04:35:35Z"],"field":"news_updated","kind":"change","new":"2026-11-29T04:05:36.788Z","old":"2026-11-28T22:25:34.824Z","player_id":"11646","source":"projections_feed","team":"CAR"}
