@@ -1,7 +1,7 @@
 {
 "1166":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Kirk Cousins","news_updated":"2026-11-23T14:45:17.371Z","position":"QB","status":"Active","team":"MIN"},
 "2078":{"active":true,"full_name":"Odell Beckham Jr.","news_updated":"2026-11-12T20:25:23.084Z","position":"WR","status":"Active","team":"MIN"},
-"3161":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Carson Wentz","news_updated":"2026-11-13T22:05:18.630Z","position":"QB","status":"Active","team":"MIN"},
+"3161":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Carson Wentz","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-29T16:50:41.770Z","position":"QB","status":"Active","team":"MIN"},
 "4199":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Aaron Jones Sr.","news_updated":"2026-11-23T14:35:17.344Z","position":"RB","status":"Active","team":"MIN"},
 "5844":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"T.J. Hockenson","news_updated":"2026-11-23T13:00:16.855Z","position":"TE","status":"Active","team":"MIN"},
 "5849":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Kyler Murray","news_updated":"2026-11-27T22:00:28.097Z","position":"QB","status":"Active","team":"MIN"},
@@ -17,7 +17,7 @@
 "11911":{"active":true,"depth_chart_order":5,"depth_chart_position":"RWR","full_name":"Jeshaun Jones","news_updated":"2026-11-22T08:05:03.813Z","position":"WR","status":"Active","team":"MIN"},
 "12496":{"active":true,"depth_chart_order":3,"depth_chart_position":"LWR","full_name":"Tai Felton","news_updated":"2026-11-27T20:30:26.941Z","position":"WR","status":"Active","team":"MIN"},
 "12700":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Gavin Bartholomew","news_updated":"2026-11-24T03:15:21.518Z","position":"TE","status":"Active","team":"MIN"},
-"12775":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Max Brosmer","news_updated":"2026-11-23T00:10:10.275Z","position":"QB","status":"Active","team":"MIN"},
+"12775":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Max Brosmer","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-23T00:10:10.275Z","position":"QB","status":"Active","team":"MIN"},
 "13032":{"active":true,"full_name":"Marshall Lang","news_updated":"2026-09-02T07:30:27.816Z","position":"TE","status":"Active","team":"MIN"},
 "13075":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Myles Price","news_updated":"2026-11-27T22:05:27.467Z","position":"WR","status":"Active","team":"MIN"},
 "13121":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Ben Yurosek","news_updated":"2026-11-24T16:55:47.784Z","position":"TE","status":"Active","team":"MIN"},
