@@ -1,7 +1,7 @@
 {
 "260":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Josh Johnson","news_updated":"2026-11-27T17:45:25.913Z","position":"QB","status":"Active","team":"ARI"},
 "2334":{"active":true,"full_name":"Phillip Dorsett","news_updated":"2026-11-11T01:05:20.658Z","position":"WR","status":"Active","team":"ARI"},
-"4080":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Zay Jones","news_updated":"2026-11-29T09:20:40.673Z","position":"WR","status":"Active","team":"ARI"},
+"4080":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Zay Jones","news_updated":"2026-11-29T09:20:40.673Z","position":"WR","status":"Active","team":"ARI"},
 "4137":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"James Conner","injury_body_part":"Foot","injury_status":"IR","news_updated":"2026-11-18T21:40:54.599Z","position":"RB","status":"Inactive","team":"ARI"},
 "4451":{"active":false,"full_name":"Isaac Whitney","news_updated":"2021-08-09T21:20:33.963Z","position":"WR","status":"Inactive","team":"ARI"},
 "4454":{"active":true,"depth_chart_order":7,"full_name":"Kendrick Bourne","injury_body_part":"Lower Leg","injury_notes":"Fracture","injury_status":"IR","news_updated":"2026-11-03T21:40:29.456Z","position":"WR","status":"Inactive","team":"ARI"},
@@ -31,7 +31,7 @@
 "12217":{"active":true,"full_name":"Shawn Bowman","news_updated":"2026-11-10T03:30:44.976Z","position":"TE","status":"Active","team":"ARI"},
 "13272":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Carson Beck","injury_body_part":"Back","injury_notes":"Spasms","injury_status":"Out","news_updated":"2026-11-27T17:40:27.577Z","position":"QB","status":"Active","team":"ARI"},
 "13287":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Jeremiyah Love","injury_body_part":"Ankle","injury_notes":"Sprain","injury_status":"IR","news_updated":"2026-11-27T19:05:27.900Z","position":"RB","status":"Inactive","team":"ARI"},
-"13297":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Reggie Virgil","news_updated":"2026-11-24T03:10:21.732Z","position":"WR","status":"Active","team":"ARI"},
+"13297":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Reggie Virgil","news_updated":"2026-11-24T03:10:21.732Z","position":"WR","status":"Active","team":"ARI"},
 "13428":{"active":true,"depth_chart_order":5,"depth_chart_position":"QB","full_name":"Joey Aguilar","news_updated":"2026-11-15T19:55:30.238Z","position":"QB","status":"Active","team":"ARI"},
 "13670":{"active":true,"depth_chart_order":2,"depth_chart_position":"LWR","full_name":"Harrison Wallace III","news_updated":"2026-11-24T16:50:47.596Z","position":"WR","status":"Active","team":"ARI"}
 }
