@@ -245,3 +245,8 @@
 {"detected_between":["2026-11-29T20:35:36Z","2026-11-29T21:05:38Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"12495","source":"projections_feed","team":"MIA"}
 {"detected_between":["2026-11-29T20:35:36Z","2026-11-29T21:05:38Z"],"field":"injury_body_part","kind":"change","new":"Knee","old":null,"player_id":"12495","source":"projections_feed","team":"MIA"}
 {"detected_between":["2026-11-29T20:35:36Z","2026-11-29T21:05:38Z"],"field":"news_updated","kind":"change","new":"2026-11-29T20:25:42.991Z","old":"2026-11-15T19:55:30.238Z","player_id":"13428","source":"projections_feed","team":"ARI"}
+{"detected_between":["2026-11-29T21:05:37Z","2026-11-29T21:35:38Z"],"field":"news_updated","kind":"change","new":"2026-11-29T21:05:42.967Z","old":"2026-11-28T20:25:34.316Z","player_id":"7571","source":"projections_feed","team":"BAL"}
+{"detected_between":["2026-11-29T21:05:37Z","2026-11-29T21:35:38Z"],"field":"injury_status","kind":"change","new":"Out","old":"Questionable","player_id":"9480","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-11-29T21:05:37Z","2026-11-29T21:35:38Z"],"field":"injury_body_part","kind":"change","new":"Concussion","old":"Head","player_id":"9480","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-11-29T21:05:37Z","2026-11-29T21:35:38Z"],"field":"news_updated","kind":"change","new":"2026-11-29T21:05:43.538Z","old":"2026-11-29T20:45:42.827Z","player_id":"9480","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-11-29T21:05:37Z","2026-11-29T21:35:38Z"],"field":"news_updated","kind":"change","new":"2026-11-29T21:00:42.914Z","old":"2026-11-28T21:15:34.564Z","player_id":"12495","source":"projections_feed","team":"MIA"}
