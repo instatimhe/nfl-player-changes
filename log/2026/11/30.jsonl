@@ -273,3 +273,4 @@
 {"detected_between":["2026-11-30T10:35:42Z","2026-11-30T11:05:40Z"],"field":"news_updated","kind":"change","new":"2026-11-30T10:50:49.443Z","old":"2026-11-29T23:30:44.304Z","player_id":"12495","source":"projections_feed","team":"MIA"}
 {"detected_between":["2026-11-30T10:35:42Z","2026-11-30T11:05:40Z"],"field":"news_updated","kind":"change","new":"2026-11-30T10:30:49.617Z","old":"2026-11-30T05:50:46.518Z","player_id":"12498","source":"projections_feed","team":"NYJ"}
 {"detected_between":["2026-11-30T10:35:42Z","2026-11-30T11:05:40Z"],"field":"news_updated","kind":"change","new":"2026-11-30T10:50:49.406Z","old":"2026-11-30T05:50:46.505Z","player_id":"13296","source":"projections_feed","team":"MIA"}
+{"detected_between":["2026-11-30T12:35:38Z","2026-11-30T13:05:41Z"],"field":"news_updated","kind":"change","new":"2026-11-30T12:35:48.820Z","old":"2026-11-30T06:15:46.250Z","player_id":"4017","source":"projections_feed","team":"CLE"}
