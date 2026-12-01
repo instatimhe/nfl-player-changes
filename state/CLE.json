@@ -1,6 +1,6 @@
 {
 "2471":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Michael Burton","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-11-15T08:50:17.858Z","position":"FB","status":"Inactive","team":"CLE"},
-"4017":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Deshaun Watson","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-11-30T19:35:52.826Z","position":"QB","status":"Active","team":"CLE"},
+"4017":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Deshaun Watson","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-11-30T23:35:45.515Z","position":"QB","status":"Active","team":"CLE"},
 "6783":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Jerry Jeudy","news_updated":"2026-11-30T17:05:51.511Z","position":"WR","status":"Active","team":"CLE"},
 "7048":{"active":true,"full_name":"Benny LeMay","news_updated":"2022-01-06T17:40:17.822Z","position":"RB","status":"Active","team":"CLE"},
 "7595":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Tylan Wallace","news_updated":"2026-11-30T17:05:51.491Z","position":"WR","status":"Active","team":"CLE"},
@@ -11,7 +11,7 @@
 "11617":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Malachi Corley","injury_body_part":"Thigh","injury_status":"Questionable","news_updated":"2026-11-30T06:05:46.545Z","position":"WR","status":"Active","team":"CLE"},
 "12469":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Dylan Sampson","news_updated":"2026-11-30T17:20:50.204Z","position":"RB","status":"Active","team":"CLE"},
 "12472":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Raheim Sanders","news_updated":"2026-11-28T20:50:35.888Z","position":"RB","status":"Active","team":"CLE"},
-"12486":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Dillon Gabriel","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-30T00:10:44.676Z","position":"QB","status":"Active","team":"CLE"},
+"12486":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Dillon Gabriel","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-30T23:45:45.819Z","position":"QB","status":"Active","team":"CLE"},
 "12503":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Isaiah Bond","news_updated":"2026-11-02T16:00:46.075Z","position":"WR","status":"Active","team":"CLE"},
 "12506":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Harold Fannin Jr.","news_updated":"2026-11-30T17:00:51.955Z","position":"TE","status":"Active","team":"CLE"},
 "12512":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Quinshon Judkins","news_updated":"2026-11-30T16:55:51.240Z","position":"RB","status":"Active","team":"CLE"},
