@@ -486,3 +486,4 @@
 {"detected_between":["2026-12-01T22:35:37Z","2026-12-01T23:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-01T22:50:53.359Z","old":"2026-12-01T01:25:47.825Z","player_id":"11655","source":"projections_feed","team":"NYG"}
 {"detected_between":["2026-12-01T22:35:37Z","2026-12-01T23:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-01T22:35:54.938Z","old":"2026-12-01T22:05:53.159Z","player_id":"12457","source":"projections_feed","team":"PHI"}
 {"detected_between":["2026-12-01T22:35:37Z","2026-12-01T23:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-01T22:40:53.849Z","old":"2026-11-29T20:15:42.937Z","player_id":"12510","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-01T23:05:39Z","2026-12-01T23:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-01T23:00:53.525Z","old":"2026-12-01T22:35:54.965Z","player_id":"5872","source":"projections_feed","team":"SF"}
