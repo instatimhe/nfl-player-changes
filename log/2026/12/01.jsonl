@@ -472,3 +472,10 @@
 {"detected_between":["2026-12-01T14:35:40Z","2026-12-01T22:05:40Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"13423","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-01T14:35:40Z","2026-12-01T22:05:40Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13433","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-01T21:35:47Z","2026-12-01T22:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-01T21:45:55.329Z","old":"2026-12-01T20:55:52.826Z","player_id":"13621","source":"projections_feed","team":"CLE"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"field":"injury_status","kind":"change","new":"IR","old":null,"player_id":"5854","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"field":"injury_body_part","kind":"change","new":"Elbow","old":null,"player_id":"5854","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"field":"injury_notes","kind":"change","new":"Tendinitis","old":null,"player_id":"5854","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-01T22:15:53.518Z","old":"2026-12-01T15:45:51.086Z","player_id":"5854","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-01T22:10:53.697Z","old":"2026-11-18T16:25:52.723Z","player_id":"7561","source":"projections_feed","team":"PHI"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"kind":"enter","player_id":"11644","record":{"news_updated":"2026-12-01T22:00:53.239Z","position":"RB","team":"DEN"},"source":"projections_feed","team":"DEN"}
+{"detected_between":["2026-12-01T22:05:39Z","2026-12-01T22:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-01T22:05:53.159Z","old":"2026-11-28T05:00:29.728Z","player_id":"12457","source":"projections_feed","team":"PHI"}
