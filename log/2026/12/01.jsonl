@@ -351,3 +351,6 @@
 {"detected_between":["2026-12-01T07:05:37Z","2026-12-01T14:35:40Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13554","source":"players_nfl","team":"JAX"}
 {"detected_between":["2026-12-01T07:05:37Z","2026-12-01T14:35:40Z"],"field":"depth_chart_order","kind":"change","new":4,"old":6,"player_id":"13577","source":"players_nfl","team":"DEN"}
 {"detected_between":["2026-12-01T07:05:37Z","2026-12-01T14:35:40Z"],"field":"depth_chart_order","kind":"change","new":6,"old":5,"player_id":"13726","source":"players_nfl","team":"DAL"}
+{"detected_between":["2026-12-01T14:35:40Z","2026-12-01T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-01T14:45:50.787Z","old":"2026-11-27T14:15:26.281Z","player_id":"11557","source":"projections_feed","team":"PHI"}
+{"detected_between":["2026-12-01T14:35:40Z","2026-12-01T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-01T14:30:50.459Z","old":"2026-11-30T06:55:48.312Z","player_id":"12522","source":"projections_feed","team":"TEN"}
+{"detected_between":["2026-12-01T14:35:40Z","2026-12-01T15:05:42Z"],"kind":"enter","player_id":"12699","record":{"news_updated":"2026-12-01T01:05:46.015Z","position":"WR","team":"NYG"},"source":"projections_feed","team":"NYG"}
