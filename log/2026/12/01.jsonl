@@ -170,3 +170,21 @@
 {"detected_between":["2026-12-01T05:35:37Z","2026-12-01T06:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-01T05:20:48.819Z","old":"2026-11-18T02:10:48.204Z","player_id":"12547","source":"projections_feed","team":"NE"}
 {"detected_between":["2026-12-01T06:05:38Z","2026-12-01T06:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-01T06:00:47.565Z","old":"2026-12-01T04:35:47.717Z","player_id":"7594","source":"projections_feed","team":"CAR"}
 {"detected_between":["2026-12-01T06:05:38Z","2026-12-01T06:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-01T06:20:47.651Z","old":"2026-12-01T04:45:48.195Z","player_id":"11584","source":"projections_feed","team":"TB"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_position","kind":"change","new":null,"old":"RB","player_id":"6828","source":"players_nfl","team":"CAR"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":null,"old":3,"player_id":"6828","source":"players_nfl","team":"CAR"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"kind":"fill","player_id":"6920","record":{"active":true,"full_name":"Isaiah Hodgins","status":"Active"},"source":"players_nfl","team":"PIT"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"kind":"fill","player_id":"7039","record":{"active":true,"depth_chart_order":6,"depth_chart_position":"SWR","full_name":"Cody White","status":"Active"},"source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_position","kind":"change","new":null,"old":"SWR","player_id":"7049","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":null,"old":2,"player_id":"7049","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"8423","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"8698","source":"players_nfl","team":"SF"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":6,"old":5,"player_id":"10235","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"11299","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"kind":"fill","player_id":"11439","record":{"active":true,"depth_chart_position":"RB","full_name":"Jaleel McLaughlin","status":"Active"},"source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"11583","source":"players_nfl","team":"CAR"}
+{"detected_between":["2026-12-01T06:35:37Z","2026-12-01T07:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-01T06:35:47.897Z","old":"2026-12-01T04:50:47.893Z","player_id":"11646","source":"projections_feed","team":"CAR"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"11911","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":2,"old":3,"player_id":"12496","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"12939","source":"players_nfl","team":"CAR"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"13075","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-11-30T22:05:37Z","2026-12-01T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":4,"old":3,"player_id":"13602","source":"players_nfl","team":"ATL"}
