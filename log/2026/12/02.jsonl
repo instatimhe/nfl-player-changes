@@ -171,3 +171,5 @@
 {"detected_between":["2026-12-02T08:05:41Z","2026-12-02T08:35:39Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Coach's Decision","player_id":"13577","source":"projections_feed","team":"DEN"}
 {"detected_between":["2026-12-02T08:05:41Z","2026-12-02T08:35:39Z"],"field":"injury_status","kind":"change","new":null,"old":"Out","player_id":"13602","source":"projections_feed","team":"ATL"}
 {"detected_between":["2026-12-02T08:05:41Z","2026-12-02T08:35:39Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Coach's Decision","player_id":"13602","source":"projections_feed","team":"ATL"}
+{"detected_between":["2026-12-02T13:05:42Z","2026-12-02T13:35:48Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"2306","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-02T13:05:42Z","2026-12-02T13:35:48Z"],"field":"injury_body_part","kind":"change","new":"Hamstring","old":null,"player_id":"2306","source":"projections_feed","team":"NYG"}
