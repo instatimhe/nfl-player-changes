@@ -27,3 +27,5 @@
 {"detected_between":["2026-12-02T03:05:40Z","2026-12-02T03:35:35Z"],"field":"news_updated","kind":"change","new":"2026-12-02T03:10:55.363Z","old":"2026-11-24T03:20:21.608Z","player_id":"11616","source":"projections_feed","team":"SF"}
 {"detected_between":["2026-12-02T03:35:35Z","2026-12-02T04:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-02T03:30:55.026Z","old":"2026-11-26T15:20:16.565Z","player_id":"11581","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-02T03:35:35Z","2026-12-02T04:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-02T03:40:55.114Z","old":"2026-12-01T02:40:47.059Z","player_id":"13264","source":"projections_feed","team":"CIN"}
+{"detected_between":["2026-12-02T04:05:39Z","2026-12-02T04:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-02T04:00:55.426Z","old":"2026-12-02T02:45:55.119Z","player_id":"6853","source":"projections_feed","team":"WAS"}
+{"detected_between":["2026-12-02T04:05:39Z","2026-12-02T04:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-02T04:15:55.360Z","old":"2026-11-30T23:15:45.496Z","player_id":"13670","source":"projections_feed","team":"ARI"}
