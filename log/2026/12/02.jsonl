@@ -183,3 +183,4 @@
 {"detected_between":["2026-12-02T07:05:37Z","2026-12-02T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"12489","source":"players_nfl","team":"DEN"}
 {"detected_between":["2026-12-02T07:05:37Z","2026-12-02T14:35:42Z"],"field":"depth_chart_position","kind":"change","new":"LWR","old":null,"player_id":"12971","source":"players_nfl","team":"ARI"}
 {"detected_between":["2026-12-02T07:05:37Z","2026-12-02T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":4,"old":null,"player_id":"12971","source":"players_nfl","team":"ARI"}
+{"detected_between":["2026-12-02T14:35:41Z","2026-12-02T15:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-02T14:45:59.401Z","old":"2026-11-28T15:40:32.810Z","player_id":"11560","source":"projections_feed","team":"CHI"}
