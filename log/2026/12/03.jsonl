@@ -18,3 +18,4 @@
 {"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"news_updated","kind":"change","new":"2026-12-03T00:55:49.633Z","old":"2026-12-02T21:10:03.578Z","player_id":"10235","source":"projections_feed","team":"CHI"}
 {"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"injury_status","kind":"change","new":"IR","old":"Out","player_id":"12505","source":"projections_feed","team":"KC"}
 {"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"news_updated","kind":"change","new":"2026-12-03T00:50:49.526Z","old":"2026-12-01T19:40:52.401Z","player_id":"13712","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-03T01:05:47Z","2026-12-03T01:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-03T01:05:49.698Z","old":"2026-12-01T00:40:45.963Z","player_id":"11650","source":"projections_feed","team":"WAS"}
