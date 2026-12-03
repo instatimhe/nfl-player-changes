@@ -1,6 +1,6 @@
 {
 "1642":{"active":true,"full_name":"Levine Toilolo","news_updated":"2021-08-10T00:50:43.817Z","position":"TE","status":"Inactive","team":"NYG"},
-"2306":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jameis Winston","injury_body_part":"Hamstring","injury_status":"Questionable","news_updated":"2026-12-02T22:15:49.884Z","position":"QB","status":"Active","team":"NYG"},
+"2306":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jameis Winston","injury_body_part":"Hamstring","injury_status":"Questionable","news_updated":"2026-12-03T21:30:58.661Z","position":"QB","status":"Active","team":"NYG"},
 "3048":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Chris Manhertz","news_updated":"2026-11-25T16:20:08.507Z","position":"TE","status":"Active","team":"NYG"},
 "3702":{"active":false,"full_name":"Andy Jones","news_updated":"2021-08-10T04:55:44.765Z","position":"WR","status":"Inactive","team":"NYG"},
 "4349":{"active":true,"full_name":"Taquan Mizzell","news_updated":"2021-07-30T17:15:03.950Z","position":"RB","status":"Inactive","team":"NYG"},
@@ -20,7 +20,7 @@
 "11565":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"J.J. McCarthy","news_updated":"2026-12-01T16:00:51.064Z","position":"QB","status":"Active","team":"NYG"},
 "11597":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Theo Johnson","news_updated":"2026-11-29T16:50:41.764Z","position":"TE","status":"Active","team":"NYG"},
 "11632":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Malik Nabers","injury_body_part":"Heel","injury_status":"Questionable","news_updated":"2026-12-03T21:10:58.287Z","position":"WR","status":"Active","team":"NYG"},
-"11655":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Tyrone Tracy Jr.","injury_body_part":"Hamstring","injury_notes":"Strain","injury_status":"IR","news_updated":"2026-12-02T22:50:48.399Z","position":"RB","status":"Inactive","team":"NYG"},
+"11655":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Tyrone Tracy Jr.","injury_body_part":"Hamstring","injury_notes":"Strain","injury_status":"IR","news_updated":"2026-12-03T21:30:58.672Z","position":"RB","status":"Inactive","team":"NYG"},
 "12481":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Cam Skattebo","injury_body_part":"Calf","injury_status":"Questionable","news_updated":"2026-12-03T21:15:58.457Z","position":"RB","status":"Active","team":"NYG"},
 "12508":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Jaxson Dart","injury_body_part":"Knee - Meniscus","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-11-07T04:50:06.760Z","position":"QB","status":"Inactive","team":"NYG"},
 "12699":{"active":true,"full_name":"LaJohntay Wester","news_updated":"2026-12-01T01:05:46.015Z","position":"WR","status":"Active","team":"NYG"},
