@@ -1,5 +1,5 @@
 {
-"4033":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"David Njoku","injury_body_part":"Shoulder","injury_status":"Questionable","news_updated":"2026-12-02T23:15:48.565Z","position":"TE","status":"Active","team":"LAC"},
+"4033":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"David Njoku","injury_body_part":"Shoulder","injury_status":"Questionable","news_updated":"2026-12-03T21:20:57.955Z","position":"TE","status":"Active","team":"LAC"},
 "6109":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Alec Ingold","injury_body_part":"Undisclosed","injury_status":"IR","news_updated":"2026-10-15T20:10:31.411Z","position":"FB","status":"Inactive","team":"LAC"},
 "6111":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jake Browning","news_updated":"2026-11-26T23:50:20.958Z","position":"QB","status":"Active","team":"LAC"},
 "6797":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Justin Herbert","injury_body_part":"Concussion","injury_status":"Questionable","news_updated":"2026-12-03T02:05:49.666Z","position":"QB","status":"Active","team":"LAC"},
@@ -7,7 +7,7 @@
 "7610":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Trey Lance","injury_body_part":"Groin","injury_status":"IR","news_updated":"2026-10-13T23:55:33.816Z","position":"QB","status":"Inactive","team":"LAC"},
 "8127":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Charlie Kolar","news_updated":"2026-12-01T02:55:47.773Z","position":"TE","status":"Active","team":"LAC"},
 "8259":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Cameron Dicker","news_updated":"2026-12-01T02:10:47.404Z","position":"K","status":"Active","team":"LAC"},
-"9511":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Keaton Mitchell","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-02T22:55:50.303Z","position":"RB","status":"Active","team":"LAC"},
+"9511":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Keaton Mitchell","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-03T21:25:57.863Z","position":"RB","status":"Active","team":"LAC"},
 "9754":{"active":true,"depth_chart_order":2,"depth_chart_position":"LWR","full_name":"Quentin Johnston","news_updated":"2026-11-30T15:35:51.430Z","position":"WR","status":"Active","team":"LAC"},
 "10234":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Derius Davis","injury_body_part":"Concussion","injury_status":"Questionable","news_updated":"2026-12-03T00:25:49.348Z","position":"WR","status":"Active","team":"LAC"},
 "11439":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Jaleel McLaughlin","news_updated":"2026-12-01T09:05:50.511Z","position":"RB","status":"Active","team":"LAC"},
