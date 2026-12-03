@@ -14,3 +14,7 @@
 {"detected_between":["2026-12-03T00:05:40Z","2026-12-03T00:35:39Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"12509","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-03T00:05:40Z","2026-12-03T00:35:39Z"],"field":"injury_body_part","kind":"change","new":"Arm","old":null,"player_id":"12509","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-03T00:05:40Z","2026-12-03T00:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-03T00:10:49.106Z","old":"2026-12-02T22:45:50.104Z","player_id":"12509","source":"projections_feed","team":"LAC"}
+{"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"news_updated","kind":"change","new":"2026-12-03T00:45:49.451Z","old":"2026-11-23T18:00:19.732Z","player_id":"7536","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"news_updated","kind":"change","new":"2026-12-03T00:55:49.633Z","old":"2026-12-02T21:10:03.578Z","player_id":"10235","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"injury_status","kind":"change","new":"IR","old":"Out","player_id":"12505","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-03T00:35:39Z","2026-12-03T01:05:48Z"],"field":"news_updated","kind":"change","new":"2026-12-03T00:50:49.526Z","old":"2026-12-01T19:40:52.401Z","player_id":"13712","source":"projections_feed","team":"CHI"}
