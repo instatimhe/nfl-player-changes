@@ -131,3 +131,12 @@
 {"detected_between":["2026-12-03T07:35:37Z","2026-12-03T08:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-03T07:35:53.513Z","old":"2026-12-03T01:25:49.823Z","player_id":"12505","source":"projections_feed","team":"KC"}
 {"detected_between":["2026-12-03T07:35:37Z","2026-12-03T08:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-03T07:50:53.426Z","old":"2026-12-03T00:50:49.526Z","player_id":"13712","source":"projections_feed","team":"CHI"}
 {"detected_between":["2026-12-03T07:35:37Z","2026-12-03T08:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-03T07:40:53.602Z","old":"2026-12-02T21:05:02.937Z","player_id":"13923","source":"projections_feed","team":"HOU"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":4,"old":3,"player_id":"7562","source":"players_nfl","team":"LAR"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":4,"old":3,"player_id":"7567","source":"players_nfl","team":"TB"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"11168","source":"players_nfl","team":"LAR"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"11588","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":2,"old":3,"player_id":"11834","source":"players_nfl","team":"NO"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":6,"old":5,"player_id":"12171","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":3,"old":2,"player_id":"12500","source":"players_nfl","team":"JAX"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":3,"old":2,"player_id":"13281","source":"players_nfl","team":"NO"}
+{"detected_between":["2026-12-03T07:05:38Z","2026-12-03T14:35:42Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"13437","source":"players_nfl","team":"HOU"}
