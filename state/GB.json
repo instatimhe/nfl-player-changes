@@ -1,7 +1,7 @@
 {
 "827":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Tyrod Taylor","news_updated":"2026-11-16T15:55:36.962Z","position":"QB","status":"Active","team":"GB"},
 "3239":{"active":true,"full_name":"Bronson Kaufusi","news_updated":"2021-09-01T18:21:00.191Z","position":"TE","status":"Active","team":"GB"},
-"4144":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Jonnu Smith","injury_body_part":"Lower Back","injury_status":"Questionable","news_updated":"2026-11-11T04:15:21.986Z","position":"TE","status":"Active","team":"GB"},
+"4144":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Jonnu Smith","injury_body_part":"Lower Back","injury_status":"Questionable","news_updated":"2026-12-04T00:56:00.139Z","position":"TE","status":"Active","team":"GB"},
 "5850":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Josh Jacobs","injury_body_part":"Finger","injury_notes":"Surgery","injury_status":"Questionable","news_updated":"2026-12-03T22:30:59.409Z","position":"RB","status":"Active","team":"GB"},
 "5957":{"active":true,"full_name":"Isaac Nauta","news_updated":"2021-08-26T02:35:07.384Z","position":"TE","status":"Inactive","team":"GB"},
 "6175":{"active":true,"full_name":"Kerrith Whyte","news_updated":"2021-12-30T05:00:38.409Z","position":"RB","status":"Active","team":"GB"},
@@ -19,7 +19,7 @@
 "11581":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"MarShawn Lloyd","news_updated":"2026-12-02T03:30:55.026Z","position":"RB","status":"Active","team":"GB"},
 "12113":{"active":true,"depth_chart_order":7,"depth_chart_position":"TE","full_name":"Thomas Yassmin","injury_body_part":"Undisclosed","injury_status":"IR","news_updated":"2026-08-31T23:15:15.003Z","position":"TE","status":"Inactive","team":"GB"},
 "12482":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Savion Williams","news_updated":"2026-12-02T02:50:54.814Z","position":"WR","status":"Active","team":"GB"},
-"12501":{"active":true,"depth_chart_order":1,"depth_chart_position":"RWR","full_name":"Matthew Golden","injury_body_part":"Ankle","injury_status":"Questionable","news_updated":"2026-12-03T22:05:59.128Z","position":"WR","status":"Active","team":"GB"},
+"12501":{"active":true,"depth_chart_order":1,"depth_chart_position":"RWR","full_name":"Matthew Golden","injury_body_part":"Ankle","injury_status":"Questionable","news_updated":"2026-12-04T00:55:59.653Z","position":"WR","status":"Active","team":"GB"},
 "12504":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Kaleb Johnson","news_updated":"2026-12-01T15:55:50.820Z","position":"RB","status":"Active","team":"GB"},
 "12688":{"active":true,"full_name":"Cam Miller","news_updated":"2026-11-06T07:25:51.335Z","position":"QB","status":"Active","team":"GB"},
 "12829":{"active":true,"full_name":"Coleman Owen","news_updated":"2026-11-18T08:30:51.698Z","position":"WR","status":"Active","team":"GB"},
