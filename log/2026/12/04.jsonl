@@ -60,3 +60,14 @@
 {"detected_between":["2026-12-04T05:35:36Z","2026-12-04T06:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-04T05:40:01.602Z","old":"2026-12-03T23:50:59.908Z","player_id":"13286","source":"projections_feed","team":"SEA"}
 {"detected_between":["2026-12-04T06:05:38Z","2026-12-04T06:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-04T05:55:01.684Z","old":"2026-11-28T18:00:34.814Z","player_id":"2133","source":"projections_feed","team":"LAR"}
 {"detected_between":["2026-12-04T06:05:38Z","2026-12-04T06:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-04T06:10:01.804Z","old":"2026-12-04T04:40:02.092Z","player_id":"8151","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"1264","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"4199","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":2,"old":1,"player_id":"4227","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"8188","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":2,"old":1,"player_id":"8408","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-04T06:35:38Z","2026-12-04T07:05:52Z"],"field":"news_updated","kind":"change","new":"2026-12-04T06:25:01.951Z","old":"2026-12-04T04:35:02.497Z","player_id":"11586","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":6,"old":5,"player_id":"11595","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":8,"old":7,"player_id":"12505","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":9,"old":8,"player_id":"13173","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"13342","source":"players_nfl","team":"KC"}
+{"detected_between":["2026-12-03T22:05:37Z","2026-12-04T07:05:52Z"],"field":"depth_chart_order","kind":"change","new":10,"old":9,"player_id":"13392","source":"players_nfl","team":"KC"}
