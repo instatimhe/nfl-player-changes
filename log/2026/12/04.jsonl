@@ -58,3 +58,5 @@
 {"detected_between":["2026-12-04T05:35:36Z","2026-12-04T06:05:38Z"],"field":"injury_body_part","kind":"change","new":"Shoulder","old":null,"player_id":"421","source":"projections_feed","team":"LAR"}
 {"detected_between":["2026-12-04T05:35:36Z","2026-12-04T06:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-04T05:30:02.638Z","old":"2026-12-03T02:15:49.767Z","player_id":"3271","source":"projections_feed","team":"LAR"}
 {"detected_between":["2026-12-04T05:35:36Z","2026-12-04T06:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-04T05:40:01.602Z","old":"2026-12-03T23:50:59.908Z","player_id":"13286","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-04T06:05:38Z","2026-12-04T06:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-04T05:55:01.684Z","old":"2026-11-28T18:00:34.814Z","player_id":"2133","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-04T06:05:38Z","2026-12-04T06:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-04T06:10:01.804Z","old":"2026-12-04T04:40:02.092Z","player_id":"8151","source":"projections_feed","team":"KC"}
