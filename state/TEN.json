@@ -1,6 +1,6 @@
 {
 "3976":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Mitchell Trubisky","news_updated":"2026-09-09T23:00:47.353Z","position":"QB","status":"Active","team":"TEN"},
-"4981":{"active":true,"depth_chart_order":4,"depth_chart_position":"LWR","full_name":"Calvin Ridley","news_updated":"2026-12-01T04:55:47.829Z","position":"WR","status":"Active","team":"TEN"},
+"4981":{"active":true,"depth_chart_order":4,"depth_chart_position":"LWR","full_name":"Calvin Ridley","news_updated":"2026-12-04T20:55:10.840Z","position":"WR","status":"Active","team":"TEN"},
 "5223":{"active":true,"full_name":"Caleb Scott","news_updated":"2021-12-30T05:30:39.083Z","position":"WR","status":"Active","team":"TEN"},
 "5288":{"active":false,"full_name":"Donnie Ernsberger","injury_status":"Questionable","news_updated":"2021-08-15T00:25:37.889Z","position":"TE","status":"Inactive","team":"TEN"},
 "5967":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Tony Pollard","news_updated":"2026-12-03T15:00:55.518Z","position":"RB","status":"Active","team":"TEN"},
@@ -17,7 +17,7 @@
 "11113":{"active":true,"full_name":"Joel Wilson","news_updated":"2026-09-04T00:40:16.633Z","position":"TE","status":"Active","team":"TEN"},
 "11633":{"active":true,"full_name":"Jamari Thrash","news_updated":"2026-11-18T01:15:47.900Z","position":"WR","status":"Active","team":"TEN"},
 "12357":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"David Martin-Robinson","news_updated":"2026-11-25T17:30:10.569Z","position":"TE","status":"Active","team":"TEN"},
-"12499":{"active":true,"depth_chart_order":3,"depth_chart_position":"LWR","full_name":"Elic Ayomanor","news_updated":"2026-12-01T03:35:46.666Z","position":"WR","status":"Active","team":"TEN"},
+"12499":{"active":true,"depth_chart_order":3,"depth_chart_position":"LWR","full_name":"Elic Ayomanor","news_updated":"2026-12-04T20:40:10.960Z","position":"WR","status":"Active","team":"TEN"},
 "12502":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Gunnar Helm","news_updated":"2026-12-03T14:50:55.261Z","position":"TE","status":"Active","team":"TEN"},
 "12516":{"active":true,"full_name":"Kalel Mullings","news_updated":"2026-10-26T23:45:13.129Z","position":"RB","status":"Active","team":"TEN"},
 "12520":{"active":true,"depth_chart_order":5,"depth_chart_position":"RWR","full_name":"Xavier Restrepo","news_updated":"2026-12-01T04:50:47.893Z","position":"WR","status":"Active","team":"TEN"},
