@@ -1,0 +1,7 @@
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-04T23:35:11.446Z","old":"2026-12-04T22:35:12.632Z","player_id":"421","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-04T23:40:11.571Z","old":"2026-12-01T10:25:50.277Z","player_id":"7594","source":"projections_feed","team":"CAR"}
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-05T00:00:12.365Z","old":"2026-11-28T05:15:29.664Z","player_id":"8917","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-04T23:35:11.628Z","old":"2026-12-01T04:50:47.893Z","player_id":"12520","source":"projections_feed","team":"TEN"}
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"12699","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"injury_body_part","kind":"change","new":"Undisclosed","old":null,"player_id":"12699","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-04T23:35:35Z","2026-12-05T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-04T23:45:11.820Z","old":"2026-11-29T17:05:41.642Z","player_id":"13602","source":"projections_feed","team":"ATL"}
