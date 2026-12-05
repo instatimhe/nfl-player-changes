@@ -1,6 +1,6 @@
 {
 "2747":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jason Myers","news_updated":"2026-12-01T02:05:47.548Z","position":"K","status":"Active","team":"SEA"},
-"4039":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Cooper Kupp","injury_body_part":"Hip","injury_status":"Questionable","news_updated":"2026-12-04T00:36:00.351Z","position":"WR","status":"Active","team":"SEA"},
+"4039":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Cooper Kupp","injury_body_part":"Hip","injury_status":"Questionable","news_updated":"2026-12-05T00:25:12.159Z","position":"WR","status":"Active","team":"SEA"},
 "4189":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Eric Saubert","news_updated":"2026-09-28T01:50:58.965Z","position":"TE","status":"Active","team":"SEA"},
 "4464":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Nick Mullens","news_updated":"2026-12-02T21:40:03.982Z","position":"QB","status":"Active","team":"SEA"},
 "4936":{"active":true,"full_name":"Skyler Howard","position":"QB","status":"Active","team":"SEA"},
@@ -25,7 +25,7 @@
 "13047":{"active":true,"depth_chart_order":8,"depth_chart_position":"RB","full_name":"Jacardia Wright","injury_body_part":"Foot","injury_status":"Out","news_updated":"2026-10-07T00:05:02.577Z","position":"RB","status":"Active","team":"SEA"},
 "13151":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Nick Kallerup","news_updated":"2025-12-31T16:10:24.526Z","position":"TE","status":"Active","team":"SEA"},
 "13199":{"active":true,"full_name":"Montorie Foster Jr.","news_updated":"2026-11-10T04:55:45.714Z","position":"WR","status":"Active","team":"SEA"},
-"13286":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Jadarian Price","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-04T15:35:05.749Z","position":"RB","status":"Active","team":"SEA"},
+"13286":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Jadarian Price","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-05T00:20:12.239Z","position":"RB","status":"Active","team":"SEA"},
 "13313":{"active":true,"full_name":"Emmanuel Henderson Jr.","news_updated":"2026-09-03T04:15:38.179Z","position":"WR","status":"Active","team":"SEA"},
 "13904":{"active":true,"full_name":"Jacob De Jesus","news_updated":"2026-11-24T00:50:20.411Z","position":"WR","status":"Active","team":"SEA"}
 }
