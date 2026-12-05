@@ -9,13 +9,13 @@
 "7103":{"active":true,"full_name":"Tavien Feaster","news_updated":"2021-12-30T05:00:38.408Z","position":"RB","status":"Active","team":"ARI"},
 "7535":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Hunter Long","news_updated":"2026-11-29T20:20:42.894Z","position":"TE","status":"Active","team":"ARI"},
 "7599":{"active":true,"full_name":"Jermar Jefferson","news_updated":"2026-12-02T19:50:01.846Z","position":"RB","status":"Active","team":"ARI"},
-"7812":{"active":true,"depth_chart_order":1,"depth_chart_position":"SWR","full_name":"Simi Fehoko","news_updated":"2026-12-01T16:35:51.211Z","position":"WR","status":"Active","team":"ARI"},
+"7812":{"active":true,"depth_chart_order":1,"depth_chart_position":"SWR","full_name":"Simi Fehoko","news_updated":"2026-12-05T09:40:15.531Z","position":"WR","status":"Active","team":"ARI"},
 "8122":{"active":true,"depth_chart_order":6,"depth_chart_position":"RB","full_name":"Zonovan Knight","injury_body_part":"Back","injury_status":"Out","news_updated":"2026-12-04T22:15:12.372Z","position":"RB","status":"Active","team":"ARI"},
-"8130":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Trey McBride","news_updated":"2026-11-30T16:15:51.063Z","position":"TE","status":"Active","team":"ARI"},
-"8132":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Tyler Allgeier","news_updated":"2026-12-04T20:45:10.771Z","position":"RB","status":"Active","team":"ARI"},
+"8130":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Trey McBride","news_updated":"2026-12-05T09:40:15.497Z","position":"TE","status":"Active","team":"ARI"},
+"8132":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Tyler Allgeier","news_updated":"2026-12-05T09:35:15.481Z","position":"RB","status":"Active","team":"ARI"},
 "8143":{"active":true,"full_name":"Jerome Ford","news_updated":"2026-11-10T03:35:44.940Z","position":"RB","status":"Active","team":"ARI"},
 "8227":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Teagan Quitoriano","news_updated":"2026-11-23T16:35:16.896Z","position":"TE","status":"Active","team":"ARI"},
-"9220":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Evan Hull","news_updated":"2026-12-04T23:15:11.940Z","position":"RB","status":"Active","team":"ARI"},
+"9220":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Evan Hull","news_updated":"2026-12-05T09:40:15.537Z","position":"RB","status":"Active","team":"ARI"},
 "10221":{"active":true,"full_name":"Ronnie Bell","news_updated":"2026-11-18T01:15:47.929Z","position":"WR","status":"Active","team":"ARI"},
 "10231":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Elijah Higgins","news_updated":"2026-12-01T05:25:48.033Z","position":"TE","status":"Active","team":"ARI"},
 "10232":{"active":true,"depth_chart_order":9,"full_name":"Michael Wilson","injury_body_part":"Neck","injury_notes":"Fracture","injury_status":"IR","news_updated":"2026-11-12T07:20:33.062Z","position":"WR","status":"Inactive","team":"ARI"},
@@ -23,7 +23,7 @@
 "11034":{"active":true,"depth_chart_order":10,"full_name":"Jalen Brooks","injury_body_part":"Wrist","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-10-27T22:00:08.560Z","position":"WR","status":"Inactive","team":"ARI"},
 "11381":{"active":true,"full_name":"Travis Vokolek","news_updated":"2026-07-23T06:30:10.744Z","position":"TE","status":"Active","team":"ARI"},
 "11589":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Trey Benson","injury_body_part":"Knee","injury_status":"IR","news_updated":"2026-10-10T19:55:05.911Z","position":"RB","status":"Inactive","team":"ARI"},
-"11648":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Kedon Slovis","news_updated":"2026-12-04T18:15:12.952Z","position":"QB","status":"Active","team":"ARI"},
+"11648":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Kedon Slovis","news_updated":"2026-12-05T09:35:15.481Z","position":"QB","status":"Active","team":"ARI"},
 "11716":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Tip Reiman","injury_body_part":"Ankle","injury_status":"PUP","news_updated":"2026-10-26T22:35:11.718Z","position":"TE","status":"Active","team":"ARI"},
 "11748":{"active":true,"full_name":"Bub Means","news_updated":"2026-11-19T00:20:55.933Z","position":"WR","status":"Active","team":"ARI"},
 "12217":{"active":true,"full_name":"Shawn Bowman","news_updated":"2026-11-10T03:30:44.976Z","position":"TE","status":"Active","team":"ARI"},
@@ -32,5 +32,5 @@
 "13287":{"active":true,"depth_chart_order":8,"depth_chart_position":"RB","full_name":"Jeremiyah Love","injury_body_part":"Ankle","injury_notes":"Sprain","injury_status":"IR","news_updated":"2026-12-05T00:50:12.417Z","position":"RB","status":"Inactive","team":"ARI"},
 "13297":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Reggie Virgil","news_updated":"2026-12-02T02:45:55.105Z","position":"WR","status":"Active","team":"ARI"},
 "13428":{"active":true,"depth_chart_order":5,"depth_chart_position":"QB","full_name":"Joey Aguilar","news_updated":"2026-11-29T20:25:42.991Z","position":"QB","status":"Active","team":"ARI"},
-"13670":{"active":true,"depth_chart_order":2,"depth_chart_position":"LWR","full_name":"Harrison Wallace III","news_updated":"2026-12-04T22:20:11.323Z","position":"WR","status":"Active","team":"ARI"}
+"13670":{"active":true,"depth_chart_order":2,"depth_chart_position":"LWR","full_name":"Harrison Wallace III","news_updated":"2026-12-05T09:40:15.495Z","position":"WR","status":"Active","team":"ARI"}
 }
