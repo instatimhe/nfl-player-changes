@@ -59,3 +59,5 @@
 {"detected_between":["2026-12-05T03:35:34Z","2026-12-05T04:05:35Z"],"field":"news_updated","kind":"change","new":"2026-12-05T03:35:12.974Z","old":"2026-11-30T15:50:51.750Z","player_id":"12533","source":"projections_feed","team":"WAS"}
 {"detected_between":["2026-12-05T04:05:35Z","2026-12-05T04:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-05T04:25:13.339Z","old":"2026-12-04T21:30:12.460Z","player_id":"2505","source":"projections_feed","team":"CAR"}
 {"detected_between":["2026-12-05T04:35:37Z","2026-12-05T05:05:35Z"],"field":"news_updated","kind":"change","new":"2026-12-05T04:30:13.289Z","old":"2026-12-04T16:05:05.922Z","player_id":"8144","source":"projections_feed","team":"NO"}
+{"detected_between":["2026-12-05T05:05:35Z","2026-12-05T05:35:34Z"],"field":"news_updated","kind":"change","new":"2026-12-05T05:25:13.655Z","old":"2026-11-30T07:05:48.039Z","player_id":"7523","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-05T05:05:35Z","2026-12-05T05:35:34Z"],"field":"news_updated","kind":"change","new":"2026-12-05T05:20:13.703Z","old":"2026-12-04T19:40:10.703Z","player_id":"7543","source":"projections_feed","team":"NO"}
