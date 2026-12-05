@@ -64,3 +64,5 @@
 {"detected_between":["2026-12-05T05:35:33Z","2026-12-05T06:05:35Z"],"field":"news_updated","kind":"change","new":"2026-12-05T05:55:13.830Z","old":"2026-11-27T15:25:26.408Z","player_id":"6786","source":"projections_feed","team":"DAL"}
 {"detected_between":["2026-12-05T05:35:33Z","2026-12-05T06:05:35Z"],"field":"news_updated","kind":"change","new":"2026-12-05T05:45:13.805Z","old":"2026-12-02T22:05:02.916Z","player_id":"11562","source":"projections_feed","team":"NO"}
 {"detected_between":["2026-12-05T05:35:33Z","2026-12-05T06:05:35Z"],"field":"news_updated","kind":"change","new":"2026-12-05T05:40:13.996Z","old":"2026-11-30T14:30:50.661Z","player_id":"11630","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-05T06:05:34Z","2026-12-05T06:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-05T06:15:13.988Z","old":"2026-11-27T01:40:20.636Z","player_id":"3634","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-05T06:05:34Z","2026-12-05T06:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-05T06:00:14.610Z","old":"2026-12-04T20:50:12.342Z","player_id":"7002","source":"projections_feed","team":"NO"}
