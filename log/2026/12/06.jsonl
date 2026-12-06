@@ -114,3 +114,4 @@
 {"detected_between":["2026-12-06T11:05:37Z","2026-12-06T11:35:42Z"],"field":"news_updated","kind":"change","new":"2026-12-06T11:25:39.090Z","old":"2026-12-04T22:25:11.133Z","player_id":"12501","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-06T11:35:42Z","2026-12-06T12:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-06T11:30:39.166Z","old":"2026-12-04T22:15:11.120Z","player_id":"5850","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-06T11:35:42Z","2026-12-06T12:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-06T11:40:39.237Z","old":"2026-12-06T03:45:36.212Z","player_id":"11583","source":"projections_feed","team":"CAR"}
+{"detected_between":["2026-12-06T12:05:39Z","2026-12-06T12:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-06T12:25:39.251Z","old":"2026-12-06T11:30:39.166Z","player_id":"5850","source":"projections_feed","team":"GB"}
