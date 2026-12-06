@@ -1,0 +1,3 @@
+{"detected_between":["2026-12-06T00:05:36Z","2026-12-06T00:35:35Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"8183","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-06T00:05:36Z","2026-12-06T00:35:35Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Personal","player_id":"8183","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-06T00:05:36Z","2026-12-06T00:35:35Z"],"field":"news_updated","kind":"change","new":"2026-12-06T00:15:37.146Z","old":"2026-12-05T21:45:35.765Z","player_id":"8183","source":"projections_feed","team":"SF"}
