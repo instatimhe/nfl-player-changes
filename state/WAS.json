@@ -6,7 +6,7 @@
 "4219":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Jeremy McNichols","injury_body_part":"Foot","injury_status":"IR","news_updated":"2026-11-04T18:25:37.972Z","position":"RB","status":"Inactive","team":"WAS"},
 "4663":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Austin Ekeler","news_updated":"2026-12-04T22:40:12.770Z","position":"RB","status":"Active","team":"WAS"},
 "5927":{"active":true,"depth_chart_order":5,"full_name":"Terry McLaurin","injury_body_part":"Knee","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-10-30T17:15:13.095Z","position":"WR","status":"Inactive","team":"WAS"},
-"6803":{"active":true,"full_name":"Brandon Aiyuk","news_updated":"2026-12-05T17:40:32.940Z","position":"WR","status":"Active","team":"WAS"},
+"6803":{"active":true,"full_name":"Brandon Aiyuk","news_updated":"2026-12-06T08:10:37.759Z","position":"WR","status":"Active","team":"WAS"},
 "6853":{"active":true,"depth_chart_order":3,"depth_chart_position":"LWR","full_name":"Van Jefferson","news_updated":"2026-12-02T04:00:55.426Z","position":"WR","status":"Active","team":"WAS"},
 "7587":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Dyami Brown","news_updated":"2026-12-06T07:55:39.138Z","position":"WR","status":"Active","team":"WAS"},
 "7716":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"John Bates","news_updated":"2026-11-25T01:40:05.114Z","position":"TE","status":"Active","team":"WAS"},
@@ -27,6 +27,6 @@
 "13557":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Athan Kaliakmanis","news_updated":"2026-11-29T20:10:42.811Z","position":"QB","status":"Active","team":"WAS"},
 "13760":{"active":true,"full_name":"Jaden Bradley","news_updated":"2026-11-10T04:55:45.733Z","position":"WR","status":"Active","team":"WAS"},
 "13870":{"active":true,"full_name":"Quentin Moore","news_updated":"2026-10-21T23:10:51.841Z","position":"TE","status":"Active","team":"WAS"},
-"13963":{"active":true,"depth_chart_order":9,"depth_chart_position":"SWR","full_name":"Nick DeGennaro","news_updated":"2026-12-06T00:40:35.506Z","position":"WR","status":"Active","team":"WAS"},
+"13963":{"active":true,"depth_chart_order":9,"depth_chart_position":"SWR","full_name":"Nick DeGennaro","news_updated":"2026-12-06T08:15:39.479Z","position":"WR","status":"Active","team":"WAS"},
 "13968":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Drew Stevens","news_updated":"2026-12-01T02:00:47.518Z","position":"K","status":"Active","team":"WAS"}
 }
