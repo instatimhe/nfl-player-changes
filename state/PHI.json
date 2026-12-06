@@ -4,7 +4,7 @@
 "4314":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Johnny Mundt","news_updated":"2026-11-28T05:05:29.772Z","position":"TE","status":"Active","team":"PHI"},
 "4866":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Saquon Barkley","news_updated":"2026-12-04T22:30:11.291Z","position":"RB","status":"Active","team":"PHI"},
 "5022":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Dallas Goedert","injury_body_part":"Shoulder","injury_status":"Out","news_updated":"2026-12-04T21:40:11.163Z","position":"TE","status":"Active","team":"PHI"},
-"6828":{"active":true,"full_name":"A.J. Dillon","news_updated":"2026-12-06T02:20:35.767Z","position":"RB","status":"Active","team":"PHI"},
+"6828":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"A.J. Dillon","news_updated":"2026-12-06T02:20:35.767Z","position":"RB","status":"Active","team":"PHI"},
 "6904":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jalen Hurts","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-12-05T00:35:12.326Z","position":"QB","status":"Inactive","team":"PHI"},
 "7525":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"DeVonta Smith","injury_body_part":"Back","injury_status":"Questionable","news_updated":"2026-12-04T23:15:11.451Z","position":"WR","status":"Active","team":"PHI"},
 "7596":{"active":true,"depth_chart_order":4,"depth_chart_position":"LWR","full_name":"Elijah Moore","news_updated":"2026-11-27T22:40:27.629Z","position":"WR","status":"Active","team":"PHI"},
