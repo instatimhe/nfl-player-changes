@@ -568,3 +568,8 @@
 {"detected_between":["2026-12-07T22:35:37Z","2026-12-07T23:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-07T22:30:54.003Z","old":"2026-12-07T22:20:45.809Z","player_id":"11931","source":"projections_feed","team":"BAL"}
 {"detected_between":["2026-12-07T22:35:37Z","2026-12-07T23:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-07T22:45:53.335Z","old":"2026-12-07T21:55:45.343Z","player_id":"12457","source":"projections_feed","team":"PHI"}
 {"detected_between":["2026-12-07T22:35:37Z","2026-12-07T23:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-07T22:45:52.618Z","old":"2026-12-07T22:05:45.512Z","player_id":"13272","source":"projections_feed","team":"ARI"}
+{"detected_between":["2026-12-07T23:05:39Z","2026-12-07T23:35:35Z"],"field":"news_updated","kind":"change","new":"2026-12-07T23:15:54.197Z","old":"2026-12-04T22:20:12.941Z","player_id":"5872","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-07T23:05:39Z","2026-12-07T23:35:35Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"9756","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-07T23:05:39Z","2026-12-07T23:35:35Z"],"field":"injury_body_part","kind":"change","new":"Thumb","old":null,"player_id":"9756","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-07T23:05:39Z","2026-12-07T23:35:35Z"],"field":"injury_notes","kind":"change","new":"Surgery","old":null,"player_id":"9756","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-07T23:05:39Z","2026-12-07T23:35:35Z"],"field":"news_updated","kind":"change","new":"2026-12-07T23:25:54.664Z","old":"2026-12-07T06:50:47.980Z","player_id":"9756","source":"projections_feed","team":"MIN"}
