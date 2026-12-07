@@ -5,13 +5,13 @@
 "5409":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Tanner Hudson","injury_body_part":"Pectoral","injury_notes":"Strain","injury_status":"IR","news_updated":"2026-10-20T00:05:32.329Z","position":"TE","status":"Inactive","team":"CIN"},
 "6001":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Drew Sample","news_updated":"2026-12-01T03:25:47.722Z","position":"TE","status":"Active","team":"CIN"},
 "6770":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Joe Burrow","news_updated":"2026-12-07T03:00:45.123Z","position":"QB","status":"Active","team":"CIN"},
-"6801":{"active":true,"depth_chart_order":6,"depth_chart_position":"RWR","full_name":"Tee Higgins","injury_body_part":"Hamstring","injury_status":"Out","news_updated":"2026-12-06T17:05:41.066Z","position":"WR","status":"Active","team":"CIN"},
+"6801":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Tee Higgins","injury_body_part":"Hamstring","injury_status":"Out","news_updated":"2026-12-06T17:05:41.066Z","position":"WR","status":"Active","team":"CIN"},
 "7564":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Ja'Marr Chase","news_updated":"2026-12-06T23:05:45.190Z","position":"WR","status":"Active","team":"CIN"},
 "7839":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Evan McPherson","news_updated":"2026-12-07T03:30:46.640Z","position":"K","status":"Active","team":"CIN"},
 "9224":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Chase Brown","news_updated":"2026-12-06T23:45:44.423Z","position":"RB","status":"Active","team":"CIN"},
-"10226":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Andrei Iosivas","news_updated":"2026-12-07T01:05:44.862Z","position":"WR","status":"Active","team":"CIN"},
+"10226":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Andrei Iosivas","news_updated":"2026-12-07T01:05:44.862Z","position":"WR","status":"Active","team":"CIN"},
 "10983":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Sean Clifford","news_updated":"2026-12-05T22:00:34.579Z","position":"QB","status":"Active","team":"CIN"},
-"11068":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Mitch Tinsley","news_updated":"2026-11-01T16:55:34.967Z","position":"WR","status":"Active","team":"CIN"},
+"11068":{"active":true,"depth_chart_order":6,"depth_chart_position":"SWR","full_name":"Mitch Tinsley","news_updated":"2026-11-01T16:55:34.967Z","position":"WR","status":"Active","team":"CIN"},
 "11592":{"active":true,"depth_chart_order":6,"depth_chart_position":"TE","full_name":"Erick All Jr.","injury_body_part":"Knee - ACL","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-10-28T19:10:23.245Z","position":"TE","status":"Inactive","team":"CIN"},
 "11649":{"active":true,"full_name":"Kendall Milton","news_updated":"2026-09-02T00:40:24.516Z","position":"RB","status":"Active","team":"CIN"},
 "12062":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Cam Grandy","news_updated":"2026-10-26T21:20:11.064Z","position":"TE","status":"Active","team":"CIN"},
@@ -22,5 +22,5 @@
 "13282":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Jack Endries","news_updated":"2026-12-01T03:15:47.919Z","position":"TE","status":"Active","team":"CIN"},
 "13318":{"active":true,"full_name":"Noah Thomas","news_updated":"2026-09-02T00:55:24.616Z","position":"WR","status":"Active","team":"CIN"},
 "13436":{"active":true,"full_name":"Kentrel Bullock","news_updated":"2026-09-02T00:45:24.400Z","position":"RB","status":"Active","team":"CIN"},
-"13477":{"active":true,"depth_chart_order":3,"depth_chart_position":"LWR","full_name":"Colbie Young","news_updated":"2026-12-01T02:35:47.791Z","position":"WR","status":"Active","team":"CIN"}
+"13477":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Colbie Young","news_updated":"2026-12-01T02:35:47.791Z","position":"WR","status":"Active","team":"CIN"}
 }
