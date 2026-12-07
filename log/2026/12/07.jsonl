@@ -301,3 +301,4 @@
 {"detected_between":["2026-12-07T11:05:46Z","2026-12-07T11:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-07T10:55:49.619Z","old":"2026-12-06T23:45:44.416Z","player_id":"12499","source":"projections_feed","team":"TEN"}
 {"detected_between":["2026-12-07T11:05:46Z","2026-12-07T11:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-07T11:05:49.565Z","old":"2026-12-05T22:45:34.792Z","player_id":"12502","source":"projections_feed","team":"TEN"}
 {"detected_between":["2026-12-07T11:05:46Z","2026-12-07T11:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-07T10:55:49.634Z","old":"2026-12-06T22:15:43.540Z","player_id":"13279","source":"projections_feed","team":"TEN"}
+{"detected_between":["2026-12-07T12:35:43Z","2026-12-07T13:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-07T12:55:51.403Z","old":"2026-12-07T05:00:46.265Z","player_id":"4972","source":"projections_feed","team":"PIT"}
