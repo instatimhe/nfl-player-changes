@@ -275,3 +275,6 @@
 {"detected_between":["2026-12-06T22:05:39Z","2026-12-07T07:05:38Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"13429","source":"players_nfl","team":"MIA"}
 {"detected_between":["2026-12-06T22:05:39Z","2026-12-07T07:05:38Z"],"field":"depth_chart_order","kind":"change","new":11,"old":6,"player_id":"13491","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-06T22:05:39Z","2026-12-07T07:05:38Z"],"field":"depth_chart_order","kind":"change","new":6,"old":4,"player_id":"13577","source":"players_nfl","team":"DEN"}
+{"detected_between":["2026-12-07T09:35:36Z","2026-12-07T10:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-07T09:55:49.112Z","old":"2026-12-05T07:15:14.384Z","player_id":"4035","source":"projections_feed","team":"NO"}
+{"detected_between":["2026-12-07T09:35:36Z","2026-12-07T10:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-07T09:55:49.123Z","old":"2026-12-07T01:35:45.069Z","player_id":"7543","source":"projections_feed","team":"NO"}
+{"detected_between":["2026-12-07T09:35:36Z","2026-12-07T10:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-07T09:50:49.413Z","old":"2026-12-07T01:40:45.226Z","player_id":"11562","source":"projections_feed","team":"NO"}
