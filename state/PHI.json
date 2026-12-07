@@ -15,8 +15,8 @@
 "9230":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Tanner McKee","news_updated":"2026-11-25T01:05:03.726Z","position":"QB","status":"Active","team":"PHI"},
 "9486":{"active":true,"depth_chart_order":6,"depth_chart_position":"RWR","full_name":"Dontayvion Wicks","injury_body_part":"Ankle","injury_status":"IR","news_updated":"2026-11-21T21:45:58.351Z","position":"WR","status":"Inactive","team":"PHI"},
 "9489":{"active":true,"full_name":"Justin Shorter","news_updated":"2026-12-03T00:15:49.333Z","position":"WR","status":"Active","team":"PHI"},
-"11557":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Joe Milton","news_updated":"2026-12-07T16:00:49.879Z","position":"QB","status":"Active","team":"PHI"},
-"11577":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Will Shipley","news_updated":"2026-12-04T22:55:11.275Z","position":"RB","status":"Active","team":"PHI"},
+"11557":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Joe Milton","news_updated":"2026-12-07T18:25:45.701Z","position":"QB","status":"Active","team":"PHI"},
+"11577":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Will Shipley","news_updated":"2026-12-07T18:00:44.338Z","position":"RB","status":"Active","team":"PHI"},
 "11636":{"active":true,"depth_chart_order":9,"full_name":"Johnny Wilson","injury_body_part":"Knee","injury_status":"IR","news_updated":"2026-08-22T22:00:26.537Z","position":"WR","status":"Inactive","team":"PHI"},
 "12389":{"active":true,"full_name":"Hayden Rucci","news_updated":"2026-11-17T07:10:43.704Z","position":"TE","status":"Active","team":"PHI"},
 "12457":{"active":true,"full_name":"Jaydon Blue","news_updated":"2026-12-03T17:15:57.762Z","position":"RB","status":"Active","team":"PHI"},
@@ -24,5 +24,5 @@
 "13150":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Darius Cooper","news_updated":"2026-12-07T03:50:45.898Z","position":"WR","status":"Active","team":"PHI"},
 "13294":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Makai Lemon","news_updated":"2026-12-07T15:55:49.725Z","position":"WR","status":"Active","team":"PHI"},
 "13335":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Cole Payton","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-06T19:50:42.713Z","position":"QB","status":"Active","team":"PHI"},
-"13349":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Eli Stowers","news_updated":"2026-12-03T15:50:55.601Z","position":"TE","status":"Active","team":"PHI"}
+"13349":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Eli Stowers","news_updated":"2026-12-07T18:15:44.498Z","position":"TE","status":"Active","team":"PHI"}
 }
