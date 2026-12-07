@@ -1,7 +1,7 @@
 {
 "3451":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Ka'imi Fairbairn","news_updated":"2026-12-07T13:40:50.472Z","position":"K","status":"Active","team":"HOU"},
 "4718":{"active":true,"full_name":"Dare Ogunbowale","news_updated":"2026-12-03T07:40:53.614Z","position":"RB","status":"Active","team":"HOU"},
-"5001":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Dalton Schultz","news_updated":"2026-12-07T13:40:50.486Z","position":"TE","status":"Active","team":"HOU"},
+"5001":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Dalton Schultz","news_updated":"2026-12-07T18:30:44.571Z","position":"TE","status":"Active","team":"HOU"},
 "5892":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"David Montgomery","news_updated":"2026-12-07T13:30:50.415Z","position":"RB","status":"Active","team":"HOU"},
 "5985":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Foster Moreau","news_updated":"2026-11-21T01:50:51.392Z","position":"TE","status":"Active","team":"HOU"},
 "7568":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Brevin Jordan","news_updated":"2026-12-05T01:15:12.625Z","position":"TE","status":"Active","team":"HOU"},
@@ -23,7 +23,7 @@
 "12536":{"active":true,"depth_chart_order":8,"full_name":"Jaylin Noel","injury_body_part":"Toe","injury_notes":"Sprain","injury_status":"IR","news_updated":"2026-10-28T23:25:24.282Z","position":"WR","status":"Inactive","team":"HOU"},
 "12705":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Graham Mertz","injury_body_part":"Knee - ACL","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-08-16T06:15:10.169Z","position":"QB","status":"Inactive","team":"HOU"},
 "12848":{"active":true,"depth_chart_order":9,"depth_chart_position":"RWR","full_name":"Josh Kelly","news_updated":"2026-12-05T19:35:33.610Z","position":"WR","status":"Active","team":"HOU"},
-"13307":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Marlin Klein","news_updated":"2026-12-01T04:00:47.549Z","position":"TE","status":"Active","team":"HOU"},
+"13307":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Marlin Klein","news_updated":"2026-12-07T18:35:44.524Z","position":"TE","status":"Active","team":"HOU"},
 "13437":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Noah Whittington","injury_body_part":"Quadriceps","injury_notes":"Strain","injury_status":"Out","news_updated":"2026-10-01T23:25:16.144Z","position":"RB","status":"Active","team":"HOU"},
 "13541":{"active":true,"full_name":"Lewis Bond","news_updated":"2026-09-29T01:20:09.492Z","position":"WR","status":"Active","team":"HOU"},
 "13861":{"active":true,"full_name":"Daniel Sobkowicz","news_updated":"2026-11-27T07:45:24.034Z","position":"WR","status":"Active","team":"HOU"}
