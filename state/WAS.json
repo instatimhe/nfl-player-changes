@@ -3,7 +3,7 @@
 "2449":{"active":true,"depth_chart_order":1,"depth_chart_position":"SWR","full_name":"Stefon Diggs","news_updated":"2026-12-07T10:35:49.407Z","position":"WR","status":"Active","team":"WAS"},
 "3309":{"active":true,"full_name":"Wendell Smallwood","news_updated":"2022-01-04T06:16:01.310Z","position":"RB","status":"Active","team":"WAS"},
 "3333":{"active":true,"full_name":"Temarrick Hemingway","news_updated":"2022-01-11T05:30:31.265Z","position":"TE","status":"Active","team":"WAS"},
-"4219":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Jeremy McNichols","injury_body_part":"Foot","injury_status":"IR","news_updated":"2026-11-04T18:25:37.972Z","position":"RB","status":"Inactive","team":"WAS"},
+"4219":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Jeremy McNichols","injury_body_part":"Foot","injury_status":"IR","news_updated":"2026-11-04T18:25:37.972Z","position":"RB","status":"Inactive","team":"WAS"},
 "4663":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Austin Ekeler","news_updated":"2026-12-07T10:25:49.657Z","position":"RB","status":"Active","team":"WAS"},
 "5927":{"active":true,"depth_chart_order":5,"full_name":"Terry McLaurin","injury_body_part":"Knee","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-10-30T17:15:13.095Z","position":"WR","status":"Inactive","team":"WAS"},
 "6803":{"active":true,"full_name":"Brandon Aiyuk","news_updated":"2026-12-06T16:40:40.887Z","position":"WR","status":"Active","team":"WAS"},
@@ -23,10 +23,10 @@
 "12533":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Jacory Croskey-Merritt","news_updated":"2026-12-07T10:25:49.339Z","position":"RB","status":"Active","team":"WAS"},
 "12641":{"active":true,"depth_chart_order":8,"full_name":"Jaylin Lane","injury_body_part":"Ankle","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-10-22T00:50:52.992Z","position":"WR","status":"Inactive","team":"WAS"},
 "13301":{"active":true,"depth_chart_order":10,"depth_chart_position":"LWR","full_name":"Antonio Williams","injury_body_part":"Knee - Meniscus","injury_notes":"Surgery","injury_status":"Out","news_updated":"2026-12-02T18:30:01.141Z","position":"WR","status":"Active","team":"WAS"},
-"13418":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Robert Henry Jr.","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-06T16:55:41.317Z","position":"RB","status":"Active","team":"WAS"},
+"13418":{"active":true,"depth_chart_order":6,"depth_chart_position":"RB","full_name":"Robert Henry Jr.","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-06T16:55:41.317Z","position":"RB","status":"Active","team":"WAS"},
 "13557":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Athan Kaliakmanis","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-06T16:55:41.351Z","position":"QB","status":"Active","team":"WAS"},
 "13760":{"active":true,"full_name":"Jaden Bradley","news_updated":"2026-11-10T04:55:45.733Z","position":"WR","status":"Active","team":"WAS"},
 "13870":{"active":true,"full_name":"Quentin Moore","news_updated":"2026-10-21T23:10:51.841Z","position":"TE","status":"Active","team":"WAS"},
-"13963":{"active":true,"depth_chart_order":11,"depth_chart_position":"SWR","full_name":"Nick DeGennaro","news_updated":"2026-12-06T08:15:39.479Z","position":"WR","status":"Active","team":"WAS"},
+"13963":{"active":true,"full_name":"Nick DeGennaro","news_updated":"2026-12-06T08:15:39.479Z","position":"WR","status":"Active","team":"WAS"},
 "13968":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Drew Stevens","news_updated":"2026-12-07T10:45:49.389Z","position":"K","status":"Active","team":"WAS"}
 }
