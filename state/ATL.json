@@ -1,6 +1,6 @@
 {
 "812":{"active":true,"full_name":"Lee Smith","news_updated":"2022-01-26T02:45:35.105Z","position":"TE","status":"Active","team":"ATL"},
-"829":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Andy Dalton","news_updated":"2026-12-07T18:05:44.387Z","position":"QB","status":"Active","team":"ATL"},
+"829":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Andy Dalton","news_updated":"2026-12-07T18:05:44.387Z","position":"QB","status":"Active","team":"ATL"},
 "3202":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Austin Hooper","injury_body_part":"Concussion","injury_status":"Questionable","news_updated":"2026-12-07T00:25:45.912Z","position":"TE","status":"Active","team":"ATL"},
 "4922":{"active":true,"full_name":"Garrett Scantling","position":"WR","status":"Active","team":"ATL"},
 "5870":{"active":true,"full_name":"Daniel Jones","news_updated":"2026-12-07T19:00:44.685Z","position":"QB","status":"Active","team":"ATL"},
@@ -18,7 +18,7 @@
 "10937":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Moody","news_updated":"2026-12-08T02:10:18.434Z","position":"K","status":"Active","team":"ATL"},
 "11304":{"active":true,"full_name":"E.J. Jenkins","news_updated":"2026-10-26T21:30:11.732Z","position":"TE","status":"Active","team":"ATL"},
 "11474":{"active":true,"full_name":"Dylan Drummond","news_updated":"2026-09-01T04:45:16.883Z","position":"WR","status":"Active","team":"ATL"},
-"11559":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Michael Penix Jr.","injury_body_part":"Shoulder","injury_status":"Out","news_updated":"2026-12-07T17:55:45.848Z","position":"QB","status":"Active","team":"ATL"},
+"11559":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Michael Penix Jr.","injury_body_part":"Shoulder","injury_status":"Out","news_updated":"2026-12-07T17:55:45.848Z","position":"QB","status":"Active","team":"ATL"},
 "12460":{"active":true,"full_name":"Antwane Wells Jr.","news_updated":"2026-06-17T21:10:14.267Z","position":"WR","status":"Active","team":"ATL"},
 "12889":{"active":true,"depth_chart_order":5,"depth_chart_position":"RWR","full_name":"Beaux Collins","injury_body_part":"Concussion","injury_status":"Questionable","news_updated":"2026-12-07T00:30:46.187Z","position":"WR","status":"Active","team":"ATL"},
 "13320":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Zachariah Branch","news_updated":"2026-12-08T03:15:19.528Z","position":"WR","status":"Active","team":"ATL"},
