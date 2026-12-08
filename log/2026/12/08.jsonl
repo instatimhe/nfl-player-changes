@@ -1,0 +1,9 @@
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"4464","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"4464","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-07T23:45:16.775Z","old":"2026-12-07T23:15:54.197Z","player_id":"5872","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"7204","source":"projections_feed","team":"NE"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"injury_body_part","kind":"change","new":"Knee","old":null,"player_id":"7204","source":"projections_feed","team":"NE"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-07T23:30:54.643Z","old":"2026-12-02T19:50:01.846Z","player_id":"7599","source":"projections_feed","team":"ARI"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"9501","source":"projections_feed","team":"NE"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"injury_body_part","kind":"change","new":"Ankle","old":null,"player_id":"9501","source":"projections_feed","team":"NE"}
+{"detected_between":["2026-12-07T23:35:34Z","2026-12-08T00:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-07T23:55:16.970Z","old":"2026-12-07T23:25:54.664Z","player_id":"9756","source":"projections_feed","team":"MIN"}
