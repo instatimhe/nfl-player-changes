@@ -1,12 +1,12 @@
 {
 "1339":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Zach Ertz","news_updated":"2026-12-04T22:55:11.271Z","position":"TE","status":"Active","team":"PHI"},
-"4195":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Elliott","news_updated":"2026-12-08T01:45:18.165Z","position":"K","status":"Active","team":"PHI"},
+"4195":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Elliott","news_updated":"2026-12-08T11:55:33.700Z","position":"K","status":"Active","team":"PHI"},
 "4314":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Johnny Mundt","news_updated":"2026-11-28T05:05:29.772Z","position":"TE","status":"Active","team":"PHI"},
 "4866":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Saquon Barkley","news_updated":"2026-12-07T18:35:46.287Z","position":"RB","status":"Active","team":"PHI"},
 "5022":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Dallas Goedert","injury_body_part":"Shoulder","injury_status":"Out","news_updated":"2026-12-04T21:40:11.163Z","position":"TE","status":"Active","team":"PHI"},
 "6828":{"active":true,"full_name":"A.J. Dillon","news_updated":"2026-12-08T00:35:17.808Z","position":"RB","status":"Active","team":"PHI"},
 "6904":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jalen Hurts","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-12-07T22:20:45.663Z","position":"QB","status":"Inactive","team":"PHI"},
-"7525":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"DeVonta Smith","news_updated":"2026-12-07T03:45:45.389Z","position":"WR","status":"Active","team":"PHI"},
+"7525":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"DeVonta Smith","news_updated":"2026-12-08T11:35:33.771Z","position":"WR","status":"Active","team":"PHI"},
 "7596":{"active":true,"depth_chart_order":4,"depth_chart_position":"LWR","full_name":"Elijah Moore","news_updated":"2026-11-27T22:40:27.629Z","position":"WR","status":"Active","team":"PHI"},
 "8114":{"active":true,"full_name":"Erik Ezukanma","news_updated":"2026-10-07T23:50:02.015Z","position":"WR","status":"Active","team":"PHI"},
 "8177":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Grant Calcaterra","news_updated":"2026-10-26T21:20:11.079Z","position":"TE","status":"Active","team":"PHI"},
@@ -22,7 +22,7 @@
 "12457":{"active":true,"full_name":"Jaydon Blue","news_updated":"2026-12-07T22:45:53.335Z","position":"RB","status":"Active","team":"PHI"},
 "12907":{"active":true,"full_name":"Quentin Skinner","news_updated":"2026-11-18T19:15:53.772Z","position":"WR","status":"Active","team":"PHI"},
 "13150":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Darius Cooper","news_updated":"2026-12-08T03:30:18.161Z","position":"WR","status":"Active","team":"PHI"},
-"13294":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Makai Lemon","news_updated":"2026-12-07T15:55:49.725Z","position":"WR","status":"Active","team":"PHI"},
+"13294":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Makai Lemon","news_updated":"2026-12-08T11:35:33.742Z","position":"WR","status":"Active","team":"PHI"},
 "13335":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Cole Payton","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-06T19:50:42.713Z","position":"QB","status":"Active","team":"PHI"},
-"13349":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Eli Stowers","news_updated":"2026-12-07T18:15:44.498Z","position":"TE","status":"Active","team":"PHI"}
+"13349":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Eli Stowers","news_updated":"2026-12-08T11:45:33.836Z","position":"TE","status":"Active","team":"PHI"}
 }
