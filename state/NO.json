@@ -1,6 +1,6 @@
 {
 "1979":{"active":true,"full_name":"Blake Bortles","news_updated":"2022-10-05T14:30:59.619Z","position":"QB","status":"Active","team":"NO"},
-"4035":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Alvin Kamara","news_updated":"2026-12-08T03:00:19.402Z","position":"RB","status":"Active","team":"NO"},
+"4035":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Alvin Kamara","news_updated":"2026-12-08T03:00:19.402Z","position":"RB","status":"Active","team":"NO"},
 "5744":{"active":true,"full_name":"Eldridge Massington","news_updated":"2018-08-05T22:25:02.281Z","position":"WR","status":"Active","team":"NO"},
 "5857":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Noah Fant","news_updated":"2026-12-07T10:15:49.459Z","position":"TE","status":"Active","team":"NO"},
 "7002":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Juwan Johnson","news_updated":"2026-12-07T10:15:49.474Z","position":"TE","status":"Active","team":"NO"},
@@ -15,7 +15,7 @@
 "11245":{"active":true,"full_name":"Patrick Murtagh","news_updated":"2026-11-25T00:20:03.701Z","position":"TE","status":"Active","team":"NO"},
 "11506":{"active":true,"full_name":"Jalen Cropper","news_updated":"2026-09-29T01:25:09.251Z","position":"WR","status":"Active","team":"NO"},
 "11562":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Spencer Rattler","news_updated":"2026-12-07T09:50:49.413Z","position":"QB","status":"Active","team":"NO"},
-"11579":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Audric Estime","news_updated":"2026-12-07T16:55:50.039Z","position":"RB","status":"Active","team":"NO"},
+"11579":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Audric Estime","news_updated":"2026-12-07T16:55:50.039Z","position":"RB","status":"Active","team":"NO"},
 "11653":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Charlie Smyth","news_updated":"2026-12-08T00:50:17.910Z","position":"K","status":"Active","team":"NO"},
 "11834":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Devaughn Vele","news_updated":"2026-12-07T10:15:49.486Z","position":"WR","status":"Active","team":"NO"},
 "11895":{"active":true,"depth_chart_order":9,"depth_chart_position":"LWR","full_name":"Mason Tipton","injury_body_part":"Groin","injury_status":"PUP","news_updated":"2026-08-31T18:45:14.889Z","position":"WR","status":"Active","team":"NO"},
@@ -25,7 +25,7 @@
 "13277":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"CJ Donaldson","injury_body_part":"Leg","injury_status":"Questionable","news_updated":"2026-12-07T21:40:47.777Z","position":"RB","status":"Active","team":"NO"},
 "13281":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Jordyn Tyson","news_updated":"2026-12-07T10:05:48.978Z","position":"WR","status":"Active","team":"NO"},
 "13319":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Oscar Delp","news_updated":"2026-11-28T16:35:32.944Z","position":"TE","status":"Active","team":"NO"},
-"13420":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Bryce Lance","news_updated":"2026-12-02T02:25:54.861Z","position":"WR","status":"Active","team":"NO"},
-"13533":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Barion Brown","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-07T22:25:54.296Z","position":"WR","status":"Active","team":"NO"},
+"13420":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Bryce Lance","news_updated":"2026-12-02T02:25:54.861Z","position":"WR","status":"Active","team":"NO"},
+"13533":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Barion Brown","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-07T22:25:54.296Z","position":"WR","status":"Active","team":"NO"},
 "13806":{"active":true,"full_name":"Matt Lauter","news_updated":"2026-11-11T07:30:24.270Z","position":"TE","status":"Active","team":"NO"}
 }
