@@ -163,3 +163,4 @@
 {"detected_between":["2026-12-07T22:05:38Z","2026-12-08T07:05:46Z"],"field":"depth_chart_order","kind":"change","new":5,"old":6,"player_id":"13423","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-07T22:05:38Z","2026-12-08T07:05:46Z"],"field":"depth_chart_order","kind":"change","new":6,"old":11,"player_id":"13491","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-07T22:05:38Z","2026-12-08T07:05:46Z"],"field":"depth_chart_order","kind":"change","new":4,"old":6,"player_id":"13577","source":"players_nfl","team":"DEN"}
+{"detected_between":["2026-12-08T07:05:46Z","2026-12-08T07:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-08T07:00:19.714Z","old":"2026-12-08T05:20:20.118Z","player_id":"8137","source":"projections_feed","team":"DAL"}
