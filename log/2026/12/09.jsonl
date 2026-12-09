@@ -1,0 +1,9 @@
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"6786","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"injury_body_part","kind":"change","new":"Ankle","old":null,"player_id":"6786","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-08T23:40:37.047Z","old":"2026-12-08T13:05:34.504Z","player_id":"6786","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-08T23:35:37.017Z","old":"2026-11-10T23:40:20.096Z","player_id":"7496","source":"projections_feed","team":"IND"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"7588","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"injury_body_part","kind":"change","new":"Ankle","old":null,"player_id":"7588","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-08T23:45:37.120Z","old":"2026-12-08T12:45:34.141Z","player_id":"7588","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-08T23:25:36.968Z","old":"2026-12-01T02:30:47.946Z","player_id":"11762","source":"projections_feed","team":"IND"}
+{"detected_between":["2026-12-08T23:35:35Z","2026-12-09T00:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-08T23:45:37.137Z","old":"2026-12-08T22:20:37.633Z","player_id":"13208","source":"projections_feed","team":"NO"}
