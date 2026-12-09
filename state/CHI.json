@@ -1,7 +1,7 @@
 {
 "1737":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Case Keenum","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-06T17:05:41.449Z","position":"QB","status":"Active","team":"CHI"},
 "2020":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Cairo Santos","news_updated":"2026-12-08T01:45:18.149Z","position":"K","status":"Active","team":"CHI"},
-"3634":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Kalif Raymond","news_updated":"2026-12-07T18:25:45.716Z","position":"WR","status":"Active","team":"CHI"},
+"3634":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Kalif Raymond","news_updated":"2026-12-09T01:50:38.040Z","position":"WR","status":"Active","team":"CHI"},
 "4930":{"active":true,"full_name":"Franko House","position":"TE","status":"Active","team":"CHI"},
 "5282":{"active":false,"full_name":"Duplicate Player","position":"WR","status":"Inactive","team":"CHI"},
 "5638":{"active":true,"full_name":"Shaq Roland","news_updated":"2018-06-14T23:15:01.361Z","position":"WR","status":"Active","team":"CHI"},
@@ -15,7 +15,7 @@
 "8129":{"active":true,"full_name":"Dameon Pierce","news_updated":"2026-11-30T23:05:45.408Z","position":"RB","status":"Active","team":"CHI"},
 "8423":{"active":true,"depth_chart_order":6,"depth_chart_position":"RB","full_name":"Brittain Brown","injury_body_part":"Undisclosed","injury_status":"IR","news_updated":"2026-08-31T16:25:13.409Z","position":"RB","status":"Inactive","team":"CHI"},
 "8755":{"active":true,"full_name":"Kaden Davis","news_updated":"2026-09-15T02:55:09.010Z","position":"WR","status":"Active","team":"CHI"},
-"10235":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Roschon Johnson","news_updated":"2026-12-03T00:55:49.633Z","position":"RB","status":"Active","team":"CHI"},
+"10235":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Roschon Johnson","news_updated":"2026-12-09T01:55:37.999Z","position":"RB","status":"Active","team":"CHI"},
 "11256":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Tyson Bagent","news_updated":"2026-10-18T16:15:56.612Z","position":"QB","status":"Active","team":"CHI"},
 "11260":{"active":true,"full_name":"Robert Burns","position":"FB","status":"Active","team":"CHI"},
 "11299":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Zavier Scott","injury_body_part":"Wrist","injury_status":"IR","news_updated":"2026-11-05T21:25:46.151Z","position":"RB","status":"Inactive","team":"CHI"},
