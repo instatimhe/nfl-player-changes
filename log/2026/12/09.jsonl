@@ -92,3 +92,5 @@
 {"detected_between":["2026-12-08T22:05:43Z","2026-12-09T07:05:36Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"13346","source":"players_nfl","team":"CLE"}
 {"detected_between":["2026-12-08T22:05:43Z","2026-12-09T07:05:36Z"],"field":"depth_chart_order","kind":"change","new":9,"old":7,"player_id":"13621","source":"players_nfl","team":"CLE"}
 {"detected_between":["2026-12-08T22:05:43Z","2026-12-09T07:05:36Z"],"kind":"fill","player_id":"13630","record":{"active":true,"full_name":"Evan Svoboda","status":"Active"},"source":"players_nfl","team":"NO"}
+{"detected_between":["2026-12-09T07:05:35Z","2026-12-09T07:35:44Z"],"field":"news_updated","kind":"change","new":"2026-12-09T07:15:39.911Z","old":"2026-12-04T23:35:11.446Z","player_id":"421","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-09T07:05:35Z","2026-12-09T07:35:44Z"],"field":"news_updated","kind":"change","new":"2026-12-09T06:55:39.771Z","old":"2026-12-07T06:40:48.299Z","player_id":"4199","source":"projections_feed","team":"MIN"}
