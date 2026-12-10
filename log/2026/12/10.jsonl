@@ -146,3 +146,6 @@
 {"detected_between":["2026-12-10T07:05:36Z","2026-12-10T14:35:41Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"12501","source":"players_nfl","team":"GB"}
 {"detected_between":["2026-12-10T07:05:36Z","2026-12-10T14:35:41Z"],"field":"depth_chart_order","kind":"change","new":3,"old":2,"player_id":"13150","source":"players_nfl","team":"PHI"}
 {"detected_between":["2026-12-10T07:05:36Z","2026-12-10T14:35:41Z"],"field":"depth_chart_order","kind":"change","new":2,"old":3,"player_id":"13294","source":"players_nfl","team":"PHI"}
+{"detected_between":["2026-12-10T14:35:40Z","2026-12-10T15:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-10T14:45:38.446Z","old":"2026-12-07T10:05:48.991Z","player_id":"8144","source":"projections_feed","team":"NO"}
+{"detected_between":["2026-12-10T14:35:40Z","2026-12-10T15:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-10T14:25:38.108Z","old":"2026-12-09T17:45:21.581Z","player_id":"9221","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-10T14:35:40Z","2026-12-10T15:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-10T14:30:38.279Z","old":"2026-11-30T16:45:51.250Z","player_id":"9482","source":"projections_feed","team":"LV"}
