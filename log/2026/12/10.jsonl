@@ -141,3 +141,4 @@
 {"detected_between":["2026-12-10T07:05:36Z","2026-12-10T07:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-10T07:10:26.844Z","old":"2026-12-07T17:40:51.945Z","player_id":"7523","source":"projections_feed","team":"JAX"}
 {"detected_between":["2026-12-10T07:35:39Z","2026-12-10T08:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-10T07:45:27.196Z","old":"2026-12-09T20:50:22.576Z","player_id":"2216","source":"projections_feed","team":"SF"}
 {"detected_between":["2026-12-10T08:05:37Z","2026-12-10T08:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-10T08:00:27.224Z","old":"2026-12-08T03:55:19.174Z","player_id":"13264","source":"projections_feed","team":"CIN"}
+{"detected_between":["2026-12-10T13:05:42Z","2026-12-10T13:35:46Z"],"field":"news_updated","kind":"change","new":"2026-12-10T13:15:37.671Z","old":"2026-12-01T02:55:47.755Z","player_id":"13293","source":"projections_feed","team":"BAL"}
