@@ -140,3 +140,4 @@
 {"detected_between":["2026-12-09T22:06:08Z","2026-12-10T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":7,"old":9,"player_id":"13621","source":"players_nfl","team":"CLE"}
 {"detected_between":["2026-12-10T07:05:36Z","2026-12-10T07:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-10T07:10:26.844Z","old":"2026-12-07T17:40:51.945Z","player_id":"7523","source":"projections_feed","team":"JAX"}
 {"detected_between":["2026-12-10T07:35:39Z","2026-12-10T08:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-10T07:45:27.196Z","old":"2026-12-09T20:50:22.576Z","player_id":"2216","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-10T08:05:37Z","2026-12-10T08:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-10T08:00:27.224Z","old":"2026-12-08T03:55:19.174Z","player_id":"13264","source":"projections_feed","team":"CIN"}
