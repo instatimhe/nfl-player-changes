@@ -50,3 +50,4 @@
 {"detected_between":["2026-12-11T01:35:36Z","2026-12-11T02:05:44Z"],"field":"news_updated","kind":"change","new":"2026-12-11T01:40:20.242Z","old":"2026-06-05T01:15:39.428Z","player_id":"4602","source":"projections_feed","team":"PIT"}
 {"detected_between":["2026-12-11T01:35:36Z","2026-12-11T02:05:44Z"],"field":"news_updated","kind":"change","new":"2026-12-11T01:30:20.111Z","old":"2026-12-05T00:45:12.094Z","player_id":"7536","source":"projections_feed","team":"JAX"}
 {"detected_between":["2026-12-11T01:35:36Z","2026-12-11T02:05:44Z"],"field":"news_updated","kind":"change","new":"2026-12-11T01:40:20.244Z","old":"2026-12-10T01:25:25.116Z","player_id":"10234","source":"projections_feed","team":"LAC"}
+{"detected_between":["2026-12-11T02:05:44Z","2026-12-11T02:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-11T02:25:19.913Z","old":"2026-12-10T21:05:17.845Z","player_id":"6806","source":"projections_feed","team":"JAX"}
