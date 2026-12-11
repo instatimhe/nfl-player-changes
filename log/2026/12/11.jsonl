@@ -78,3 +78,10 @@
 {"detected_between":["2026-12-11T05:35:37Z","2026-12-11T06:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-11T05:25:21.585Z","old":"2026-12-09T22:00:23.618Z","player_id":"11292","source":"projections_feed","team":"NE"}
 {"detected_between":["2026-12-11T05:35:37Z","2026-12-11T06:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-11T06:00:21.330Z","old":"2026-12-10T23:15:19.921Z","player_id":"12506","source":"projections_feed","team":"CLE"}
 {"detected_between":["2026-12-11T05:35:37Z","2026-12-11T06:05:37Z"],"field":"news_updated","kind":"change","new":"2026-12-11T05:45:21.137Z","old":"2026-12-10T23:30:19.212Z","player_id":"13298","source":"projections_feed","team":"CLE"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":5,"old":6,"player_id":"5859","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"field":"depth_chart_position","kind":"change","new":null,"old":"LWR","player_id":"5938","source":"players_nfl","team":"DEN"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":null,"old":6,"player_id":"5938","source":"players_nfl","team":"DEN"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":8,"old":7,"player_id":"7757","source":"players_nfl","team":"PIT"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"kind":"fill","player_id":"11145","record":{"active":true,"full_name":"Tanner Brown","status":"Active"},"source":"players_nfl","team":"NO"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"12542","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-10T22:05:37Z","2026-12-11T07:05:37Z"],"field":"depth_chart_order","kind":"change","new":7,"old":4,"player_id":"12547","source":"players_nfl","team":"NE"}
