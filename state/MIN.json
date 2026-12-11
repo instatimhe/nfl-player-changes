@@ -17,7 +17,7 @@
 "11911":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Jeshaun Jones","news_updated":"2026-11-22T08:05:03.813Z","position":"WR","status":"Active","team":"MIN"},
 "11964":{"active":true,"full_name":"Dayton Wade","news_updated":"2026-12-03T07:40:53.589Z","position":"WR","status":"Active","team":"MIN"},
 "12496":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Tai Felton","news_updated":"2026-12-08T16:40:34.334Z","position":"WR","status":"Active","team":"MIN"},
-"12700":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Gavin Bartholomew","news_updated":"2026-12-09T02:45:38.307Z","position":"TE","status":"Active","team":"MIN"},
+"12700":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Gavin Bartholomew","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-12-09T02:45:38.307Z","position":"TE","status":"Active","team":"MIN"},
 "12775":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Max Brosmer","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-23T00:10:10.275Z","position":"QB","status":"Active","team":"MIN"},
 "13032":{"active":true,"full_name":"Marshall Lang","news_updated":"2026-09-02T07:30:27.816Z","position":"TE","status":"Active","team":"MIN"},
 "13075":{"active":true,"depth_chart_order":9,"depth_chart_position":"SWR","full_name":"Myles Price","injury_body_part":"Groin","injury_status":"Out","news_updated":"2026-12-09T20:55:24.581Z","position":"WR","status":"Active","team":"MIN"},
