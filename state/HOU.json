@@ -1,7 +1,7 @@
 {
-"3451":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Ka'imi Fairbairn","news_updated":"2026-12-08T01:55:18.355Z","position":"K","status":"Active","team":"HOU"},
+"3451":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Ka'imi Fairbairn","news_updated":"2026-12-12T12:30:50.783Z","position":"K","status":"Active","team":"HOU"},
 "4718":{"active":true,"full_name":"Dare Ogunbowale","news_updated":"2026-12-03T07:40:53.614Z","position":"RB","status":"Active","team":"HOU"},
-"5001":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Dalton Schultz","news_updated":"2026-12-08T02:25:17.809Z","position":"TE","status":"Active","team":"HOU"},
+"5001":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Dalton Schultz","news_updated":"2026-12-12T12:40:50.879Z","position":"TE","status":"Active","team":"HOU"},
 "5892":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"David Montgomery","injury_body_part":"Foot","injury_status":"IR","news_updated":"2026-12-09T17:15:44.175Z","position":"RB","status":"Inactive","team":"HOU"},
 "5985":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Foster Moreau","news_updated":"2026-11-21T01:50:51.392Z","position":"TE","status":"Active","team":"HOU"},
 "7568":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Brevin Jordan","news_updated":"2026-12-05T01:15:12.625Z","position":"TE","status":"Active","team":"HOU"},
@@ -10,7 +10,7 @@
 "9502":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Tank Dell","injury_body_part":"Shoulder","injury_status":"Questionable","news_updated":"2026-12-11T22:40:47.805Z","position":"WR","status":"Active","team":"HOU"},
 "9504":{"active":true,"depth_chart_order":6,"depth_chart_position":"RWR","full_name":"Kayshon Boutte","injury_body_part":"Hip","injury_status":"Out","news_updated":"2026-12-11T21:20:46.110Z","position":"WR","status":"Active","team":"HOU"},
 "9758":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"C.J. Stroud","news_updated":"2026-12-07T13:30:50.433Z","position":"QB","status":"Active","team":"HOU"},
-"10218":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Xavier Hutchinson","news_updated":"2026-12-08T03:40:18.308Z","position":"WR","status":"Active","team":"HOU"},
+"10218":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Xavier Hutchinson","news_updated":"2026-12-12T12:45:51.037Z","position":"WR","status":"Active","team":"HOU"},
 "11199":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Emari Demercado","news_updated":"2026-12-08T21:15:36.273Z","position":"RB","status":"Active","team":"HOU"},
 "11320":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Nikko Remigio","news_updated":"2026-12-11T23:20:46.721Z","position":"WR","status":"Active","team":"HOU"},
 "11588":{"active":true,"full_name":"Jawhar Jordan","news_updated":"2026-12-10T15:25:38.736Z","position":"RB","status":"Active","team":"HOU"},
