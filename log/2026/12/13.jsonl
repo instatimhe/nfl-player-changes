@@ -90,3 +90,4 @@
 {"detected_between":["2026-12-13T07:05:35Z","2026-12-13T07:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-13T07:20:58.491Z","old":"2026-12-12T23:40:54.725Z","player_id":"12860","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-13T07:05:35Z","2026-12-13T07:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-13T07:20:58.466Z","old":"2025-07-19T18:30:10.943Z","player_id":"12928","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-13T07:05:35Z","2026-12-13T07:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-13T07:00:58.464Z","old":"2026-12-12T17:15:52.604Z","player_id":"13339","source":"projections_feed","team":"IND"}
+{"detected_between":["2026-12-13T07:35:40Z","2026-12-13T08:05:35Z"],"field":"news_updated","kind":"change","new":"2026-12-13T07:30:58.419Z","old":"2026-12-12T23:50:54.728Z","player_id":"8253","source":"projections_feed","team":"LV"}
