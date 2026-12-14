@@ -284,3 +284,5 @@
 {"detected_between":["2026-12-13T22:05:42Z","2026-12-14T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":9,"old":5,"player_id":"13402","source":"players_nfl","team":"BUF"}
 {"detected_between":["2026-12-14T06:35:39Z","2026-12-14T07:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-14T06:40:08.110Z","old":"2026-12-14T01:15:07.765Z","player_id":"13833","source":"projections_feed","team":"NYG"}
 {"detected_between":["2026-12-14T07:05:40Z","2026-12-14T07:35:45Z"],"field":"news_updated","kind":"change","new":"2026-12-14T07:05:06.606Z","old":"2026-12-14T05:05:06.278Z","player_id":"8167","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-14T08:35:38Z","2026-12-14T09:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-14T08:35:09.252Z","old":"2026-12-14T06:35:06.448Z","player_id":"9484","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-14T08:35:38Z","2026-12-14T09:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-14T08:35:09.204Z","old":"2026-12-14T00:35:04.704Z","player_id":"12483","source":"projections_feed","team":"LV"}
