@@ -389,3 +389,7 @@
 {"detected_between":["2026-12-14T07:05:40Z","2026-12-14T14:35:43Z"],"field":"depth_chart_order","kind":"change","new":7,"old":9,"player_id":"13621","source":"players_nfl","team":"CLE"}
 {"detected_between":["2026-12-14T07:05:40Z","2026-12-14T14:35:43Z"],"field":"depth_chart_order","kind":"change","new":8,"old":7,"player_id":"13712","source":"players_nfl","team":"CHI"}
 {"detected_between":["2026-12-14T07:05:40Z","2026-12-14T14:35:43Z"],"field":"depth_chart_order","kind":"change","new":4,"old":3,"player_id":"14026","source":"players_nfl","team":"MIA"}
+{"detected_between":["2026-12-14T14:35:42Z","2026-12-14T15:05:43Z"],"field":"news_updated","kind":"change","new":"2026-12-14T14:25:09.100Z","old":"2026-12-14T13:50:08.996Z","player_id":"4046","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-14T14:35:42Z","2026-12-14T15:05:43Z"],"field":"news_updated","kind":"change","new":"2026-12-14T14:40:09.126Z","old":"2026-12-14T00:40:05.022Z","player_id":"7090","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-14T14:35:42Z","2026-12-14T15:05:43Z"],"field":"news_updated","kind":"change","new":"2026-12-14T14:40:09.414Z","old":"2026-12-14T14:15:09.083Z","player_id":"9484","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-14T14:35:42Z","2026-12-14T15:05:43Z"],"field":"news_updated","kind":"change","new":"2026-12-14T14:25:09.256Z","old":"2026-12-11T07:35:23.301Z","player_id":"11564","source":"projections_feed","team":"NE"}
