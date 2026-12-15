@@ -260,3 +260,29 @@
 {"detected_between":["2026-12-15T21:05:36Z","2026-12-15T21:35:40Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13321","source":"projections_feed","team":"LAR"}
 {"detected_between":["2026-12-15T21:05:36Z","2026-12-15T21:35:40Z"],"field":"injury_body_part","kind":"change","new":"Undisclosed","old":null,"player_id":"13321","source":"projections_feed","team":"LAR"}
 {"detected_between":["2026-12-15T21:05:36Z","2026-12-15T21:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-15T21:20:05.032Z","old":"2026-09-02T03:00:26.098Z","player_id":"13321","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-15T22:00:03.876Z","old":"2026-12-15T01:15:50.938Z","player_id":"2216","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":5,"old":6,"player_id":"4351","source":"players_nfl","team":"NYJ"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-15T22:00:05.152Z","old":"2026-12-15T01:25:50.956Z","player_id":"5872","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"6109","source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"injury_status","kind":"change","new":"IR","old":"Out","player_id":"6451","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"injury_body_part","kind":"change","new":"Knee - ACL","old":"Knee","player_id":"6451","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"injury_notes","kind":"change","new":"Surgery","old":null,"player_id":"6451","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"7670","source":"players_nfl","team":"BUF"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_position","kind":"change","new":null,"old":"SWR","player_id":"7746","source":"players_nfl","team":"JAX"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":null,"old":5,"player_id":"7746","source":"players_nfl","team":"JAX"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-15T21:45:03.758Z","old":"2026-11-22T00:10:59.481Z","player_id":"8116","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":6,"old":5,"player_id":"11439","source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":2,"old":3,"player_id":"11564","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"11647","source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":6,"old":8,"player_id":"12539","source":"players_nfl","team":"NYJ"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"12547","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"injury_status","kind":"change","new":"IR","old":"Out","player_id":"12700","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"injury_body_part","kind":"change","new":"Knee - MCL","old":"Knee","player_id":"12700","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-15T21:35:39Z","2026-12-15T22:05:39Z"],"field":"injury_notes","kind":"change","new":"Sprain","old":null,"player_id":"12700","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"kind":"fill","player_id":"12860","record":{"active":true,"full_name":"Theo Wease Jr.","status":"Active"},"source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"13295","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":2,"old":3,"player_id":"13303","source":"players_nfl","team":"NYJ"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":7,"old":9,"player_id":"13402","source":"players_nfl","team":"BUF"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":3,"old":9,"player_id":"13603","source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":7,"old":10,"player_id":"13825","source":"players_nfl","team":"NYJ"}
+{"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"13964","source":"players_nfl","team":"NE"}
