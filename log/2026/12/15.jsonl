@@ -146,3 +146,5 @@
 {"detected_between":["2026-12-14T22:05:42Z","2026-12-15T07:05:38Z"],"field":"depth_chart_order","kind":"change","new":11,"old":6,"player_id":"13491","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-14T22:05:42Z","2026-12-15T07:05:38Z"],"field":"depth_chart_order","kind":"change","new":8,"old":4,"player_id":"13554","source":"players_nfl","team":"JAX"}
 {"detected_between":["2026-12-14T22:05:42Z","2026-12-15T07:05:38Z"],"kind":"fill","player_id":"13603","record":{"active":true,"depth_chart_order":9,"depth_chart_position":"RB","full_name":"Gregory Desrosiers Jr.","status":"Active"},"source":"players_nfl","team":"LAC"}
+{"detected_between":["2026-12-15T07:05:37Z","2026-12-15T07:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-15T07:25:52.993Z","old":"2026-12-15T04:30:52.922Z","player_id":"5947","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-15T07:05:37Z","2026-12-15T07:35:37Z"],"field":"news_updated","kind":"change","new":"2026-12-15T07:10:52.951Z","old":"2026-12-15T04:25:52.726Z","player_id":"12490","source":"projections_feed","team":"JAX"}
