@@ -1,0 +1,16 @@
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"news_updated","kind":"change","new":"2026-12-14T23:30:50.102Z","old":"2026-12-14T22:50:51.487Z","player_id":"2133","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"7021","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Concussion","player_id":"7021","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"10219","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"10219","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"12490","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Ankle","player_id":"12490","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"news_updated","kind":"change","new":"2026-12-14T23:55:50.830Z","old":"2026-12-14T19:10:48.665Z","player_id":"12490","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13289","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"13289","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13423","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"13423","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13491","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"13491","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13554","source":"projections_feed","team":"JAX"}
+{"detected_between":["2026-12-14T23:35:39Z","2026-12-15T00:05:45Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"13554","source":"projections_feed","team":"JAX"}
