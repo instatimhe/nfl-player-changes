@@ -286,3 +286,10 @@
 {"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":3,"old":9,"player_id":"13603","source":"players_nfl","team":"LAC"}
 {"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":7,"old":10,"player_id":"13825","source":"players_nfl","team":"NYJ"}
 {"detected_between":["2026-12-15T14:35:41Z","2026-12-15T22:05:39Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"13964","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"kind":"enter","player_id":"5113","record":{"news_updated":"2026-12-15T21:55:04.000Z","position":"WR","team":"DET"},"source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-15T22:05:03.928Z","old":"2026-12-15T22:00:05.152Z","player_id":"5872","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-15T22:15:04.490Z","old":"2026-12-15T21:45:03.758Z","player_id":"8116","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"kind":"enter","player_id":"11311","record":{"news_updated":"2026-12-15T21:45:05.210Z","position":"WR","team":"LV"},"source":"projections_feed","team":"LV"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"kind":"enter","player_id":"12154","record":{"news_updated":"2026-12-15T21:10:04.053Z","position":"TE","team":"CAR"},"source":"projections_feed","team":"CAR"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"kind":"enter","player_id":"13110","record":{"news_updated":"2026-12-15T21:35:04.790Z","position":"TE","team":"LAR"},"source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-15T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-15T22:20:04.082Z","old":"2026-12-15T15:55:56.248Z","player_id":"13417","source":"projections_feed","team":"SF"}

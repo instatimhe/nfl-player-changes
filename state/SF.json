@@ -10,7 +10,7 @@
 "4950":{"active":true,"depth_chart_order":7,"depth_chart_position":"SWR","full_name":"Christian Kirk","injury_body_part":"Knee - Meniscus","injury_status":"IR","news_updated":"2026-11-19T17:05:03.146Z","position":"WR","status":"Inactive","team":"SF"},
 "5189":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Eddy Pineiro","news_updated":"2026-12-14T18:00:48.617Z","position":"K","status":"Active","team":"SF"},
 "5773":{"active":true,"full_name":"KhaDarel Hodge","news_updated":"2026-11-10T04:55:45.703Z","position":"WR","status":"Active","team":"SF"},
-"5872":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Deebo Samuel Sr.","injury_body_part":"Shoulder","injury_status":"Questionable","news_updated":"2026-12-15T22:00:05.152Z","position":"WR","status":"Active","team":"SF"},
+"5872":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Deebo Samuel Sr.","injury_body_part":"Shoulder","injury_status":"Questionable","news_updated":"2026-12-15T22:05:03.928Z","position":"WR","status":"Active","team":"SF"},
 "7050":{"active":true,"full_name":"Josiah Deguara","news_updated":"2026-12-01T09:20:50.423Z","position":"TE","status":"Active","team":"SF"},
 "7527":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Mac Jones","injury_body_part":"Ankle","injury_status":"Questionable","news_updated":"2026-12-14T23:15:50.486Z","position":"QB","status":"Active","team":"SF"},
 "7842":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Luke Farrell","news_updated":"2026-12-07T01:10:46.431Z","position":"TE","status":"Active","team":"SF"},
@@ -25,7 +25,7 @@
 "12477":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Kurtis Rourke","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-13T20:35:02.729Z","position":"QB","status":"Active","team":"SF"},
 "12634":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Jordan Watkins","news_updated":"2026-12-08T16:55:34.528Z","position":"WR","status":"Active","team":"SF"},
 "13414":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Kaelon Black","news_updated":"2026-12-14T15:45:47.514Z","position":"RB","status":"Active","team":"SF"},
-"13417":{"active":true,"depth_chart_order":11,"depth_chart_position":"SWR","full_name":"De'Zhaun Stribling","injury_body_part":"Ankle","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-12-15T15:55:56.248Z","position":"WR","status":"Inactive","team":"SF"},
+"13417":{"active":true,"depth_chart_order":11,"depth_chart_position":"SWR","full_name":"De'Zhaun Stribling","injury_body_part":"Ankle","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-12-15T22:20:04.082Z","position":"WR","status":"Inactive","team":"SF"},
 "13432":{"active":true,"full_name":"Khalil Dinkins","news_updated":"2026-09-03T03:50:37.985Z","position":"TE","status":"Active","team":"SF"},
 "13662":{"active":true,"full_name":"Will Pauling","news_updated":"2026-09-03T03:55:38.584Z","position":"WR","status":"Active","team":"SF"},
 "13663":{"active":true,"full_name":"Wesley Grimes","news_updated":"2026-09-03T03:50:37.985Z","position":"WR","status":"Active","team":"SF"}
