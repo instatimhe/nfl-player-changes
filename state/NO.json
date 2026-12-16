@@ -17,7 +17,7 @@
 "11506":{"active":true,"full_name":"Jalen Cropper","injury_body_part":"Concussion","injury_status":"Questionable","news_updated":"2026-12-15T06:10:53.757Z","position":"WR","status":"Active","team":"NO"},
 "11562":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Spencer Rattler","news_updated":"2026-12-15T16:00:56.250Z","position":"QB","status":"Active","team":"NO"},
 "11579":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Audric Estime","news_updated":"2026-12-15T03:00:51.409Z","position":"RB","status":"Active","team":"NO"},
-"11653":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Charlie Smyth","news_updated":"2026-12-15T02:15:52.014Z","position":"K","status":"Active","team":"NO"},
+"11653":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Charlie Smyth","injury_body_part":"Hip","injury_status":"Questionable","news_updated":"2026-12-15T02:15:52.014Z","position":"K","status":"Active","team":"NO"},
 "11834":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Devaughn Vele","news_updated":"2026-12-14T18:25:48.746Z","position":"WR","status":"Active","team":"NO"},
 "11895":{"active":true,"depth_chart_order":7,"depth_chart_position":"LWR","full_name":"Mason Tipton","injury_body_part":"Groin","injury_status":"PUP","news_updated":"2026-08-31T18:45:14.889Z","position":"WR","status":"Active","team":"NO"},
 "12079":{"active":true,"full_name":"Treyton Welch","news_updated":"2026-12-01T01:35:46.277Z","position":"TE","status":"Active","team":"NO"},
