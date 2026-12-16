@@ -125,3 +125,4 @@
 {"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":5,"old":7,"player_id":"13437","source":"players_nfl","team":"HOU"}
 {"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":8,"player_id":"13712","source":"players_nfl","team":"CHI"}
 {"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":10,"player_id":"13890","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-16T07:05:47Z","2026-12-16T07:35:45Z"],"field":"news_updated","kind":"change","new":"2026-12-16T07:15:07.378Z","old":"2026-12-14T06:00:07.690Z","player_id":"11586","source":"projections_feed","team":"LAR"}
