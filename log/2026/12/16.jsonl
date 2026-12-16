@@ -98,3 +98,30 @@
 {"detected_between":["2026-12-16T04:35:38Z","2026-12-16T05:05:46Z"],"field":"news_updated","kind":"change","new":"2026-12-16T04:35:06.706Z","old":"2026-12-09T01:40:37.847Z","player_id":"12467","source":"projections_feed","team":"SF"}
 {"detected_between":["2026-12-16T04:35:38Z","2026-12-16T05:05:46Z"],"field":"news_updated","kind":"change","new":"2026-12-16T04:20:07.669Z","old":"2026-12-16T00:50:05.320Z","player_id":"13150","source":"projections_feed","team":"PHI"}
 {"detected_between":["2026-12-16T05:35:44Z","2026-12-16T06:05:45Z"],"field":"news_updated","kind":"change","new":"2026-12-16T05:25:06.670Z","old":"2026-12-16T01:40:05.874Z","player_id":"6826","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-16T06:35:39Z","2026-12-16T07:05:48Z"],"field":"news_updated","kind":"change","new":"2026-12-16T06:50:07.241Z","old":"2026-12-15T06:05:54.054Z","player_id":"4037","source":"projections_feed","team":"TB"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"kind":"fill","player_id":"5113","record":{"active":true,"full_name":"Cedrick Wilson Jr.","status":"Active"},"source":"players_nfl","team":"DET"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"5892","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"status","kind":"change","new":"Inactive","old":"Active","player_id":"6451","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":5,"old":7,"player_id":"8126","source":"players_nfl","team":"TEN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":5,"old":6,"player_id":"8423","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"9225","source":"players_nfl","team":"PHI"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"9508","source":"players_nfl","team":"TEN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"11299","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"kind":"fill","player_id":"11311","record":{"active":true,"full_name":"Jason Brownlee","status":"Active"},"source":"players_nfl","team":"LV"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":8,"player_id":"11636","source":"players_nfl","team":"PHI"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"kind":"fill","player_id":"12154","record":{"active":true,"full_name":"Messiah Swinson","status":"Active"},"source":"players_nfl","team":"CAR"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":4,"old":6,"player_id":"12171","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":8,"old":10,"player_id":"12484","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":8,"player_id":"12536","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":6,"old":9,"player_id":"12540","source":"players_nfl","team":"TEN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"status","kind":"change","new":"Inactive","old":"Active","player_id":"12700","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"12700","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"kind":"fill","player_id":"13066","record":{"active":true,"full_name":"Ben Sauls","status":"Active"},"source":"players_nfl","team":"NYG"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":6,"old":9,"player_id":"13075","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"kind":"fill","player_id":"13110","record":{"active":true,"full_name":"Zach Horton","status":"Active"},"source":"players_nfl","team":"LAR"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_position","kind":"change","new":"TE","old":null,"player_id":"13321","source":"players_nfl","team":"LAR"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":null,"player_id":"13321","source":"players_nfl","team":"LAR"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":5,"old":6,"player_id":"13422","source":"players_nfl","team":"TEN"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":5,"old":7,"player_id":"13437","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":8,"player_id":"13712","source":"players_nfl","team":"CHI"}
+{"detected_between":["2026-12-15T22:05:38Z","2026-12-16T07:05:48Z"],"field":"depth_chart_order","kind":"change","new":7,"old":10,"player_id":"13890","source":"players_nfl","team":"MIN"}
