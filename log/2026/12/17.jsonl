@@ -46,3 +46,4 @@
 {"detected_between":["2026-12-17T01:35:35Z","2026-12-17T02:05:36Z"],"field":"news_updated","kind":"change","new":"2026-12-17T01:35:14.647Z","old":"2026-12-16T03:55:09.566Z","player_id":"8861","source":"projections_feed","team":"SEA"}
 {"detected_between":["2026-12-17T01:35:35Z","2026-12-17T02:05:36Z"],"field":"news_updated","kind":"change","new":"2026-12-17T01:35:14.645Z","old":"2026-12-11T16:25:26.660Z","player_id":"11145","source":"projections_feed","team":"NO"}
 {"detected_between":["2026-12-17T01:35:35Z","2026-12-17T02:05:36Z"],"field":"news_updated","kind":"change","new":"2026-12-17T01:30:14.597Z","old":"2026-12-17T00:00:15.077Z","player_id":"13075","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-17T02:05:35Z","2026-12-17T02:35:55Z"],"field":"news_updated","kind":"change","new":"2026-12-17T02:25:14.761Z","old":"2026-12-16T21:55:13.363Z","player_id":"11584","source":"projections_feed","team":"TB"}
