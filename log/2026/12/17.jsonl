@@ -75,3 +75,5 @@
 {"detected_between":["2026-12-16T22:05:35Z","2026-12-17T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":6,"old":5,"player_id":"13422","source":"players_nfl","team":"TEN"}
 {"detected_between":["2026-12-16T22:05:35Z","2026-12-17T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":4,"old":3,"player_id":"13557","source":"players_nfl","team":"WAS"}
 {"detected_between":["2026-12-16T22:05:35Z","2026-12-17T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":8,"old":7,"player_id":"13827","source":"players_nfl","team":"GB"}
+{"detected_between":["2026-12-17T07:05:41Z","2026-12-17T07:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-17T07:20:18.384Z","old":"2026-12-17T01:35:14.647Z","player_id":"8861","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-17T07:05:41Z","2026-12-17T07:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-17T07:15:17.452Z","old":"2026-12-15T14:10:57.346Z","player_id":"12489","source":"projections_feed","team":"DEN"}
