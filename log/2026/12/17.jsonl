@@ -84,3 +84,4 @@
 {"detected_between":["2026-12-17T07:35:43Z","2026-12-17T08:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-17T07:35:16.775Z","old":"2026-12-15T04:05:52.500Z","player_id":"13349","source":"projections_feed","team":"PHI"}
 {"detected_between":["2026-12-17T07:35:43Z","2026-12-17T08:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-17T07:40:18.496Z","old":"2026-12-17T00:30:14.502Z","player_id":"13827","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-17T07:35:43Z","2026-12-17T08:05:38Z"],"field":"news_updated","kind":"change","new":"2026-12-17T07:50:18.469Z","old":"2026-12-17T00:10:14.164Z","player_id":"13923","source":"projections_feed","team":"HOU"}
+{"detected_between":["2026-12-17T13:35:52Z","2026-12-17T14:05:50Z"],"field":"news_updated","kind":"change","new":"2026-12-17T13:35:19.674Z","old":"2026-12-17T03:30:15.184Z","player_id":"9487","source":"projections_feed","team":"JAX"}
