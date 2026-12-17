@@ -229,3 +229,5 @@
 {"detected_between":["2026-12-17T07:05:41Z","2026-12-17T14:35:41Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"13670","source":"players_nfl","team":"ARI"}
 {"detected_between":["2026-12-17T07:05:41Z","2026-12-17T14:35:41Z"],"field":"depth_chart_order","kind":"change","new":6,"old":4,"player_id":"13726","source":"players_nfl","team":"DAL"}
 {"detected_between":["2026-12-17T07:05:41Z","2026-12-17T14:35:41Z"],"field":"depth_chart_order","kind":"change","new":4,"old":3,"player_id":"14026","source":"players_nfl","team":"MIA"}
+{"detected_between":["2026-12-17T14:35:40Z","2026-12-17T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-17T14:30:19.681Z","old":"2026-12-16T22:05:13.168Z","player_id":"9221","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-17T14:35:40Z","2026-12-17T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-17T14:40:19.847Z","old":"2026-12-17T13:35:19.674Z","player_id":"9487","source":"projections_feed","team":"JAX"}
