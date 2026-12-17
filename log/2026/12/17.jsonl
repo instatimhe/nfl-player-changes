@@ -1,0 +1,8 @@
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"8676","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Ankle","player_id":"8676","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-16T23:50:14.030Z","old":"2026-12-16T04:10:08.009Z","player_id":"8676","source":"projections_feed","team":"SEA"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-16T23:40:14.003Z","old":"2026-12-16T20:55:12.570Z","player_id":"9502","source":"projections_feed","team":"HOU"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-16T23:40:14.004Z","old":"2026-12-14T16:45:47.817Z","player_id":"10218","source":"projections_feed","team":"HOU"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"11625","source":"projections_feed","team":"NYJ"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"injury_body_part","kind":"change","new":"Hip","old":null,"player_id":"11625","source":"projections_feed","team":"NYJ"}
+{"detected_between":["2026-12-16T23:35:35Z","2026-12-17T00:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-16T23:50:14.027Z","old":"2026-12-15T14:20:57.072Z","player_id":"11625","source":"projections_feed","team":"NYJ"}
