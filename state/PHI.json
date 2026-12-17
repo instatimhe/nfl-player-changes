@@ -3,7 +3,7 @@
 "4195":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Elliott","news_updated":"2026-12-16T04:30:08.039Z","position":"K","status":"Active","team":"PHI"},
 "4314":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Johnny Mundt","news_updated":"2026-12-16T03:05:06.198Z","position":"TE","status":"Active","team":"PHI"},
 "4866":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Saquon Barkley","news_updated":"2026-12-17T18:10:21.182Z","position":"RB","status":"Active","team":"PHI"},
-"5022":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Dallas Goedert","injury_body_part":"Shoulder","injury_status":"Questionable","news_updated":"2026-12-17T01:05:15.989Z","position":"TE","status":"Active","team":"PHI"},
+"5022":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Dallas Goedert","injury_body_part":"Shoulder","injury_status":"Out","news_updated":"2026-12-17T01:05:15.989Z","position":"TE","status":"Active","team":"PHI"},
 "6828":{"active":true,"full_name":"A.J. Dillon","news_updated":"2026-12-08T00:35:17.808Z","position":"RB","status":"Active","team":"PHI"},
 "6904":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jalen Hurts","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-12-11T16:55:25.521Z","position":"QB","status":"Inactive","team":"PHI"},
 "7525":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"DeVonta Smith","news_updated":"2026-12-17T01:15:15.634Z","position":"WR","status":"Active","team":"PHI"},

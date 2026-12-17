@@ -5,7 +5,7 @@
 "4443":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Pharaoh Brown","news_updated":"2026-11-23T17:35:17.174Z","position":"TE","status":"Active","team":"IND"},
 "4937":{"active":true,"full_name":"Al Riles","position":"WR","status":"Active","team":"IND"},
 "5917":{"active":true,"full_name":"Mecole Hardman Jr.","news_updated":"2026-10-20T22:25:46.170Z","position":"WR","status":"Active","team":"IND"},
-"6427":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Ashton Dulin","injury_body_part":"Toe","injury_status":"Questionable","news_updated":"2026-12-16T21:20:14.178Z","position":"WR","status":"Active","team":"IND"},
+"6427":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Ashton Dulin","news_updated":"2026-12-16T21:20:14.178Z","position":"WR","status":"Active","team":"IND"},
 "6453":{"active":true,"depth_chart_order":7,"full_name":"D.J. Montgomery","injury_body_part":"Abdomen","injury_status":"IR","news_updated":"2026-08-31T17:20:13.756Z","position":"WR","status":"Inactive","team":"IND"},
 "6813":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Jonathan Taylor","news_updated":"2026-12-17T16:45:20.630Z","position":"RB","status":"Active","team":"IND"},
 "6850":{"active":true,"depth_chart_order":7,"depth_chart_position":"TE","full_name":"Harrison Bryant","news_updated":"2026-12-17T00:25:14.258Z","position":"TE","status":"Active","team":"IND"},
@@ -28,5 +28,5 @@
 "13333":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Deion Burks","news_updated":"2026-12-16T03:00:06.980Z","position":"WR","status":"Active","team":"IND"},
 "13339":{"active":true,"full_name":"Davon Booth","news_updated":"2026-12-15T01:05:51.320Z","position":"RB","status":"Active","team":"IND"},
 "13407":{"active":true,"depth_chart_order":8,"depth_chart_position":"TE","full_name":"Carson Towt","injury_body_part":"Undisclosed","injury_status":"IR","news_updated":"2026-08-19T07:20:54.406Z","position":"TE","status":"Inactive","team":"IND"},
-"13424":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Seth McGowan","injury_body_part":"Hamstring","injury_status":"Questionable","news_updated":"2026-12-17T19:35:21.719Z","position":"RB","status":"Active","team":"IND"}
+"13424":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Seth McGowan","news_updated":"2026-12-17T19:35:21.719Z","position":"RB","status":"Active","team":"IND"}
 }
