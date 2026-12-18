@@ -1,5 +1,5 @@
 {
-"2471":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Michael Burton","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-11-15T08:50:17.858Z","position":"FB","status":"Inactive","team":"CLE"},
+"2471":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Michael Burton","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-11-15T08:50:17.858Z","position":"FB","status":"Inactive","team":"CLE"},
 "4017":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Deshaun Watson","injury_body_part":"Knee - ACL","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-12-06T20:50:42.710Z","position":"QB","status":"Inactive","team":"CLE"},
 "6783":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Jerry Jeudy","news_updated":"2026-12-14T21:30:49.371Z","position":"WR","status":"Active","team":"CLE"},
 "7048":{"active":true,"full_name":"Benny LeMay","news_updated":"2022-01-06T17:40:17.822Z","position":"RB","status":"Active","team":"CLE"},
@@ -13,8 +13,8 @@
 "12472":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Raheim Sanders","news_updated":"2026-12-18T19:00:29.557Z","position":"RB","status":"Active","team":"CLE"},
 "12486":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Dillon Gabriel","news_updated":"2026-11-30T23:45:45.819Z","position":"QB","status":"Active","team":"CLE"},
 "12503":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Isaiah Bond","news_updated":"2026-12-13T16:55:00.930Z","position":"WR","status":"Active","team":"CLE"},
-"12506":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Harold Fannin Jr.","news_updated":"2026-12-17T22:05:23.759Z","position":"TE","status":"Active","team":"CLE"},
-"12512":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Quinshon Judkins","injury_body_part":"Concussion","injury_status":"Out","news_updated":"2026-12-18T18:55:29.442Z","position":"RB","status":"Active","team":"CLE"},
+"12506":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Harold Fannin Jr.","news_updated":"2026-12-18T21:40:30.489Z","position":"TE","status":"Active","team":"CLE"},
+"12512":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"Quinshon Judkins","injury_body_part":"Concussion","injury_status":"Out","news_updated":"2026-12-18T18:55:29.442Z","position":"RB","status":"Active","team":"CLE"},
 "12523":{"active":true,"full_name":"Jimmy Horn Jr.","news_updated":"2026-12-08T00:25:17.672Z","position":"WR","status":"Active","team":"CLE"},
 "12524":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Shedeur Sanders","news_updated":"2026-12-14T15:50:47.507Z","position":"QB","status":"Active","team":"CLE"},
 "12826":{"active":true,"full_name":"Ulysses Bentley IV","news_updated":"2026-12-08T20:25:36.039Z","position":"RB","status":"Active","team":"CLE"},
