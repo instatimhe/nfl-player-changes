@@ -17,7 +17,7 @@
 "11506":{"active":true,"full_name":"Jalen Cropper","injury_body_part":"Concussion","injury_status":"Questionable","news_updated":"2026-12-15T06:10:53.757Z","position":"WR","status":"Active","team":"NO"},
 "11562":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Spencer Rattler","news_updated":"2026-12-15T16:00:56.250Z","position":"QB","status":"Active","team":"NO"},
 "11579":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Audric Estime","news_updated":"2026-12-15T03:00:51.409Z","position":"RB","status":"Active","team":"NO"},
-"11653":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Charlie Smyth","news_updated":"2026-12-18T21:35:31.834Z","position":"K","status":"Active","team":"NO"},
+"11653":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Charlie Smyth","news_updated":"2026-12-19T00:15:31.731Z","position":"K","status":"Active","team":"NO"},
 "11834":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Devaughn Vele","news_updated":"2026-12-14T18:25:48.746Z","position":"WR","status":"Active","team":"NO"},
 "11895":{"active":true,"depth_chart_order":8,"depth_chart_position":"LWR","full_name":"Mason Tipton","injury_body_part":"Groin","injury_status":"PUP","news_updated":"2026-08-31T18:45:14.889Z","position":"WR","status":"Active","team":"NO"},
 "12079":{"active":true,"full_name":"Treyton Welch","news_updated":"2026-12-01T01:35:46.277Z","position":"TE","status":"Active","team":"NO"},
@@ -29,6 +29,6 @@
 "13281":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Jordyn Tyson","news_updated":"2026-12-16T16:20:10.800Z","position":"WR","status":"Active","team":"NO"},
 "13319":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Oscar Delp","news_updated":"2026-11-28T16:35:32.944Z","position":"TE","status":"Active","team":"NO"},
 "13420":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Bryce Lance","news_updated":"2026-12-13T17:40:01.361Z","position":"WR","status":"Active","team":"NO"},
-"13533":{"active":true,"depth_chart_order":9,"depth_chart_position":"SWR","full_name":"Barion Brown","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-12-18T19:15:31.723Z","position":"WR","status":"Active","team":"NO"},
+"13533":{"active":true,"depth_chart_order":9,"depth_chart_position":"SWR","full_name":"Barion Brown","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-12-19T00:20:31.730Z","position":"WR","status":"Active","team":"NO"},
 "13630":{"active":true,"full_name":"Evan Svoboda","news_updated":"2026-12-09T00:05:37.258Z","position":"TE","status":"Active","team":"NO"}
 }
