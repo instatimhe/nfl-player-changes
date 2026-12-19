@@ -1,7 +1,7 @@
 {
 "1264":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Justin Tucker","news_updated":"2026-12-18T23:35:30.825Z","position":"K","status":"Active","team":"KC"},
 "1466":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Travis Kelce","news_updated":"2026-12-19T20:20:38.415Z","position":"TE","status":"Active","team":"KC"},
-"4046":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Patrick Mahomes","news_updated":"2026-12-19T20:15:39.911Z","position":"QB","status":"Active","team":"KC"},
+"4046":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Patrick Mahomes","news_updated":"2026-12-19T20:30:38.461Z","position":"QB","status":"Active","team":"KC"},
 "4227":{"active":true,"depth_chart_order":2,"depth_chart_position":"K","full_name":"Harrison Butker","news_updated":"2026-12-16T23:10:14.101Z","position":"K","status":"Active","team":"KC"},
 "4263":{"active":true,"full_name":"Elijah McGuire","news_updated":"2022-01-19T23:10:17.596Z","position":"RB","status":"Active","team":"KC"},
 "5374":{"active":true,"full_name":"Justin Watson","news_updated":"2026-10-26T23:20:12.034Z","position":"WR","status":"Active","team":"KC"},
@@ -28,7 +28,7 @@
 "13392":{"active":true,"depth_chart_order":10,"full_name":"Jeff Caldwell","injury_body_part":"Knee","injury_notes":"Soreness","injury_status":"IR","news_updated":"2026-08-25T23:15:41.662Z","position":"WR","status":"Inactive","team":"KC"},
 "13404":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Garrett Nussmeier","news_updated":"2026-12-13T17:25:01.134Z","position":"QB","status":"Active","team":"KC"},
 "13413":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Cyrus Allen","news_updated":"2026-12-18T15:10:28.227Z","position":"WR","status":"Active","team":"KC"},
-"13419":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Jaydn Ott","injury_body_part":"Illness","injury_status":"Questionable","news_updated":"2026-12-18T23:10:31.165Z","position":"RB","status":"Active","team":"KC"},
+"13419":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Jaydn Ott","news_updated":"2026-12-18T23:10:31.165Z","position":"RB","status":"Active","team":"KC"},
 "13744":{"active":true,"full_name":"Cameron Ross","news_updated":"2026-11-29T09:20:40.638Z","position":"WR","status":"Active","team":"KC"},
 "13905":{"active":true,"full_name":"Omari Evans","news_updated":"2026-09-02T02:05:25.183Z","position":"WR","status":"Active","team":"KC"}
 }
