@@ -1,6 +1,6 @@
 {
 "1339":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Zach Ertz","news_updated":"2026-12-20T16:25:48.450Z","position":"TE","status":"Active","team":"PHI"},
-"4195":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Elliott","news_updated":"2026-12-20T16:15:48.247Z","position":"K","status":"Active","team":"PHI"},
+"4195":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Elliott","news_updated":"2026-12-20T18:05:47.783Z","position":"K","status":"Active","team":"PHI"},
 "4314":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Johnny Mundt","news_updated":"2026-12-16T03:05:06.198Z","position":"TE","status":"Active","team":"PHI"},
 "4866":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Saquon Barkley","injury_body_part":"Shoulder","injury_notes":"Stinger","injury_status":"Out","news_updated":"2026-12-20T03:25:41.334Z","position":"RB","status":"Active","team":"PHI"},
 "5022":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Dallas Goedert","injury_body_part":"Shoulder","injury_status":"Out","news_updated":"2026-12-17T22:50:22.699Z","position":"TE","status":"Active","team":"PHI"},
@@ -12,7 +12,7 @@
 "8177":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Grant Calcaterra","news_updated":"2026-10-26T21:20:11.079Z","position":"TE","status":"Active","team":"PHI"},
 "8414":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Britain Covey","news_updated":"2026-12-20T16:15:48.237Z","position":"WR","status":"Active","team":"PHI"},
 "9225":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Tank Bigsby","news_updated":"2026-12-20T16:25:48.420Z","position":"RB","status":"Active","team":"PHI"},
-"9230":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Tanner McKee","news_updated":"2026-12-20T02:45:41.232Z","position":"QB","status":"Active","team":"PHI"},
+"9230":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Tanner McKee","news_updated":"2026-12-20T18:20:47.985Z","position":"QB","status":"Active","team":"PHI"},
 "9486":{"active":true,"depth_chart_order":5,"depth_chart_position":"RWR","full_name":"Dontayvion Wicks","injury_body_part":"Ankle","injury_status":"IR","news_updated":"2026-11-21T21:45:58.351Z","position":"WR","status":"Inactive","team":"PHI"},
 "11557":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Joe Milton","injury_body_part":"Ankle","injury_status":"Questionable","news_updated":"2026-12-20T18:00:47.659Z","position":"QB","status":"Active","team":"PHI"},
 "11577":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Will Shipley","injury_body_part":"Oblique","injury_status":"Questionable","news_updated":"2026-12-20T03:30:41.209Z","position":"RB","status":"Active","team":"PHI"},
