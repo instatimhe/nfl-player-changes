@@ -3,7 +3,7 @@
 "4037":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Chris Godwin Jr.","news_updated":"2026-12-19T04:10:32.394Z","position":"WR","status":"Active","team":"TB"},
 "4892":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Baker Mayfield","news_updated":"2026-12-19T03:40:32.284Z","position":"QB","status":"Active","team":"TB"},
 "6154":{"active":true,"full_name":"David Sills V","news_updated":"2026-11-17T05:40:42.798Z","position":"WR","status":"Active","team":"TB"},
-"6185":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Easton Stick","news_updated":"2026-12-13T16:55:00.986Z","position":"QB","status":"Active","team":"TB"},
+"6185":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Easton Stick","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-13T16:55:00.986Z","position":"QB","status":"Active","team":"TB"},
 "6650":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Chase McLaughlin","news_updated":"2026-12-15T02:30:52.117Z","position":"K","status":"Active","team":"TB"},
 "6659":{"active":true,"full_name":"Craig Reynolds","news_updated":"2026-12-18T22:15:30.921Z","position":"RB","status":"Active","team":"TB"},
 "7567":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Kenny Gainwell","injury_body_part":"Shoulder","injury_status":"IR","news_updated":"2026-12-02T21:50:03.661Z","position":"RB","status":"Inactive","team":"TB"},
