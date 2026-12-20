@@ -1,6 +1,6 @@
 {
 "812":{"active":true,"full_name":"Lee Smith","news_updated":"2022-01-26T02:45:35.105Z","position":"TE","status":"Active","team":"ATL"},
-"829":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Andy Dalton","news_updated":"2026-12-19T16:55:37.215Z","position":"QB","status":"Active","team":"ATL"},
+"829":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Andy Dalton","news_updated":"2026-12-20T23:00:49.842Z","position":"QB","status":"Active","team":"ATL"},
 "3202":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Austin Hooper","news_updated":"2026-12-10T00:25:24.787Z","position":"TE","status":"Active","team":"ATL"},
 "4922":{"active":true,"full_name":"Garrett Scantling","position":"WR","status":"Active","team":"ATL"},
 "5870":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Daniel Jones","news_updated":"2026-12-19T22:15:39.305Z","position":"QB","status":"Active","team":"ATL"},
@@ -14,7 +14,7 @@
 "8119":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Jahan Dotson","news_updated":"2026-12-19T17:30:37.210Z","position":"WR","status":"Active","team":"ATL"},
 "8154":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Brian Robinson Jr.","news_updated":"2026-12-20T16:45:48.891Z","position":"RB","status":"Active","team":"ATL"},
 "8523":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Nick Muse","news_updated":"2026-10-27T00:00:26.753Z","position":"TE","status":"Active","team":"ATL"},
-"9509":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Bijan Robinson","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-20T21:55:49.504Z","position":"RB","status":"Active","team":"ATL"},
+"9509":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Bijan Robinson","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-20T22:35:49.244Z","position":"RB","status":"Active","team":"ATL"},
 "10937":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Moody","news_updated":"2026-12-15T02:30:52.114Z","position":"K","status":"Active","team":"ATL"},
 "11304":{"active":true,"full_name":"E.J. Jenkins","news_updated":"2026-10-26T21:30:11.732Z","position":"TE","status":"Active","team":"ATL"},
 "11474":{"active":true,"full_name":"Dylan Drummond","news_updated":"2026-09-01T04:45:16.883Z","position":"WR","status":"Active","team":"ATL"},
