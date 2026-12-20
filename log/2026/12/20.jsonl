@@ -177,3 +177,6 @@
 {"detected_between":["2026-12-20T07:05:53Z","2026-12-20T14:35:38Z"],"field":"depth_chart_order","kind":"change","new":10,"old":9,"player_id":"11650","source":"players_nfl","team":"WAS"}
 {"detected_between":["2026-12-20T07:05:53Z","2026-12-20T14:35:38Z"],"field":"depth_chart_order","kind":"change","new":11,"old":10,"player_id":"12641","source":"players_nfl","team":"WAS"}
 {"detected_between":["2026-12-20T07:05:53Z","2026-12-20T14:35:38Z"],"field":"depth_chart_order","kind":"change","new":5,"old":11,"player_id":"13760","source":"players_nfl","team":"WAS"}
+{"detected_between":["2026-12-20T14:35:37Z","2026-12-20T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-20T14:35:45.915Z","old":"2026-12-19T23:15:39.623Z","player_id":"9506","source":"projections_feed","team":"TB"}
+{"detected_between":["2026-12-20T14:35:37Z","2026-12-20T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-20T14:20:45.984Z","old":"2026-12-20T13:35:45.472Z","player_id":"11584","source":"projections_feed","team":"TB"}
+{"detected_between":["2026-12-20T14:35:37Z","2026-12-20T15:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-20T14:40:45.976Z","old":"2026-12-19T16:15:36.838Z","player_id":"12472","source":"projections_feed","team":"CLE"}
