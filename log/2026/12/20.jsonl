@@ -146,3 +146,5 @@
 {"detected_between":["2026-12-19T22:05:42Z","2026-12-20T07:05:54Z"],"field":"depth_chart_order","kind":"change","new":2,"old":1,"player_id":"13833","source":"players_nfl","team":"NYG"}
 {"detected_between":["2026-12-20T07:05:53Z","2026-12-20T07:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-20T07:05:42.987Z","old":"2026-12-20T05:40:42.498Z","player_id":"4983","source":"projections_feed","team":"BUF"}
 {"detected_between":["2026-12-20T07:05:53Z","2026-12-20T07:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-20T07:20:42.966Z","old":"2026-12-20T06:50:43.023Z","player_id":"8134","source":"projections_feed","team":"BUF"}
+{"detected_between":["2026-12-20T07:35:40Z","2026-12-20T08:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-20T07:35:42.967Z","old":"2026-12-20T05:25:42.321Z","player_id":"11560","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-20T07:35:40Z","2026-12-20T08:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-20T07:55:43.207Z","old":"2026-12-20T05:45:42.527Z","player_id":"12519","source":"projections_feed","team":"CHI"}
