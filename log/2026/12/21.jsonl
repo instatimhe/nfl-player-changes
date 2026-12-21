@@ -282,3 +282,4 @@
 {"detected_between":["2026-12-21T08:35:42Z","2026-12-21T09:06:01Z"],"field":"news_updated","kind":"change","new":"2026-12-21T08:35:55.557Z","old":"2026-12-09T00:10:37.293Z","player_id":"11593","source":"projections_feed","team":"DAL"}
 {"detected_between":["2026-12-21T08:35:42Z","2026-12-21T09:06:01Z"],"field":"news_updated","kind":"change","new":"2026-12-21T08:35:55.574Z","old":"2026-12-19T20:35:38.613Z","player_id":"11783","source":"projections_feed","team":"DAL"}
 {"detected_between":["2026-12-21T08:35:42Z","2026-12-21T09:06:01Z"],"field":"news_updated","kind":"change","new":"2026-12-21T08:35:55.481Z","old":"2026-12-21T02:20:51.710Z","player_id":"12718","source":"projections_feed","team":"LAR"}
+{"detected_between":["2026-12-21T10:05:45Z","2026-12-21T10:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-21T10:15:56.460Z","old":"2026-12-21T04:50:52.783Z","player_id":"3163","source":"projections_feed","team":"DET"}
