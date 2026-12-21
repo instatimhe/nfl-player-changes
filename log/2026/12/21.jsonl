@@ -560,3 +560,10 @@
 {"detected_between":["2026-12-21T14:35:43Z","2026-12-21T22:05:46Z"],"field":"depth_chart_order","kind":"change","new":8,"old":3,"player_id":"13827","source":"players_nfl","team":"GB"}
 {"detected_between":["2026-12-21T14:35:43Z","2026-12-21T22:05:46Z"],"field":"depth_chart_order","kind":"change","new":7,"old":10,"player_id":"13890","source":"players_nfl","team":"MIN"}
 {"detected_between":["2026-12-21T14:35:43Z","2026-12-21T22:05:46Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"13964","source":"players_nfl","team":"NE"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"kind":"enter","player_id":"7922","record":{"news_updated":"2026-12-21T22:05:59.244Z","position":"K","team":"WAS"},"source":"projections_feed","team":"WAS"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-21T22:21:00.506Z","old":"2026-12-21T18:15:57.823Z","player_id":"11648","source":"projections_feed","team":"ARI"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-21T22:05:59.081Z","old":"2026-12-21T21:55:59.251Z","player_id":"13287","source":"projections_feed","team":"ARI"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-21T22:00:59.017Z","old":"2026-12-19T18:45:37.854Z","player_id":"13417","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"kind":"enter","player_id":"13962","record":{"news_updated":"2026-11-06T07:25:51.290Z","position":"WR","team":"TEN"},"source":"projections_feed","team":"TEN"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"field":"injury_status","kind":"change","new":"IR","old":"Out","player_id":"13968","source":"projections_feed","team":"WAS"}
+{"detected_between":["2026-12-21T22:05:45Z","2026-12-21T22:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-21T22:05:59.244Z","old":"2026-12-21T20:45:58.617Z","player_id":"13968","source":"projections_feed","team":"WAS"}
