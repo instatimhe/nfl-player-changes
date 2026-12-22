@@ -1,7 +1,7 @@
 {
 "1264":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Justin Tucker","news_updated":"2026-12-18T23:35:30.825Z","position":"K","status":"Active","team":"KC"},
 "1466":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Travis Kelce","news_updated":"2026-12-22T06:55:02.217Z","position":"TE","status":"Active","team":"KC"},
-"4046":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Patrick Mahomes","news_updated":"2026-12-22T05:20:03.227Z","position":"QB","status":"Active","team":"KC"},
+"4046":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Patrick Mahomes","news_updated":"2026-12-22T07:30:03.215Z","position":"QB","status":"Active","team":"KC"},
 "4227":{"active":true,"depth_chart_order":2,"depth_chart_position":"K","full_name":"Harrison Butker","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-22T00:16:00.035Z","position":"K","status":"Active","team":"KC"},
 "4263":{"active":true,"full_name":"Elijah McGuire","news_updated":"2022-01-19T23:10:17.596Z","position":"RB","status":"Active","team":"KC"},
 "5374":{"active":true,"full_name":"Justin Watson","news_updated":"2026-10-26T23:20:12.034Z","position":"WR","status":"Active","team":"KC"},
@@ -10,7 +10,7 @@
 "7828":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Noah Gray","news_updated":"2026-12-15T02:40:52.107Z","position":"TE","status":"Active","team":"KC"},
 "8151":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Kenneth Walker III","news_updated":"2026-12-22T06:25:02.096Z","position":"RB","status":"Active","team":"KC"},
 "8188":{"active":true,"depth_chart_order":6,"depth_chart_position":"LWR","full_name":"Tyquan Thornton","injury_body_part":"Ankle","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-12-07T21:25:45.139Z","position":"WR","status":"Inactive","team":"KC"},
-"8500":{"active":true,"full_name":"John FitzPatrick","news_updated":"2026-12-22T00:16:00.050Z","position":"TE","status":"Active","team":"KC"},
+"8500":{"active":true,"full_name":"John FitzPatrick","news_updated":"2026-12-22T07:45:04.080Z","position":"TE","status":"Active","team":"KC"},
 "8924":{"active":true,"full_name":"Thomas Odukoya","news_updated":"2026-09-07T00:15:34.498Z","position":"TE","status":"Active","team":"KC"},
 "9500":{"active":true,"depth_chart_order":2,"depth_chart_position":"LWR","full_name":"Josh Downs","news_updated":"2026-12-22T07:15:03.295Z","position":"WR","status":"Active","team":"KC"},
 "10229":{"active":true,"depth_chart_order":1,"depth_chart_position":"SWR","full_name":"Rashee Rice","news_updated":"2026-12-22T05:25:02.526Z","position":"WR","status":"Active","team":"KC"},
