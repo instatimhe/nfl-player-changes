@@ -565,3 +565,13 @@
 {"detected_between":["2026-12-22T14:35:42Z","2026-12-22T22:05:41Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"13760","source":"players_nfl","team":"WAS"}
 {"detected_between":["2026-12-22T14:35:42Z","2026-12-22T22:05:41Z"],"field":"depth_chart_order","kind":"change","new":6,"old":10,"player_id":"13825","source":"players_nfl","team":"NYJ"}
 {"detected_between":["2026-12-22T14:35:42Z","2026-12-22T22:05:41Z"],"field":"depth_chart_order","kind":"change","new":11,"old":10,"player_id":"13890","source":"players_nfl","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"4199","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"injury_body_part","kind":"change","new":"Knee","old":null,"player_id":"4199","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-22T22:20:48.824Z","old":"2026-12-21T10:40:56.119Z","player_id":"4199","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"5844","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"injury_body_part","kind":"change","new":"Chest","old":null,"player_id":"5844","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-22T22:20:48.838Z","old":"2026-12-21T10:50:56.369Z","player_id":"5844","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-22T22:20:49.164Z","old":"2026-12-22T21:50:48.130Z","player_id":"5850","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-22T22:05:48.110Z","old":"2026-12-18T22:35:31.025Z","player_id":"8489","source":"projections_feed","team":"IND"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-22T22:15:47.981Z","old":"2026-12-13T17:30:01.413Z","player_id":"11559","source":"projections_feed","team":"ATL"}
+{"detected_between":["2026-12-22T22:05:41Z","2026-12-22T22:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-22T22:25:47.556Z","old":"2026-12-22T21:05:47.601Z","player_id":"12509","source":"projections_feed","team":"LAC"}
