@@ -1,7 +1,7 @@
 {
 "1737":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Case Keenum","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-20T00:10:40.200Z","position":"QB","status":"Active","team":"CHI"},
 "2020":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Cairo Santos","news_updated":"2026-12-20T17:35:48.461Z","position":"K","status":"Active","team":"CHI"},
-"3634":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Kalif Raymond","news_updated":"2026-12-20T17:55:48.982Z","position":"WR","status":"Active","team":"CHI"},
+"3634":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Kalif Raymond","news_updated":"2026-12-22T20:20:46.722Z","position":"WR","status":"Active","team":"CHI"},
 "4930":{"active":true,"full_name":"Franko House","position":"TE","status":"Active","team":"CHI"},
 "5282":{"active":false,"full_name":"Duplicate Player","position":"WR","status":"Inactive","team":"CHI"},
 "5638":{"active":true,"full_name":"Shaq Roland","news_updated":"2018-06-14T23:15:01.361Z","position":"WR","status":"Active","team":"CHI"},
@@ -18,7 +18,7 @@
 "10235":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Roschon Johnson","news_updated":"2026-12-09T01:55:37.999Z","position":"RB","status":"Active","team":"CHI"},
 "11256":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Tyson Bagent","news_updated":"2026-12-13T17:00:01.041Z","position":"QB","status":"Active","team":"CHI"},
 "11260":{"active":true,"full_name":"Robert Burns","position":"FB","status":"Active","team":"CHI"},
-"11299":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Zavier Scott","injury_body_part":"Wrist","injury_status":"IR","news_updated":"2026-11-05T21:25:46.151Z","position":"RB","status":"Inactive","team":"CHI"},
+"11299":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Zavier Scott","injury_body_part":"Wrist","injury_status":"IR","news_updated":"2026-12-22T20:15:47.108Z","position":"RB","status":"Inactive","team":"CHI"},
 "11560":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Caleb Williams","news_updated":"2026-12-20T18:15:49.341Z","position":"QB","status":"Active","team":"CHI"},
 "11620":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Rome Odunze","news_updated":"2026-12-20T18:05:48.978Z","position":"WR","status":"Active","team":"CHI"},
 "12267":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Qadir Ismail","news_updated":"2026-12-15T00:15:51.086Z","position":"TE","status":"Active","team":"CHI"},
