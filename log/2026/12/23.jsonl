@@ -297,3 +297,6 @@
 {"detected_between":["2026-12-23T08:05:41Z","2026-12-23T08:35:42Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Coach's Decision","player_id":"13827","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-23T08:05:41Z","2026-12-23T08:35:42Z"],"field":"injury_status","kind":"change","new":null,"old":"Out","player_id":"13833","source":"projections_feed","team":"NYG"}
 {"detected_between":["2026-12-23T08:05:41Z","2026-12-23T08:35:42Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Coach's Decision","player_id":"13833","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-23T14:05:43Z","2026-12-23T14:35:46Z"],"field":"news_updated","kind":"change","new":"2026-12-23T14:15:58.357Z","old":"2026-12-19T04:25:32.563Z","player_id":"5189","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-23T07:05:40Z","2026-12-23T14:35:46Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"6853","source":"players_nfl","team":"WAS"}
+{"detected_between":["2026-12-23T07:05:40Z","2026-12-23T14:35:46Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13760","source":"players_nfl","team":"WAS"}
