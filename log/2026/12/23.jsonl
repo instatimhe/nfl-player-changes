@@ -146,3 +146,4 @@
 {"detected_between":["2026-12-22T22:05:41Z","2026-12-23T07:05:40Z"],"field":"depth_chart_order","kind":"change","new":10,"old":11,"player_id":"13890","source":"players_nfl","team":"MIN"}
 {"detected_between":["2026-12-23T07:05:40Z","2026-12-23T07:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-23T07:15:55.853Z","old":"2026-12-18T16:50:30.254Z","player_id":"6797","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-23T07:05:40Z","2026-12-23T07:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-23T07:00:55.594Z","old":"2026-12-21T04:30:53.657Z","player_id":"11565","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-23T07:35:39Z","2026-12-23T08:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-23T07:30:55.709Z","old":"2026-12-21T17:55:57.569Z","player_id":"4892","source":"projections_feed","team":"TB"}
