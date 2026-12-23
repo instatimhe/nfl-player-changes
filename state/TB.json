@@ -1,6 +1,6 @@
 {
 "1592":{"active":true,"full_name":"Darren Fells","news_updated":"2022-01-11T05:20:30.945Z","position":"TE","status":"Active","team":"TB"},
-"4037":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Chris Godwin Jr.","news_updated":"2026-12-21T08:10:55.502Z","position":"WR","status":"Active","team":"TB"},
+"4037":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Chris Godwin Jr.","news_updated":"2026-12-23T16:35:59.010Z","position":"WR","status":"Active","team":"TB"},
 "4892":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Baker Mayfield","news_updated":"2026-12-23T07:30:55.709Z","position":"QB","status":"Active","team":"TB"},
 "6154":{"active":true,"full_name":"David Sills V","news_updated":"2026-11-17T05:40:42.798Z","position":"WR","status":"Active","team":"TB"},
 "6185":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Easton Stick","news_updated":"2026-12-20T17:15:47.314Z","position":"QB","status":"Active","team":"TB"},
@@ -13,7 +13,7 @@
 "10227":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Payne Durham","news_updated":"2026-11-25T17:20:08.802Z","position":"TE","status":"Active","team":"TB"},
 "11584":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Bucky Irving","injury_body_part":"Personal","injury_status":"Questionable","news_updated":"2026-12-21T23:05:59.332Z","position":"RB","status":"Active","team":"TB"},
 "11618":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Jalen McMillan","news_updated":"2026-12-23T05:05:54.890Z","position":"WR","status":"Active","team":"TB"},
-"11994":{"active":true,"depth_chart_order":7,"depth_chart_position":"SWR","full_name":"Kameron Johnson","injury_body_part":"Ankle","injury_notes":"Fracture","injury_status":"Out","news_updated":"2026-12-21T20:25:58.668Z","position":"WR","status":"Active","team":"TB"},
+"11994":{"active":true,"depth_chart_order":7,"depth_chart_position":"SWR","full_name":"Kameron Johnson","injury_body_part":"Ankle","injury_notes":"Fracture","injury_status":"IR","news_updated":"2026-12-23T16:56:00.413Z","position":"WR","status":"Active","team":"TB"},
 "12485":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Tez Johnson","news_updated":"2026-12-23T02:35:49.740Z","position":"WR","status":"Active","team":"TB"},
 "12514":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Emeka Egbuka","news_updated":"2026-12-21T08:10:55.535Z","position":"WR","status":"Active","team":"TB"},
 "12787":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Josh Williams","news_updated":"2026-12-22T05:05:01.518Z","position":"RB","status":"Active","team":"TB"},
