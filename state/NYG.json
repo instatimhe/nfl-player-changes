@@ -9,7 +9,7 @@
 "6130":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Devin Singletary","news_updated":"2026-12-23T02:20:49.769Z","position":"RB","status":"Active","team":"NYG"},
 "6147":{"active":true,"full_name":"Clayton Thorson","news_updated":"2022-01-08T21:55:56.950Z","position":"QB","status":"Active","team":"NYG"},
 "6699":{"active":true,"depth_chart_order":7,"full_name":"Gunner Olszewski","injury_body_part":"Achilles","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-06-02T00:15:41.535Z","position":"WR","status":"Inactive","team":"NYG"},
-"7090":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Darnell Mooney","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-12-18T23:20:30.814Z","position":"WR","status":"Active","team":"NYG"},
+"7090":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Darnell Mooney","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-18T23:20:30.814Z","position":"WR","status":"Active","team":"NYG"},
 "7149":{"active":true,"full_name":"Tommy Stevens","news_updated":"2022-01-04T20:20:09.095Z","position":"TE","status":"Active","team":"NYG"},
 "8125":{"active":true,"depth_chart_order":8,"full_name":"Calvin Austin III","injury_body_part":"Knee","injury_status":"IR","news_updated":"2026-08-27T23:35:54.443Z","position":"WR","status":"Inactive","team":"NYG"},
 "8131":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Isaiah Likely","news_updated":"2026-12-21T04:40:53.498Z","position":"TE","status":"Active","team":"NYG"},
@@ -30,6 +30,6 @@
 "12946":{"active":true,"full_name":"Dontae Fleming","news_updated":"2026-10-06T23:45:02.783Z","position":"WR","status":"Active","team":"NYG"},
 "13066":{"active":true,"full_name":"Ben Sauls","news_updated":"2026-12-23T00:35:49.124Z","position":"K","status":"Active","team":"NYG"},
 "13285":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Malachi Fields","news_updated":"2026-12-22T16:20:05.699Z","position":"WR","status":"Active","team":"NYG"},
-"13833":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Dominic Zvada","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-20T16:55:47.101Z","position":"K","status":"Active","team":"NYG"},
+"13833":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Dominic Zvada","news_updated":"2026-12-20T16:55:47.101Z","position":"K","status":"Active","team":"NYG"},
 "14071":{"active":true,"full_name":"Grant Finley","news_updated":"2026-09-03T01:50:36.606Z","position":"FB","status":"Active","team":"NYG"}
 }

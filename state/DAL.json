@@ -5,7 +5,7 @@
 "6786":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"CeeDee Lamb","news_updated":"2026-12-21T08:20:55.606Z","position":"WR","status":"Active","team":"DAL"},
 "7588":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Javonte Williams","news_updated":"2026-12-21T08:20:55.661Z","position":"RB","status":"Active","team":"DAL"},
 "7605":{"active":true,"full_name":"Kyle Trask","news_updated":"2026-10-20T22:50:46.721Z","position":"QB","status":"Active","team":"DAL"},
-"8110":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Jake Ferguson","injury_body_part":"Knee - MCL","injury_notes":"Sprain","injury_status":"Out","news_updated":"2026-12-20T20:30:48.587Z","position":"TE","status":"Active","team":"DAL"},
+"8110":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Jake Ferguson","injury_body_part":"Knee - MCL","injury_notes":"Sprain","injury_status":"Questionable","news_updated":"2026-12-20T20:30:48.587Z","position":"TE","status":"Active","team":"DAL"},
 "8137":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"George Pickens","news_updated":"2026-12-22T15:25:05.303Z","position":"WR","status":"Active","team":"DAL"},
 "8162":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Sam Howell","news_updated":"2026-12-08T17:10:34.534Z","position":"QB","status":"Active","team":"DAL"},
 "8170":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"James Mitchell","news_updated":"2026-11-23T17:25:17.089Z","position":"TE","status":"Active","team":"DAL"},
@@ -24,6 +24,6 @@
 "11783":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Ryan Flournoy","news_updated":"2026-12-22T01:21:00.647Z","position":"WR","status":"Active","team":"DAL"},
 "13325":{"active":true,"full_name":"Jordan Hudson","news_updated":"2026-11-10T03:45:45.174Z","position":"WR","status":"Active","team":"DAL"},
 "13401":{"active":true,"full_name":"Michael Trigg","news_updated":"2026-10-11T01:20:08.301Z","position":"TE","status":"Active","team":"DAL"},
-"13582":{"active":true,"full_name":"Anthony Smith","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-22T03:40:01.712Z","position":"WR","status":"Active","team":"DAL"},
-"13726":{"active":true,"depth_chart_order":6,"depth_chart_position":"RWR","full_name":"Camden Brown","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-11-28T05:15:29.665Z","position":"WR","status":"Active","team":"DAL"}
+"13582":{"active":true,"full_name":"Anthony Smith","news_updated":"2026-12-22T03:40:01.712Z","position":"WR","status":"Active","team":"DAL"},
+"13726":{"active":true,"depth_chart_order":6,"depth_chart_position":"RWR","full_name":"Camden Brown","news_updated":"2026-11-28T05:15:29.665Z","position":"WR","status":"Active","team":"DAL"}
 }
