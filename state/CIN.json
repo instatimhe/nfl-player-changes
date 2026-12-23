@@ -1,6 +1,6 @@
 {
 "19":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Joe Flacco","news_updated":"2026-11-18T15:40:52.958Z","position":"QB","status":"Active","team":"CIN"},
-"4147":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Samaje Perine","news_updated":"2026-12-22T15:50:05.404Z","position":"RB","status":"Active","team":"CIN"},
+"4147":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Samaje Perine","injury_body_part":"Hip","injury_status":"Questionable","news_updated":"2026-12-22T15:50:05.404Z","position":"RB","status":"Active","team":"CIN"},
 "4993":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Mike Gesicki","news_updated":"2026-12-21T16:15:58.606Z","position":"TE","status":"Active","team":"CIN"},
 "5409":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Tanner Hudson","injury_body_part":"Pectoral","injury_notes":"Strain","injury_status":"IR","news_updated":"2026-10-20T00:05:32.329Z","position":"TE","status":"Inactive","team":"CIN"},
 "6001":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Drew Sample","news_updated":"2026-12-16T02:50:06.391Z","position":"TE","status":"Active","team":"CIN"},
@@ -22,5 +22,5 @@
 "13282":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Jack Endries","news_updated":"2026-12-16T02:25:06.072Z","position":"TE","status":"Active","team":"CIN"},
 "13318":{"active":true,"full_name":"Noah Thomas","news_updated":"2026-09-02T00:55:24.616Z","position":"WR","status":"Active","team":"CIN"},
 "13436":{"active":true,"full_name":"Kentrel Bullock","news_updated":"2026-09-02T00:45:24.400Z","position":"RB","status":"Active","team":"CIN"},
-"13477":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Colbie Young","news_updated":"2026-12-22T02:30:01.162Z","position":"WR","status":"Active","team":"CIN"}
+"13477":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Colbie Young","injury_body_part":"Ribs","injury_status":"Questionable","news_updated":"2026-12-22T02:30:01.162Z","position":"WR","status":"Active","team":"CIN"}
 }
