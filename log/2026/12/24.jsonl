@@ -28,3 +28,4 @@
 {"detected_between":["2026-12-24T01:05:57Z","2026-12-24T01:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-24T01:00:23.769Z","old":"2026-12-23T01:55:49.918Z","player_id":"7596","source":"projections_feed","team":"PHI"}
 {"detected_between":["2026-12-24T01:35:38Z","2026-12-24T02:05:46Z"],"field":"news_updated","kind":"change","new":"2026-12-24T01:35:23.611Z","old":"2026-12-22T02:55:02.413Z","player_id":"3451","source":"projections_feed","team":"HOU"}
 {"detected_between":["2026-12-24T01:35:38Z","2026-12-24T02:05:46Z"],"field":"news_updated","kind":"change","new":"2026-12-24T01:40:23.663Z","old":"2026-12-23T14:40:58.238Z","player_id":"7547","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-24T02:05:46Z","2026-12-24T02:35:53Z"],"field":"news_updated","kind":"change","new":"2026-12-24T02:20:23.889Z","old":"2026-12-23T23:45:25.534Z","player_id":"11604","source":"projections_feed","team":"LV"}
