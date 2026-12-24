@@ -28,7 +28,7 @@
 "12217":{"active":true,"full_name":"Shawn Bowman","news_updated":"2026-12-22T02:15:01.002Z","position":"TE","status":"Active","team":"ARI"},
 "12971":{"active":true,"depth_chart_order":4,"depth_chart_position":"LWR","full_name":"Ke'Shawn Williams","news_updated":"2026-12-01T21:45:55.294Z","position":"WR","status":"Active","team":"ARI"},
 "13272":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Carson Beck","news_updated":"2026-12-21T22:55:59.373Z","position":"QB","status":"Active","team":"ARI"},
-"13287":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Jeremiyah Love","injury_body_part":"Ankle","injury_notes":"Sprain","injury_status":"Questionable","news_updated":"2026-12-24T20:35:30.472Z","position":"RB","status":"Inactive","team":"ARI"},
+"13287":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Jeremiyah Love","injury_body_part":"Ankle","injury_notes":"Sprain","injury_status":"Questionable","news_updated":"2026-12-24T20:35:30.472Z","position":"RB","status":"Active","team":"ARI"},
 "13292":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Lake McRee","news_updated":"2026-12-24T08:10:27.370Z","position":"TE","status":"Active","team":"ARI"},
 "13297":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Reggie Virgil","news_updated":"2026-12-22T04:45:01.585Z","position":"WR","status":"Active","team":"ARI"},
 "13428":{"active":true,"depth_chart_order":5,"depth_chart_position":"QB","full_name":"Joey Aguilar","news_updated":"2026-12-06T19:55:42.391Z","position":"QB","status":"Active","team":"ARI"},
