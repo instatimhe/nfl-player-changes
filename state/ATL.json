@@ -1,6 +1,6 @@
 {
 "812":{"active":true,"full_name":"Lee Smith","news_updated":"2022-01-26T02:45:35.105Z","position":"TE","status":"Active","team":"ATL"},
-"829":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Andy Dalton","news_updated":"2026-12-22T16:45:06.113Z","position":"QB","status":"Active","team":"ATL"},
+"829":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Andy Dalton","news_updated":"2026-12-22T16:45:06.113Z","position":"QB","status":"Active","team":"ATL"},
 "3202":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Austin Hooper","news_updated":"2026-12-10T00:25:24.787Z","position":"TE","status":"Active","team":"ATL"},
 "4922":{"active":true,"full_name":"Garrett Scantling","position":"WR","status":"Active","team":"ATL"},
 "5870":{"active":true,"full_name":"Daniel Jones","news_updated":"2026-12-22T17:10:08.233Z","position":"QB","status":"Active","team":"ATL"},
@@ -18,7 +18,7 @@
 "10937":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Jake Moody","news_updated":"2026-12-23T01:10:49.183Z","position":"K","status":"Active","team":"ATL"},
 "11304":{"active":true,"full_name":"E.J. Jenkins","news_updated":"2026-10-26T21:30:11.732Z","position":"TE","status":"Active","team":"ATL"},
 "11474":{"active":true,"full_name":"Dylan Drummond","news_updated":"2026-09-01T04:45:16.883Z","position":"WR","status":"Active","team":"ATL"},
-"11559":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Michael Penix Jr.","injury_body_part":"Shoulder","injury_status":"IR","news_updated":"2026-12-22T22:15:47.981Z","position":"QB","status":"Inactive","team":"ATL"},
+"11559":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Michael Penix Jr.","injury_body_part":"Shoulder","injury_status":"IR","news_updated":"2026-12-22T22:15:47.981Z","position":"QB","status":"Inactive","team":"ATL"},
 "12460":{"active":true,"full_name":"Antwane Wells Jr.","news_updated":"2026-06-17T21:10:14.267Z","position":"WR","status":"Active","team":"ATL"},
 "13320":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Zachariah Branch","news_updated":"2026-12-21T06:50:54.637Z","position":"WR","status":"Active","team":"ATL"},
 "13343":{"active":true,"full_name":"Vinny Anthony II","news_updated":"2026-09-01T04:50:16.850Z","position":"WR","status":"Active","team":"ATL"},

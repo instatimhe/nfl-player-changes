@@ -13,8 +13,8 @@
 "11292":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Tommy DeVito","injury_body_part":"Chest","injury_status":"Questionable","news_updated":"2026-12-23T23:45:25.518Z","position":"QB","status":"Active","team":"NE"},
 "11371":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Julian Hill","injury_body_part":"Knee","injury_status":"IR","news_updated":"2026-06-02T23:20:50.470Z","position":"TE","status":"Inactive","team":"NE"},
 "11421":{"active":true,"full_name":"Ryan Miller","news_updated":"2026-11-03T02:45:50.804Z","position":"WR","status":"Active","team":"NE"},
-"11564":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Drake Maye","injury_body_part":"Ankle","injury_status":"Out","news_updated":"2026-12-23T15:10:58.571Z","position":"QB","status":"Active","team":"NE"},
-"12045":{"active":true,"full_name":"Jack Westover","news_updated":"2026-09-04T00:55:16.581Z","position":"TE","status":"Active","team":"NE"},
+"11564":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Drake Maye","injury_body_part":"Ankle","injury_status":"Out","news_updated":"2026-12-23T15:10:58.571Z","position":"QB","status":"Active","team":"NE"},
+"12045":{"active":true,"depth_chart_order":6,"depth_chart_position":"TE","full_name":"Jack Westover","news_updated":"2026-09-04T00:55:16.581Z","position":"TE","status":"Active","team":"NE"},
 "12412":{"active":true,"full_name":"Terrell Jennings","news_updated":"2026-11-03T01:35:50.486Z","position":"RB","status":"Active","team":"NE"},
 "12491":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Corey Kiner","news_updated":"2026-12-24T00:10:23.673Z","position":"RB","status":"Active","team":"NE"},
 "12529":{"active":true,"depth_chart_order":5,"depth_chart_position":"RB","full_name":"TreVeyon Henderson","injury_body_part":"Illness","injury_status":"IR","news_updated":"2026-12-23T20:10:26.279Z","position":"RB","status":"Inactive","team":"NE"},
@@ -23,9 +23,9 @@
 "12713":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Andy Borregales","news_updated":"2026-12-23T01:05:49.389Z","position":"K","status":"Active","team":"NE"},
 "12908":{"active":true,"full_name":"Chandler Brayboy","news_updated":"2026-09-15T00:55:08.093Z","position":"WR","status":"Active","team":"NE"},
 "12969":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Lan Larison","news_updated":"2026-12-23T03:10:05.682Z","position":"RB","status":"Active","team":"NE"},
-"13295":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Behren Morton","news_updated":"2026-12-22T00:21:00.490Z","position":"QB","status":"Active","team":"NE"},
+"13295":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Behren Morton","news_updated":"2026-12-22T00:21:00.490Z","position":"QB","status":"Active","team":"NE"},
 "13357":{"active":true,"full_name":"Lance Mason","news_updated":"2026-12-17T00:10:14.151Z","position":"TE","status":"Active","team":"NE"},
 "13421":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Eli Raridon","news_updated":"2026-12-22T13:40:05.928Z","position":"TE","status":"Active","team":"NE"},
 "13830":{"active":true,"full_name":"Kyle Dixon","news_updated":"2026-09-03T01:35:37.196Z","position":"WR","status":"Active","team":"NE"},
-"13964":{"active":true,"depth_chart_order":6,"depth_chart_position":"RB","full_name":"Myles Montgomery","injury_body_part":"Undisclosed","injury_status":"IR","news_updated":"2026-08-13T23:10:46.055Z","position":"RB","status":"Inactive","team":"NE"}
+"13964":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Myles Montgomery","injury_body_part":"Undisclosed","injury_status":"IR","news_updated":"2026-08-13T23:10:46.055Z","position":"RB","status":"Inactive","team":"NE"}
 }

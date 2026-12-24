@@ -21,7 +21,7 @@
 "11299":{"active":true,"depth_chart_order":7,"depth_chart_position":"RB","full_name":"Zavier Scott","injury_body_part":"Wrist","injury_status":"IR","news_updated":"2026-12-23T19:50:27.399Z","position":"RB","status":"Inactive","team":"CHI"},
 "11560":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Caleb Williams","news_updated":"2026-12-20T18:15:49.341Z","position":"QB","status":"Active","team":"CHI"},
 "11620":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Rome Odunze","news_updated":"2026-12-20T18:05:48.978Z","position":"WR","status":"Active","team":"CHI"},
-"12267":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Qadir Ismail","news_updated":"2026-12-15T00:15:51.086Z","position":"TE","status":"Active","team":"CHI"},
+"12267":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Qadir Ismail","news_updated":"2026-12-15T00:15:51.086Z","position":"TE","status":"Active","team":"CHI"},
 "12517":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Colston Loveland","news_updated":"2026-12-23T20:10:26.273Z","position":"TE","status":"Active","team":"CHI"},
 "12519":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Luther Burden III","news_updated":"2026-12-20T17:55:48.967Z","position":"WR","status":"Active","team":"CHI"},
 "12534":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Kyle Monangai","news_updated":"2026-12-20T18:05:48.788Z","position":"RB","status":"Active","team":"CHI"},
@@ -30,5 +30,5 @@
 "13079":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Jahdae Walker","news_updated":"2026-12-23T02:15:49.753Z","position":"WR","status":"Active","team":"CHI"},
 "13322":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Sam Roush","news_updated":"2026-12-20T17:50:47.829Z","position":"TE","status":"Active","team":"CHI"},
 "13411":{"active":true,"depth_chart_order":4,"depth_chart_position":"SWR","full_name":"Zavion Thomas","news_updated":"2026-12-23T02:25:49.635Z","position":"WR","status":"Active","team":"CHI"},
-"13712":{"active":true,"depth_chart_order":4,"depth_chart_position":"TE","full_name":"Hayden Large","news_updated":"2026-12-23T02:05:49.959Z","position":"TE","status":"Active","team":"CHI"}
+"13712":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Hayden Large","news_updated":"2026-12-23T02:05:49.959Z","position":"TE","status":"Active","team":"CHI"}
 }
