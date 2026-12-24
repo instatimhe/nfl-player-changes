@@ -185,3 +185,8 @@
 {"detected_between":["2026-12-24T18:05:48Z","2026-12-24T18:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-24T18:00:29.470Z","old":"2026-12-24T17:20:30.623Z","player_id":"7600","source":"projections_feed","team":"PIT"}
 {"detected_between":["2026-12-24T18:05:48Z","2026-12-24T18:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-24T18:25:30.863Z","old":"2026-12-24T17:40:29.471Z","player_id":"8112","source":"projections_feed","team":"ATL"}
 {"detected_between":["2026-12-24T18:05:48Z","2026-12-24T18:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-24T18:25:30.873Z","old":"2026-12-24T17:25:29.336Z","player_id":"9509","source":"projections_feed","team":"ATL"}
+{"detected_between":["2026-12-24T18:35:38Z","2026-12-24T19:05:39Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"5850","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-24T18:35:38Z","2026-12-24T19:05:39Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Illness","player_id":"5850","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-24T18:35:38Z","2026-12-24T19:05:39Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"8167","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-24T18:35:38Z","2026-12-24T19:05:39Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Quadriceps","player_id":"8167","source":"projections_feed","team":"GB"}
+{"detected_between":["2026-12-24T18:35:38Z","2026-12-24T19:05:39Z"],"field":"news_updated","kind":"change","new":"2026-12-24T18:55:29.780Z","old":"2026-12-23T20:10:26.273Z","player_id":"12517","source":"projections_feed","team":"CHI"}
