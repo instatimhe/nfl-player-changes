@@ -106,3 +106,5 @@
 {"detected_between":["2026-12-25T07:05:43Z","2026-12-25T14:35:40Z"],"field":"depth_chart_order","kind":"change","new":5,"old":6,"player_id":"12171","source":"players_nfl","team":"HOU"}
 {"detected_between":["2026-12-25T07:05:43Z","2026-12-25T14:35:40Z"],"field":"depth_chart_order","kind":"change","new":6,"old":7,"player_id":"13437","source":"players_nfl","team":"HOU"}
 {"detected_between":["2026-12-25T07:05:43Z","2026-12-25T14:35:40Z"],"field":"depth_chart_order","kind":"change","new":7,"old":3,"player_id":"13923","source":"players_nfl","team":"HOU"}
+{"detected_between":["2026-12-25T15:05:40Z","2026-12-25T15:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-25T15:20:36.724Z","old":"2026-12-23T23:10:22.877Z","player_id":"13294","source":"projections_feed","team":"PHI"}
+{"detected_between":["2026-12-25T15:05:40Z","2026-12-25T15:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-25T15:30:36.765Z","old":"2026-12-23T21:55:28.314Z","player_id":"13349","source":"projections_feed","team":"PHI"}
