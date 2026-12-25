@@ -16,3 +16,6 @@
 {"detected_between":["2026-12-25T00:05:46Z","2026-12-25T00:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-25T00:00:32.023Z","old":"2026-12-20T17:05:47.023Z","player_id":"9504","source":"projections_feed","team":"HOU"}
 {"detected_between":["2026-12-25T00:05:46Z","2026-12-25T00:35:39Z"],"field":"news_updated","kind":"change","new":"2026-12-25T00:10:31.561Z","old":"2026-12-20T17:15:48.779Z","player_id":"10236","source":"projections_feed","team":"BUF"}
 {"detected_between":["2026-12-25T01:35:38Z","2026-12-25T02:05:40Z"],"field":"news_updated","kind":"change","new":"2026-12-25T01:35:32.103Z","old":"2026-12-20T16:55:48.878Z","player_id":"7042","source":"projections_feed","team":"BUF"}
+{"detected_between":["2026-12-25T03:05:41Z","2026-12-25T03:35:38Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"12474","source":"projections_feed","team":"HOU"}
+{"detected_between":["2026-12-25T03:05:41Z","2026-12-25T03:35:38Z"],"field":"injury_body_part","kind":"change","new":"Ankle","old":null,"player_id":"12474","source":"projections_feed","team":"HOU"}
+{"detected_between":["2026-12-25T03:05:41Z","2026-12-25T03:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-25T03:25:33.264Z","old":"2026-12-24T05:05:24.962Z","player_id":"12474","source":"projections_feed","team":"HOU"}
