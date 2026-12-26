@@ -360,3 +360,6 @@
 {"detected_between":["2026-12-26T19:05:39Z","2026-12-26T19:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-26T19:20:46.206Z","old":"2026-12-26T16:50:45.232Z","player_id":"11584","source":"projections_feed","team":"TB"}
 {"detected_between":["2026-12-26T19:05:39Z","2026-12-26T19:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-26T19:10:46.094Z","old":"2026-12-25T23:00:39.627Z","player_id":"12534","source":"projections_feed","team":"CHI"}
 {"detected_between":["2026-12-26T19:05:39Z","2026-12-26T19:35:43Z"],"field":"injury_status","kind":"change","new":"IR","old":"Out","player_id":"13726","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-26T19:35:42Z","2026-12-26T20:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-26T19:35:46.173Z","old":"2026-12-26T00:35:40.272Z","player_id":"8207","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-26T19:35:42Z","2026-12-26T20:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-26T19:30:46.044Z","old":"2026-12-26T19:20:47.623Z","player_id":"9224","source":"projections_feed","team":"CIN"}
+{"detected_between":["2026-12-26T19:35:42Z","2026-12-26T20:05:41Z"],"field":"news_updated","kind":"change","new":"2026-12-26T19:55:46.250Z","old":"2026-09-04T00:35:16.507Z","player_id":"13600","source":"projections_feed","team":"TEN"}
