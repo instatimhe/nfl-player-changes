@@ -174,3 +174,4 @@
 {"detected_between":["2026-12-27T12:35:37Z","2026-12-27T13:06:00Z"],"field":"news_updated","kind":"change","new":"2026-12-27T12:50:01.377Z","old":"2026-12-26T16:30:45.121Z","player_id":"11576","source":"projections_feed","team":"NYJ"}
 {"detected_between":["2026-12-27T12:35:37Z","2026-12-27T13:06:00Z"],"field":"news_updated","kind":"change","new":"2026-12-27T12:35:01.756Z","old":"2026-12-26T18:50:45.885Z","player_id":"11635","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-27T12:35:37Z","2026-12-27T13:06:00Z"],"field":"news_updated","kind":"change","new":"2026-12-27T12:55:01.377Z","old":"2026-12-26T12:05:43.702Z","player_id":"13287","source":"projections_feed","team":"ARI"}
+{"detected_between":["2026-12-27T13:05:59Z","2026-12-27T13:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-27T13:10:01.532Z","old":"2026-12-23T14:40:58.237Z","player_id":"4881","source":"projections_feed","team":"BAL"}
