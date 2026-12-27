@@ -326,3 +326,7 @@
 {"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13404","source":"projections_feed","team":"KC"}
 {"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"13404","source":"projections_feed","team":"KC"}
 {"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-27T20:20:05.545Z","old":"2026-12-22T00:16:00.037Z","player_id":"13404","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-27T20:35:38Z","2026-12-27T21:05:43Z"],"field":"news_updated","kind":"change","new":"2026-12-27T20:50:04.474Z","old":"2026-12-27T16:50:04.606Z","player_id":"11292","source":"projections_feed","team":"NE"}
+{"detected_between":["2026-12-27T20:35:38Z","2026-12-27T21:05:43Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"13346","source":"projections_feed","team":"CLE"}
+{"detected_between":["2026-12-27T20:35:38Z","2026-12-27T21:05:43Z"],"field":"injury_body_part","kind":"change","new":"Abdomen","old":null,"player_id":"13346","source":"projections_feed","team":"CLE"}
+{"detected_between":["2026-12-27T20:35:38Z","2026-12-27T21:05:43Z"],"field":"news_updated","kind":"change","new":"2026-12-27T21:00:05.299Z","old":"2026-12-26T14:00:44.285Z","player_id":"13346","source":"projections_feed","team":"CLE"}
