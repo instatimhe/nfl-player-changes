@@ -316,3 +316,13 @@
 {"detected_between":["2026-12-27T19:35:37Z","2026-12-27T20:05:52Z"],"field":"news_updated","kind":"change","new":"2026-12-27T19:50:05.336Z","old":"2026-12-26T00:00:39.564Z","player_id":"9482","source":"projections_feed","team":"LV"}
 {"detected_between":["2026-12-27T19:35:37Z","2026-12-27T20:05:52Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"12541","source":"projections_feed","team":"LV"}
 {"detected_between":["2026-12-27T19:35:37Z","2026-12-27T20:05:52Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"12541","source":"projections_feed","team":"LV"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-27T20:05:04.032Z","old":"2026-12-27T19:55:04.388Z","player_id":"1373","source":"projections_feed","team":"NYJ"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"4227","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"4227","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-27T20:20:05.541Z","old":"2026-12-22T00:16:00.035Z","player_id":"4227","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-27T20:15:05.505Z","old":"2026-12-26T16:35:45.221Z","player_id":"8146","source":"projections_feed","team":"NYJ"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"12477","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"12477","source":"projections_feed","team":"SF"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"13404","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"injury_body_part","kind":"change","new":"Coach's Decision","old":null,"player_id":"13404","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-27T20:05:52Z","2026-12-27T20:35:38Z"],"field":"news_updated","kind":"change","new":"2026-12-27T20:20:05.545Z","old":"2026-12-22T00:16:00.037Z","player_id":"13404","source":"projections_feed","team":"KC"}
