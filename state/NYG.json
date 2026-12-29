@@ -1,6 +1,6 @@
 {
 "1642":{"active":true,"full_name":"Levine Toilolo","news_updated":"2021-08-10T00:50:43.817Z","position":"TE","status":"Inactive","team":"NYG"},
-"2306":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jameis Winston","news_updated":"2026-12-29T14:55:30.447Z","position":"QB","status":"Active","team":"NYG"},
+"2306":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Jameis Winston","news_updated":"2026-12-29T16:45:31.445Z","position":"QB","status":"Active","team":"NYG"},
 "3048":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Chris Manhertz","news_updated":"2026-11-25T16:20:08.507Z","position":"TE","status":"Active","team":"NYG"},
 "3702":{"active":false,"full_name":"Andy Jones","news_updated":"2021-08-10T04:55:44.765Z","position":"WR","status":"Inactive","team":"NYG"},
 "4349":{"active":true,"full_name":"Taquan Mizzell","news_updated":"2021-07-30T17:15:03.950Z","position":"RB","status":"Inactive","team":"NYG"},
@@ -17,7 +17,7 @@
 "10215":{"active":true,"full_name":"Jake Haener","news_updated":"2026-12-05T01:35:12.599Z","position":"QB","status":"Active","team":"NYG"},
 "10228":{"active":true,"depth_chart_order":9,"full_name":"Charlie Jones","injury_body_part":"Undisclosed","injury_status":"Out","news_updated":"2026-12-12T00:15:47.092Z","position":"WR","status":"Active","team":"NYG"},
 "11306":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Xavier Gipson","news_updated":"2026-12-29T14:30:31.783Z","position":"WR","status":"Active","team":"NYG"},
-"11565":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"J.J. McCarthy","injury_body_part":"Hand","injury_status":"Questionable","news_updated":"2026-12-29T15:20:32.882Z","position":"QB","status":"Active","team":"NYG"},
+"11565":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"J.J. McCarthy","injury_body_part":"Hand","injury_status":"Questionable","news_updated":"2026-12-29T16:55:32.402Z","position":"QB","status":"Active","team":"NYG"},
 "11597":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Theo Johnson","news_updated":"2026-12-20T16:55:47.125Z","position":"TE","status":"Active","team":"NYG"},
 "11632":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Malik Nabers","news_updated":"2026-12-29T14:55:32.469Z","position":"WR","status":"Active","team":"NYG"},
 "11655":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Tyrone Tracy Jr.","news_updated":"2026-12-29T14:40:31.814Z","position":"RB","status":"Active","team":"NYG"},
