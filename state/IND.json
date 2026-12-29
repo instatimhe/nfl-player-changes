@@ -1,6 +1,6 @@
 {
 "1706":{"active":true,"full_name":"Jack Doyle","news_updated":"2022-03-07T20:35:55.679Z","position":"TE","status":"Active","team":"IND"},
-"3155":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Laquon Treadwell","news_updated":"2026-12-27T22:50:05.895Z","position":"WR","status":"Active","team":"IND"},
+"3155":{"active":true,"depth_chart_order":2,"depth_chart_position":"LWR","full_name":"Laquon Treadwell","news_updated":"2026-12-27T22:50:05.895Z","position":"WR","status":"Active","team":"IND"},
 "4054":{"active":true,"depth_chart_order":5,"depth_chart_position":"TE","full_name":"Mo Alie-Cox","injury_body_part":"Groin","injury_status":"IR","news_updated":"2026-11-15T09:00:17.596Z","position":"TE","status":"Inactive","team":"IND"},
 "4443":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Pharaoh Brown","news_updated":"2026-11-23T17:35:17.174Z","position":"TE","status":"Active","team":"IND"},
 "4937":{"active":true,"full_name":"Al Riles","position":"WR","status":"Active","team":"IND"},
@@ -19,7 +19,7 @@
 "8489":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Drew Ogletree","news_updated":"2026-12-23T22:05:44.981Z","position":"TE","status":"Active","team":"IND"},
 "9229":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Anthony Richardson Sr.","injury_body_part":"Arm","injury_status":"Questionable","news_updated":"2026-12-28T20:30:31.557Z","position":"QB","status":"Active","team":"IND"},
 "10220":{"active":true,"depth_chart_order":7,"depth_chart_position":"TE","full_name":"Will Mallory","injury_body_part":"Hamstring","injury_status":"IR","news_updated":"2026-12-19T22:40:39.542Z","position":"TE","status":"Inactive","team":"IND"},
-"11762":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Anthony Gould","news_updated":"2026-12-27T07:05:50.323Z","position":"WR","status":"Active","team":"IND"},
+"11762":{"active":true,"depth_chart_order":1,"depth_chart_position":"SWR","full_name":"Anthony Gould","news_updated":"2026-12-27T07:05:50.323Z","position":"WR","status":"Active","team":"IND"},
 "12185":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Spencer Shrader","news_updated":"2026-12-27T18:30:05.616Z","position":"K","status":"Active","team":"IND"},
 "12470":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Riley Leonard","news_updated":"2026-11-20T20:36:00.291Z","position":"QB","status":"Active","team":"IND"},
 "12471":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"DJ Giddens","news_updated":"2026-12-29T02:35:25.909Z","position":"RB","status":"Active","team":"IND"},
