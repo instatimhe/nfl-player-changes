@@ -357,3 +357,6 @@
 {"detected_between":["2026-12-29T17:35:45Z","2026-12-29T18:06:03Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"11624","source":"projections_feed","team":"KC"}
 {"detected_between":["2026-12-29T17:35:45Z","2026-12-29T18:06:03Z"],"field":"injury_body_part","kind":"change","new":"Shoulder","old":null,"player_id":"11624","source":"projections_feed","team":"KC"}
 {"detected_between":["2026-12-29T17:35:45Z","2026-12-29T18:06:03Z"],"field":"news_updated","kind":"change","new":"2026-12-29T17:45:33.086Z","old":"2026-12-29T03:20:27.446Z","player_id":"13305","source":"projections_feed","team":"LV"}
+{"detected_between":["2026-12-29T18:06:02Z","2026-12-29T18:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-29T18:10:32.224Z","old":"2026-12-29T14:25:31.928Z","player_id":"6130","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-29T18:06:02Z","2026-12-29T18:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-29T18:10:31.609Z","old":"2026-12-28T14:20:46.192Z","player_id":"11624","source":"projections_feed","team":"KC"}
+{"detected_between":["2026-12-29T18:06:02Z","2026-12-29T18:35:43Z"],"field":"news_updated","kind":"change","new":"2026-12-29T18:15:32.133Z","old":"2026-12-29T14:45:31.774Z","player_id":"13285","source":"projections_feed","team":"NYG"}
