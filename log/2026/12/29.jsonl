@@ -151,3 +151,4 @@
 {"detected_between":["2026-12-28T22:05:45Z","2026-12-29T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":7,"old":6,"player_id":"13423","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-28T22:05:45Z","2026-12-29T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":11,"old":8,"player_id":"13491","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-28T22:05:45Z","2026-12-29T07:05:41Z"],"field":"depth_chart_order","kind":"change","new":2,"old":1,"player_id":"13833","source":"players_nfl","team":"NYG"}
+{"detected_between":["2026-12-29T07:05:41Z","2026-12-29T07:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-29T07:10:27.035Z","old":"2026-12-29T05:05:26.739Z","player_id":"11565","source":"projections_feed","team":"NYG"}
