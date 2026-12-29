@@ -11,7 +11,7 @@
   "5845": "2026-12-28T22:05:45Z",
   "6677": "2026-12-28T22:05:45Z"
  },
- "last_run_at": "2026-12-29T04:41:06Z",
+ "last_run_at": "2026-12-29T05:05:42Z",
  "last_run_status": "ok",
  "schema_version": 1,
  "sources": {
@@ -23,10 +23,10 @@
    "slot_attempts": 1
   },
   "projections_feed": {
-   "last_attempt_at": "2026-12-29T04:41:06Z",
-   "last_ok_at": "2026-12-29T04:41:06Z",
+   "last_attempt_at": "2026-12-29T05:05:42Z",
+   "last_ok_at": "2026-12-29T05:05:42Z",
    "last_result": "ok",
-   "week": 16
+   "week": 17
   }
  },
  "tracked": 910

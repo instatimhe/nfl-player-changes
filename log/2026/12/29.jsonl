@@ -94,3 +94,6 @@
 {"detected_between":["2026-12-29T04:07:54Z","2026-12-29T04:35:48Z"],"field":"news_updated","kind":"change","new":"2026-12-29T04:15:25.726Z","old":"2026-12-28T06:45:09.041Z","player_id":"9754","source":"projections_feed","team":"LAC"}
 {"detected_between":["2026-12-29T04:07:54Z","2026-12-29T04:35:48Z"],"field":"news_updated","kind":"change","new":"2026-12-29T03:55:25.620Z","old":"2026-12-28T16:15:46.448Z","player_id":"11783","source":"projections_feed","team":"DAL"}
 {"detected_between":["2026-12-29T04:07:54Z","2026-12-29T04:35:48Z"],"field":"news_updated","kind":"change","new":"2026-12-29T04:10:25.771Z","old":"2026-12-28T05:20:08.761Z","player_id":"12469","source":"projections_feed","team":"CLE"}
+{"detected_between":["2026-12-29T04:41:06Z","2026-12-29T05:05:42Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"11565","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-29T04:41:06Z","2026-12-29T05:05:42Z"],"field":"injury_body_part","kind":"change","new":"Hand","old":null,"player_id":"11565","source":"projections_feed","team":"NYG"}
+{"detected_between":["2026-12-29T04:41:06Z","2026-12-29T05:05:42Z"],"field":"news_updated","kind":"change","new":"2026-12-29T04:35:26.652Z","old":"2026-12-29T03:20:25.338Z","player_id":"11565","source":"projections_feed","team":"NYG"}
