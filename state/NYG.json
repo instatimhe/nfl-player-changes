@@ -9,7 +9,7 @@
 "6130":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Devin Singletary","news_updated":"2026-12-29T18:10:32.224Z","position":"RB","status":"Active","team":"NYG"},
 "6147":{"active":true,"full_name":"Clayton Thorson","news_updated":"2022-01-08T21:55:56.950Z","position":"QB","status":"Active","team":"NYG"},
 "6699":{"active":true,"depth_chart_order":7,"full_name":"Gunner Olszewski","injury_body_part":"Achilles","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-06-02T00:15:41.535Z","position":"WR","status":"Inactive","team":"NYG"},
-"7090":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Darnell Mooney","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-12-26T22:15:48.521Z","position":"WR","status":"Active","team":"NYG"},
+"7090":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Darnell Mooney","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-26T22:15:48.521Z","position":"WR","status":"Active","team":"NYG"},
 "7149":{"active":true,"full_name":"Tommy Stevens","news_updated":"2022-01-04T20:20:09.095Z","position":"TE","status":"Active","team":"NYG"},
 "8125":{"active":true,"depth_chart_order":8,"full_name":"Calvin Austin III","injury_body_part":"Knee","injury_status":"IR","news_updated":"2026-08-27T23:35:54.443Z","position":"WR","status":"Inactive","team":"NYG"},
 "8131":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Isaiah Likely","news_updated":"2026-12-29T14:55:32.488Z","position":"TE","status":"Active","team":"NYG"},
@@ -24,12 +24,12 @@
 "12481":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Cam Skattebo","news_updated":"2026-12-29T15:05:30.432Z","position":"RB","status":"Active","team":"NYG"},
 "12508":{"active":true,"depth_chart_order":4,"depth_chart_position":"QB","full_name":"Jaxson Dart","injury_body_part":"Knee - Meniscus","injury_notes":"Surgery","injury_status":"IR","news_updated":"2026-12-29T22:45:21.122Z","position":"QB","status":"Inactive","team":"NYG"},
 "12699":{"active":true,"depth_chart_order":10,"full_name":"LaJohntay Wester","injury_body_part":"Undisclosed","injury_status":"Out","news_updated":"2026-12-05T02:40:12.834Z","position":"WR","status":"Active","team":"NYG"},
-"12715":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Thomas Fidone II","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-01T04:05:47.630Z","position":"TE","status":"Active","team":"NYG"},
+"12715":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Thomas Fidone II","news_updated":"2026-12-01T04:05:47.630Z","position":"TE","status":"Active","team":"NYG"},
 "12738":{"active":true,"full_name":"Phil Mafah","news_updated":"2026-12-08T00:30:17.603Z","position":"RB","status":"Active","team":"NYG"},
 "12888":{"active":true,"full_name":"Dalen Cambre","news_updated":"2026-10-13T03:55:06.742Z","position":"WR","status":"Active","team":"NYG"},
 "12946":{"active":true,"full_name":"Dontae Fleming","news_updated":"2026-10-06T23:45:02.783Z","position":"WR","status":"Active","team":"NYG"},
 "13066":{"active":true,"full_name":"Ben Sauls","news_updated":"2026-12-29T22:55:21.444Z","position":"K","status":"Active","team":"NYG"},
 "13285":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Malachi Fields","news_updated":"2026-12-29T19:10:10.673Z","position":"WR","status":"Active","team":"NYG"},
-"13833":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Dominic Zvada","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-29T00:05:32.376Z","position":"K","status":"Active","team":"NYG"},
+"13833":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Dominic Zvada","news_updated":"2026-12-29T00:05:32.376Z","position":"K","status":"Active","team":"NYG"},
 "14071":{"active":true,"full_name":"Grant Finley","news_updated":"2026-09-03T01:50:36.606Z","position":"FB","status":"Active","team":"NYG"}
 }

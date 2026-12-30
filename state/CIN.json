@@ -8,7 +8,7 @@
 "6801":{"active":true,"depth_chart_order":2,"depth_chart_position":"RWR","full_name":"Tee Higgins","news_updated":"2026-12-27T06:50:50.160Z","position":"WR","status":"Active","team":"CIN"},
 "7564":{"active":true,"depth_chart_order":1,"depth_chart_position":"LWR","full_name":"Ja'Marr Chase","news_updated":"2026-12-27T06:40:50.045Z","position":"WR","status":"Active","team":"CIN"},
 "7839":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Evan McPherson","news_updated":"2026-12-27T18:25:03.751Z","position":"K","status":"Active","team":"CIN"},
-"9224":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Chase Brown","injury_body_part":"Ankle","injury_notes":"Sprain","injury_status":"Out","news_updated":"2026-12-29T22:50:20.983Z","position":"RB","status":"Active","team":"CIN"},
+"9224":{"active":true,"depth_chart_order":1,"depth_chart_position":"RB","full_name":"Chase Brown","news_updated":"2026-12-29T22:50:20.983Z","position":"RB","status":"Active","team":"CIN"},
 "10226":{"active":true,"depth_chart_order":3,"depth_chart_position":"SWR","full_name":"Andrei Iosivas","news_updated":"2026-12-27T22:25:05.184Z","position":"WR","status":"Active","team":"CIN"},
 "10983":{"active":true,"full_name":"Sean Clifford","news_updated":"2026-12-08T00:35:17.808Z","position":"QB","status":"Active","team":"CIN"},
 "11068":{"active":true,"depth_chart_order":6,"depth_chart_position":"SWR","full_name":"Mitch Tinsley","news_updated":"2026-12-13T16:55:00.941Z","position":"WR","status":"Active","team":"CIN"},
@@ -22,5 +22,5 @@
 "13282":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Jack Endries","news_updated":"2026-12-29T03:05:26.170Z","position":"TE","status":"Active","team":"CIN"},
 "13318":{"active":true,"full_name":"Noah Thomas","news_updated":"2026-09-02T00:55:24.616Z","position":"WR","status":"Active","team":"CIN"},
 "13436":{"active":true,"full_name":"Kentrel Bullock","news_updated":"2026-09-02T00:45:24.400Z","position":"RB","status":"Active","team":"CIN"},
-"13477":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Colbie Young","injury_body_part":"Ribs","injury_status":"Out","news_updated":"2026-12-29T00:35:24.854Z","position":"WR","status":"Active","team":"CIN"}
+"13477":{"active":true,"depth_chart_order":5,"depth_chart_position":"LWR","full_name":"Colbie Young","news_updated":"2026-12-29T00:35:24.854Z","position":"WR","status":"Active","team":"CIN"}
 }

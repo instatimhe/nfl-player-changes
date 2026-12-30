@@ -2,7 +2,7 @@
 "138":{"active":true,"full_name":"Ben Roethlisberger","news_updated":"2026-12-08T17:30:35.506Z","position":"QB","status":"Active","team":"PIT"},
 "1945":{"active":true,"depth_chart_order":1,"depth_chart_position":"K","full_name":"Chris Boswell","news_updated":"2026-12-28T04:40:08.509Z","position":"K","status":"Active","team":"PIT"},
 "2118":{"active":true,"full_name":"Eric Ebron","news_updated":"2024-12-04T20:00:17.170Z","position":"TE","status":"Inactive","team":"PIT"},
-"4574":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Cooper Rush","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-27T17:20:03.692Z","position":"QB","status":"Active","team":"PIT"},
+"4574":{"active":true,"depth_chart_order":2,"depth_chart_position":"QB","full_name":"Cooper Rush","news_updated":"2026-12-27T17:20:03.692Z","position":"QB","status":"Active","team":"PIT"},
 "4602":{"active":true,"depth_chart_order":3,"depth_chart_position":"TE","full_name":"Robert Tonyan","news_updated":"2026-12-12T20:35:53.721Z","position":"TE","status":"Active","team":"PIT"},
 "4926":{"active":true,"full_name":"Nick Schuessler","position":"QB","status":"Active","team":"PIT"},
 "4972":{"active":true,"depth_chart_order":3,"depth_chart_position":"QB","full_name":"Mason Rudolph","injury_body_part":"Hamstring","injury_notes":"Strain","injury_status":"Out","news_updated":"2026-12-28T22:40:31.018Z","position":"QB","status":"Active","team":"PIT"},
@@ -14,7 +14,7 @@
 "6819":{"active":true,"depth_chart_order":4,"depth_chart_position":"RWR","full_name":"Michael Pittman Jr.","news_updated":"2026-12-28T01:20:06.384Z","position":"WR","status":"Active","team":"PIT"},
 "6920":{"active":true,"full_name":"Isaiah Hodgins","news_updated":"2026-11-29T09:20:40.607Z","position":"WR","status":"Active","team":"PIT"},
 "7021":{"active":true,"depth_chart_order":2,"depth_chart_position":"RB","full_name":"Rico Dowdle","news_updated":"2026-12-29T15:20:30.451Z","position":"RB","status":"Active","team":"PIT"},
-"7600":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Pat Freiermuth","injury_body_part":"Knee","injury_status":"Out","news_updated":"2026-12-28T18:20:31.019Z","position":"TE","status":"Active","team":"PIT"},
+"7600":{"active":true,"depth_chart_order":1,"depth_chart_position":"TE","full_name":"Pat Freiermuth","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-28T18:20:31.019Z","position":"TE","status":"Active","team":"PIT"},
 "7757":{"active":true,"depth_chart_order":8,"depth_chart_position":"RWR","full_name":"Ben Skowronek","injury_body_part":"Calf","injury_status":"IR","news_updated":"2026-11-26T23:50:20.922Z","position":"WR","status":"Inactive","team":"PIT"},
 "7865":{"active":true,"full_name":"Brandon Smith","news_updated":"2026-11-24T21:55:49.603Z","position":"WR","status":"Active","team":"PIT"},
 "8116":{"active":true,"full_name":"Pierre Strong","news_updated":"2026-12-18T07:05:27.289Z","position":"RB","status":"Active","team":"PIT"},
@@ -28,8 +28,8 @@
 "13200":{"active":true,"depth_chart_order":5,"depth_chart_position":"SWR","full_name":"Max Hurleman","news_updated":"2026-12-30T02:15:22.969Z","position":"WR","status":"Active","team":"PIT"},
 "13274":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Germie Bernard","news_updated":"2026-12-28T04:00:08.572Z","position":"WR","status":"Active","team":"PIT"},
 "13289":{"active":true,"depth_chart_order":1,"depth_chart_position":"QB","full_name":"Drew Allar","news_updated":"2026-12-28T04:10:08.877Z","position":"QB","status":"Active","team":"PIT"},
-"13423":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Eli Heidenreich","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-20T17:00:47.266Z","position":"RB","status":"Active","team":"PIT"},
+"13423":{"active":true,"depth_chart_order":3,"depth_chart_position":"RB","full_name":"Eli Heidenreich","news_updated":"2026-12-20T17:00:47.266Z","position":"RB","status":"Active","team":"PIT"},
 "13430":{"active":true,"full_name":"RJ Maryland","news_updated":"2026-12-23T15:56:00.079Z","position":"TE","status":"Active","team":"PIT"},
 "13433":{"active":true,"depth_chart_order":4,"depth_chart_position":"RB","full_name":"Riley Nowakowski","news_updated":"2026-12-01T18:00:52.052Z","position":"RB","status":"Active","team":"PIT"},
-"13491":{"active":true,"depth_chart_order":6,"depth_chart_position":"SWR","full_name":"Kaden Wetjen","injury_body_part":"Coach's Decision","injury_status":"Out","news_updated":"2026-12-20T17:00:47.266Z","position":"WR","status":"Active","team":"PIT"}
+"13491":{"active":true,"depth_chart_order":6,"depth_chart_position":"SWR","full_name":"Kaden Wetjen","news_updated":"2026-12-20T17:00:47.266Z","position":"WR","status":"Active","team":"PIT"}
 }
