@@ -59,3 +59,4 @@
 {"detected_between":["2026-12-30T04:05:38Z","2026-12-30T04:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-30T04:25:23.070Z","old":"2026-12-26T15:50:45.130Z","player_id":"4144","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-30T04:05:38Z","2026-12-30T04:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-30T04:15:23.041Z","old":"2026-12-28T05:10:08.544Z","player_id":"4981","source":"projections_feed","team":"TEN"}
 {"detected_between":["2026-12-30T04:05:38Z","2026-12-30T04:35:41Z"],"field":"news_updated","kind":"change","new":"2026-12-30T04:05:22.887Z","old":"2026-12-26T16:20:45.107Z","player_id":"10235","source":"projections_feed","team":"CHI"}
+{"detected_between":["2026-12-30T05:35:41Z","2026-12-30T06:05:41Z"],"kind":"enter","player_id":"6529","record":{"news_updated":"2026-12-30T00:15:22.225Z","position":"TE","team":"LV"},"source":"projections_feed","team":"LV"}
