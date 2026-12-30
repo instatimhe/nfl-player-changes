@@ -1,0 +1,1 @@
+{"lines":{"change":6},"observed_until":"2026-12-30T00:05:42Z","reasons":[],"run_at":"2026-12-30T00:05:41Z","sources":{"players_nfl":{"result":"not_due","slot":"2026-12-29T22:00:00Z"},"projections_feed":{"detected_between":["2026-12-29T23:35:38Z","2026-12-30T00:05:42Z"],"players":3306,"result":"ok","week":17}},"status":"ok","tracked":911,"trigger":"workflow_dispatch"}
