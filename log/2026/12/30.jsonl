@@ -419,3 +419,16 @@
 {"detected_between":["2026-12-30T14:35:43Z","2026-12-30T22:05:59Z"],"field":"depth_chart_order","kind":"change","new":6,"old":9,"player_id":"13380","source":"players_nfl","team":"LAC"}
 {"detected_between":["2026-12-30T14:35:43Z","2026-12-30T22:05:59Z"],"field":"depth_chart_order","kind":"change","new":3,"old":4,"player_id":"13423","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-30T14:35:43Z","2026-12-30T22:05:59Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"13433","source":"players_nfl","team":"PIT"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"news_updated","kind":"change","new":"2026-12-30T22:05:07.062Z","old":"2026-12-30T21:50:05.287Z","player_id":"6786","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"news_updated","kind":"change","new":"2026-12-30T21:55:05.367Z","old":"2026-12-30T20:20:05.148Z","player_id":"7600","source":"projections_feed","team":"PIT"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"news_updated","kind":"change","new":"2026-12-30T22:00:06.543Z","old":"2026-12-30T21:50:05.856Z","player_id":"8137","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"8207","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_body_part","kind":"change","new":"Knee","old":null,"player_id":"8207","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_status","kind":"change","new":null,"old":"Questionable","player_id":"9221","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_body_part","kind":"change","new":null,"old":"Hip","player_id":"9221","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_notes","kind":"change","new":null,"old":"Bruise","player_id":"9221","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"news_updated","kind":"change","new":"2026-12-30T22:15:06.377Z","old":"2026-12-29T19:00:10.603Z","player_id":"9221","source":"projections_feed","team":"DET"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"news_updated","kind":"change","new":"2026-12-30T22:05:05.138Z","old":"2026-12-30T21:40:05.948Z","player_id":"10236","source":"projections_feed","team":"BUF"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_status","kind":"change","new":"Questionable","old":null,"player_id":"11579","source":"projections_feed","team":"NO"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_body_part","kind":"change","new":"Illness","old":null,"player_id":"11579","source":"projections_feed","team":"NO"}
+{"detected_between":["2026-12-30T22:05:58Z","2026-12-30T22:35:56Z"],"field":"injury_status","kind":"change","new":"Questionable","old":"Doubtful","player_id":"13533","source":"projections_feed","team":"NO"}
