@@ -24,8 +24,8 @@
 "12907":{"active":true,"full_name":"Quentin Skinner","news_updated":"2026-11-18T19:15:53.772Z","position":"WR","status":"Active","team":"PHI"},
 "13150":{"active":true,"depth_chart_order":3,"depth_chart_position":"RWR","full_name":"Darius Cooper","injury_body_part":"Knee","injury_status":"Questionable","news_updated":"2026-12-30T23:55:06.069Z","position":"WR","status":"Active","team":"PHI"},
 "13294":{"active":true,"depth_chart_order":2,"depth_chart_position":"SWR","full_name":"Makai Lemon","news_updated":"2026-12-26T03:55:42.655Z","position":"WR","status":"Active","team":"PHI"},
-"13313":{"active":true,"full_name":"Emmanuel Henderson Jr.","news_updated":"2026-12-31T20:05:12.414Z","position":"WR","status":"Active","team":"PHI"},
+"13313":{"active":true,"depth_chart_order":11,"depth_chart_position":"RWR","full_name":"Emmanuel Henderson Jr.","news_updated":"2026-12-31T20:05:12.414Z","position":"WR","status":"Active","team":"PHI"},
 "13335":{"active":true,"depth_chart_order":5,"depth_chart_position":"QB","full_name":"Cole Payton","news_updated":"2026-12-28T20:25:30.194Z","position":"QB","status":"Active","team":"PHI"},
 "13349":{"active":true,"depth_chart_order":2,"depth_chart_position":"TE","full_name":"Eli Stowers","news_updated":"2026-12-25T15:30:36.765Z","position":"TE","status":"Active","team":"PHI"},
-"13898":{"news_updated":"2026-12-31T20:05:12.413Z","position":"WR","team":"PHI"}
+"13898":{"active":true,"full_name":"Corey Rucker","news_updated":"2026-12-31T20:05:12.413Z","position":"WR","status":"Active","team":"PHI"}
 }
