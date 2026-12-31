@@ -61,3 +61,4 @@
 {"detected_between":["2026-12-30T22:05:58Z","2026-12-31T07:05:57Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13433","source":"players_nfl","team":"PIT"}
 {"detected_between":["2026-12-30T22:05:58Z","2026-12-31T07:05:57Z"],"field":"depth_chart_order","kind":"change","new":3,"old":8,"player_id":"13712","source":"players_nfl","team":"CHI"}
 {"detected_between":["2026-12-30T22:05:58Z","2026-12-31T07:05:57Z"],"kind":"fill","player_id":"13904","record":{"active":true,"full_name":"Jacob De Jesus","status":"Active"},"source":"players_nfl","team":"SEA"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T07:35:59Z"],"field":"news_updated","kind":"change","new":"2026-12-31T07:00:08.810Z","old":"2026-12-31T02:20:06.595Z","player_id":"7525","source":"projections_feed","team":"PHI"}
