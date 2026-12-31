@@ -83,3 +83,8 @@
 {"detected_between":["2026-12-31T15:35:36Z","2026-12-31T16:05:54Z"],"field":"news_updated","kind":"change","new":"2026-12-31T15:55:10.955Z","old":"2026-10-10T22:50:07.496Z","player_id":"10222","source":"projections_feed","team":"GB"}
 {"detected_between":["2026-12-31T15:35:36Z","2026-12-31T16:05:54Z"],"field":"news_updated","kind":"change","new":"2026-12-31T15:30:10.874Z","old":"2026-12-26T12:25:45.474Z","player_id":"11620","source":"projections_feed","team":"CHI"}
 {"detected_between":["2026-12-31T15:35:36Z","2026-12-31T16:05:54Z"],"field":"team","kind":"change","new":"PHI","old":"SEA","player_id":"13313","source":"projections_feed","team":"PHI"}
+{"detected_between":["2026-12-31T16:05:53Z","2026-12-31T16:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-31T16:20:11.128Z","old":"2026-12-27T07:30:51.937Z","player_id":"4199","source":"projections_feed","team":"MIN"}
+{"detected_between":["2026-12-31T16:05:53Z","2026-12-31T16:35:40Z"],"field":"injury_status","kind":"change","new":"Out","old":null,"player_id":"6803","source":"projections_feed","team":"WAS"}
+{"detected_between":["2026-12-31T16:05:53Z","2026-12-31T16:35:40Z"],"field":"injury_body_part","kind":"change","new":"Lower Body","old":null,"player_id":"6803","source":"projections_feed","team":"WAS"}
+{"detected_between":["2026-12-31T16:05:53Z","2026-12-31T16:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-31T16:25:11.051Z","old":"2026-12-30T17:40:03.935Z","player_id":"6803","source":"projections_feed","team":"WAS"}
+{"detected_between":["2026-12-31T16:05:53Z","2026-12-31T16:35:40Z"],"field":"news_updated","kind":"change","new":"2026-12-31T16:05:10.963Z","old":"2026-12-30T21:45:05.036Z","player_id":"12545","source":"projections_feed","team":"NO"}
