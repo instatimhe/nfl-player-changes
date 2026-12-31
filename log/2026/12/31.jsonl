@@ -62,3 +62,12 @@
 {"detected_between":["2026-12-30T22:05:58Z","2026-12-31T07:05:57Z"],"field":"depth_chart_order","kind":"change","new":3,"old":8,"player_id":"13712","source":"players_nfl","team":"CHI"}
 {"detected_between":["2026-12-30T22:05:58Z","2026-12-31T07:05:57Z"],"kind":"fill","player_id":"13904","record":{"active":true,"full_name":"Jacob De Jesus","status":"Active"},"source":"players_nfl","team":"SEA"}
 {"detected_between":["2026-12-31T07:05:57Z","2026-12-31T07:35:59Z"],"field":"news_updated","kind":"change","new":"2026-12-31T07:00:08.810Z","old":"2026-12-31T02:20:06.595Z","player_id":"7525","source":"projections_feed","team":"PHI"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T14:35:36Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"2216","source":"players_nfl","team":"SF"}
+{"detected_between":["2026-12-31T14:05:42Z","2026-12-31T14:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-31T14:15:10.517Z","old":"2026-12-28T16:05:46.524Z","player_id":"3294","source":"projections_feed","team":"DAL"}
+{"detected_between":["2026-12-31T14:05:42Z","2026-12-31T14:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-31T14:20:10.815Z","old":"2026-12-30T17:00:03.428Z","player_id":"5870","source":"projections_feed","team":"ATL"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T14:35:36Z"],"field":"depth_chart_order","kind":"change","new":2,"old":1,"player_id":"5872","source":"players_nfl","team":"SF"}
+{"detected_between":["2026-12-31T14:05:42Z","2026-12-31T14:35:36Z"],"field":"news_updated","kind":"change","new":"2026-12-31T14:25:10.445Z","old":"2026-12-30T21:20:05.656Z","player_id":"6770","source":"projections_feed","team":"CIN"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T14:35:36Z"],"field":"depth_chart_order","kind":"change","new":2,"old":3,"player_id":"6828","source":"players_nfl","team":"PHI"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T14:35:36Z"],"field":"depth_chart_order","kind":"change","new":2,"old":1,"player_id":"8167","source":"players_nfl","team":"GB"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T14:35:36Z"],"field":"depth_chart_order","kind":"change","new":3,"old":2,"player_id":"11577","source":"players_nfl","team":"PHI"}
+{"detected_between":["2026-12-31T07:05:57Z","2026-12-31T14:35:36Z"],"field":"depth_chart_order","kind":"change","new":1,"old":2,"player_id":"12501","source":"players_nfl","team":"GB"}
