@@ -11,7 +11,7 @@
   "5845": "2027-01-01T07:05:36Z",
   "6677": "2027-01-01T07:05:36Z"
  },
- "last_run_at": "2027-01-01T12:35:54Z",
+ "last_run_at": "2027-01-01T13:05:35Z",
  "last_run_status": "ok",
  "schema_version": 1,
  "sources": {
@@ -23,8 +23,8 @@
    "slot_attempts": 1
   },
   "projections_feed": {
-   "last_attempt_at": "2027-01-01T12:35:54Z",
-   "last_ok_at": "2027-01-01T12:35:54Z",
+   "last_attempt_at": "2027-01-01T13:05:35Z",
+   "last_ok_at": "2027-01-01T13:05:35Z",
    "last_result": "ok",
    "week": 17
   }
