@@ -32,3 +32,4 @@
 {"detected_between":["2027-01-01T03:35:38Z","2027-01-01T04:05:37Z"],"field":"news_updated","kind":"change","new":"2027-01-01T03:35:14.998Z","old":"2026-12-11T23:20:46.721Z","player_id":"11320","source":"projections_feed","team":"HOU"}
 {"detected_between":["2027-01-01T03:35:38Z","2027-01-01T04:05:37Z"],"field":"news_updated","kind":"change","new":"2027-01-01T03:40:14.734Z","old":"2026-12-28T18:20:29.211Z","player_id":"13301","source":"projections_feed","team":"WAS"}
 {"detected_between":["2027-01-01T03:35:38Z","2027-01-01T04:05:37Z"],"field":"news_updated","kind":"change","new":"2027-01-01T03:45:15.127Z","old":"2026-12-24T00:15:23.764Z","player_id":"13307","source":"projections_feed","team":"HOU"}
+{"detected_between":["2027-01-01T04:05:36Z","2027-01-01T04:35:35Z"],"field":"news_updated","kind":"change","new":"2027-01-01T04:25:15.488Z","old":"2026-12-27T05:50:51.279Z","player_id":"11651","source":"projections_feed","team":"SF"}
