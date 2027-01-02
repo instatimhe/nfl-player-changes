@@ -119,3 +119,4 @@
 {"detected_between":["2027-01-01T22:05:37Z","2027-01-02T07:05:35Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"13423","source":"players_nfl","team":"PIT"}
 {"detected_between":["2027-01-01T22:05:37Z","2027-01-02T07:05:35Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13433","source":"players_nfl","team":"PIT"}
 {"detected_between":["2027-01-02T06:35:34Z","2027-01-02T07:05:35Z"],"field":"news_updated","kind":"change","new":"2027-01-02T06:30:23.998Z","old":"2026-12-28T15:35:44.864Z","player_id":"13670","source":"projections_feed","team":"ARI"}
+{"detected_between":["2027-01-02T07:05:35Z","2027-01-02T07:35:34Z"],"field":"news_updated","kind":"change","new":"2027-01-02T07:25:24.481Z","old":"2027-01-02T04:05:23.079Z","player_id":"11646","source":"projections_feed","team":"CAR"}
