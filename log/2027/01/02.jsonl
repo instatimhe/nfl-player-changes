@@ -58,3 +58,4 @@
 {"detected_between":["2027-01-02T03:35:33Z","2027-01-02T04:05:54Z"],"field":"news_updated","kind":"change","new":"2027-01-02T03:40:23.098Z","old":"2026-12-28T03:05:07.719Z","player_id":"12526","source":"projections_feed","team":"CAR"}
 {"detected_between":["2027-01-02T04:05:54Z","2027-01-02T04:35:34Z"],"field":"news_updated","kind":"change","new":"2027-01-02T04:05:23.079Z","old":"2026-12-28T03:20:07.940Z","player_id":"11646","source":"projections_feed","team":"CAR"}
 {"detected_between":["2027-01-02T04:05:54Z","2027-01-02T04:35:34Z"],"field":"news_updated","kind":"change","new":"2027-01-02T04:00:23.103Z","old":"2026-12-28T06:10:09.340Z","player_id":"13287","source":"projections_feed","team":"ARI"}
+{"detected_between":["2027-01-02T04:35:33Z","2027-01-02T05:05:36Z"],"field":"news_updated","kind":"change","new":"2027-01-02T04:30:23.288Z","old":"2026-12-31T05:55:07.647Z","player_id":"6797","source":"projections_feed","team":"LAC"}
