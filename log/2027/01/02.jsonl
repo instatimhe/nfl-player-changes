@@ -138,3 +138,6 @@
 {"detected_between":["2027-01-02T13:05:37Z","2027-01-02T13:35:51Z"],"field":"news_updated","kind":"change","new":"2027-01-02T13:10:26.441Z","old":"2026-12-28T07:05:09.220Z","player_id":"8172","source":"projections_feed","team":"MIA"}
 {"detected_between":["2027-01-02T13:05:37Z","2027-01-02T13:35:51Z"],"field":"news_updated","kind":"change","new":"2027-01-02T13:00:26.801Z","old":"2026-12-28T08:05:08.116Z","player_id":"13311","source":"projections_feed","team":"MIA"}
 {"detected_between":["2027-01-02T13:05:37Z","2027-01-02T13:35:51Z"],"field":"news_updated","kind":"change","new":"2027-01-02T13:05:26.542Z","old":"2026-12-29T01:45:25.454Z","player_id":"13338","source":"projections_feed","team":"MIA"}
+{"detected_between":["2027-01-02T14:05:45Z","2027-01-02T14:35:55Z"],"field":"news_updated","kind":"change","new":"2027-01-02T14:20:26.947Z","old":"2026-12-29T22:40:20.873Z","player_id":"2306","source":"projections_feed","team":"NYG"}
+{"detected_between":["2027-01-02T07:05:35Z","2027-01-02T14:35:55Z"],"field":"depth_chart_order","kind":"change","new":4,"old":5,"player_id":"5970","source":"players_nfl","team":"BUF"}
+{"detected_between":["2027-01-02T07:05:35Z","2027-01-02T14:35:55Z"],"field":"depth_chart_order","kind":"change","new":5,"old":4,"player_id":"13402","source":"players_nfl","team":"BUF"}
